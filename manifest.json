@@ -349,6 +349,26 @@
    "path": "assets/workBoots.bin",
    "bytes": 371487,
    "sha256": "313f36eed3f69be3146f7c23a3419a21bb269b7687418f52583308e012702a90"
+  },
+  "olive": {
+   "path": "assets/texOlive.9649a286.bin",
+   "bytes": 1774044,
+   "sha256": "9649a286cb3adca4d0ce54fc3acf55f207623ed87569a0233d35483bfd60578b"
+  },
+  "tankOlive": {
+   "path": "assets/tankOlive.86bdff70.bin",
+   "bytes": 304984,
+   "sha256": "86bdff70346dd5e689ee4188507bc80e69b6d56190abe2f6a949f77f270b40cc"
+  },
+  "mtankOlive": {
+   "path": "assets/mtankOlive.b46b72ad.bin",
+   "bytes": 323625,
+   "sha256": "b46b72ad4b1016cd468765bfc199ba77080747ecc9d82990a06ad570b6ddf27e"
+  },
+  "gtankOlive": {
+   "path": "assets/gtankOlive.70f27df4.bin",
+   "bytes": 322993,
+   "sha256": "70f27df4931730e907c05be3eccf5ebf18949330bde0ec524538f2927c0e7fd6"
   }
  },
  "files": [
@@ -378,8 +398,8 @@
   ]
  ],
  "app": {
-  "path": "app.d82fee88.js",
-  "bytes": 105944,
-  "sha256": "d82fee88628720b4c325240fc78211154e8d885276bcea2055ce7ff7df66a5d6"
+  "path": "app.72531c38.js",
+  "bytes": 106001,
+  "sha256": "72531c38e8032ed8096307999b6c921b04dbe3533ae8cca42c12e7c6899f6d49"
  }
 }
