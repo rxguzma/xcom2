@@ -45,3 +45,5 @@ jobs:
           git push
 
 # rerun: decode olive shirt assets
+
+# rerun: decode blender olive edge assets
