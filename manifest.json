@@ -59,9 +59,9 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.5d6fe9fb.js",
-      "bytes": 15003,
-      "sha256": "5d6fe9fb65e6872fa236bdfa84b364938461ac679d64506480f7fe388c98e627"
+      "path": "interiors-app.37ffed3b.js",
+      "bytes": 15176,
+      "sha256": "37ffed3b27a81f91a8272b3c94f02257097fab4499e67dc234a8f97da804beed"
     },
     "scenes": [
       {
