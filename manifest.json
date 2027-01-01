@@ -376,5 +376,10 @@
    "assets/standby.webp",
    59882
   ]
- ]
+ ],
+ "app": {
+  "path": "app.d82fee88.js",
+  "bytes": 105944,
+  "sha256": "d82fee88628720b4c325240fc78211154e8d885276bcea2055ce7ff7df66a5d6"
+ }
 }
