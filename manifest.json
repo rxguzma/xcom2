@@ -56,5 +56,26 @@
     "path": "app.76ad6124.js",
     "bytes": 73027,
     "sha256": "76ad612495d9af6d16d8d62d681bb2b5d75539cab1d0c647c9104c836885fa25"
+  },
+  "interiors": {
+    "app": {
+      "path": "interiors-app.5d6fe9fb.js",
+      "bytes": 15003,
+      "sha256": "5d6fe9fb65e6872fa236bdfa84b364938461ac679d64506480f7fe388c98e627"
+    },
+    "scenes": [
+      {
+        "id": "aurora_kitchen",
+        "name": "Aurora Ranch \u00b7 Kitchen",
+        "path": "assets/interiors/aurora_kitchen.588f29c2.glb",
+        "bytes": 1073064,
+        "sha256": "588f29c2a7b12bba1f7abdfac7498459be393a361e7b7b45b8d1f7c06455d45c",
+        "tiles": [
+          4,
+          4
+        ],
+        "tileMeters": 1.5
+      }
+    ]
   }
 }
