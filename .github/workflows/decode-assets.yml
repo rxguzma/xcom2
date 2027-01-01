@@ -54,7 +54,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Decode Female Mechanic normal and roughness maps"
+          git commit -m "Decode relaxed Female Mechanic Stand rig"
           git push
 
-# rerun: replace blotchy baked normal with source normal 1536
+
+# rerun: decode relaxed Female Mechanic Stand rig

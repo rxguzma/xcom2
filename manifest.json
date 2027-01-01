@@ -11,9 +11,9 @@
       "sha256": "485e3bb4e49a0fb7eb9feae8274a5998d39c5c35005ead7129e9791abb103faf"
     },
     "mechanicRig": {
-      "path": "assets/mechanicRig.97688bbe.bin",
-      "bytes": 130134,
-      "sha256": "97688bbed79752322438c12019e5755dcb91c1648058b380211fe4cf9c56d9ec"
+      "path": "assets/mechanicRig.97384765.bin",
+      "bytes": 130270,
+      "sha256": "973847658edc1dd40e4ff231bc95fcc6defa7aeb4859c663ba5270ebe5f6d2a9"
     },
     "mechanicNrm": {
       "path": "assets/mechanicNrm.37adaa5f.bin",
@@ -53,8 +53,8 @@
     ]
   ],
   "app": {
-    "path": "app.f798bebe.js",
-    "bytes": 72989,
-    "sha256": "f798bebed482a9ff6b24130d3deb9495982acc2ee3abaf6cf0d3262567c23d04"
+    "path": "app.76ad6124.js",
+    "bytes": 73027,
+    "sha256": "76ad612495d9af6d16d8d62d681bb2b5d75539cab1d0c647c9104c836885fa25"
   }
 }
