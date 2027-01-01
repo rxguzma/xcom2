@@ -21,10 +21,13 @@ jobs:
             cat chunks/"$base".part* | base64 -d > "assets/${base%.b64}"
           done
           python3 - <<'PY'
-          import json, hashlib, os
+          import json, hashlib, os, glob
           m = json.load(open('manifest.json'))
           bad = []
           entries = list(m['assets'].values()) + [{'path': p, 'bytes': b} for p, b in m['files']]
+          keep = {e['path'] for e in entries}
+          keep.add('assets/LICENSE.txt')
+          keep_app = m['app']['path']
           for e in entries:
               d = open(e['path'], 'rb').read()
               if len(d) != e['bytes'] or ('sha256' in e and hashlib.sha256(d).hexdigest() != e['sha256']):
@@ -32,6 +35,16 @@ jobs:
           print('checked', len(entries), 'bad', bad)
           if bad:
               raise SystemExit(1)
+          removed = []
+          for p in sorted(glob.glob('assets/*.bin')):
+              if p not in keep:
+                  os.remove(p)
+                  removed.append(p)
+          for p in sorted(glob.glob('app.*.js')):
+              if p != keep_app:
+                  os.remove(p)
+                  removed.append(p)
+          print('removed', len(removed), 'old files')
           PY
           rm -rf chunks
           rm -f _binary_probe.bin _probe_ref.txt
@@ -41,11 +54,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Decode asset files to binary"
+          git commit -m "Decode Female Mechanic assets and remove old wardrobe files"
           git push
 
-# rerun: decode olive shirt assets
-
-# rerun: decode blender olive edge assets
-
-# rerun: decode new blender olive tank assets (v7)
+# rerun: switch app to Female Mechanic character only
