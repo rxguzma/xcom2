@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="still">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102127">
+<title>Soldier 01 · Modular wardrobe</title>
+<style>html,body{margin:0;width:100%;height:100%;background:#05171e;color:#f2fcff;font:14px -apple-system,system-ui,sans-serif}</style>
+</head>
+<body>
+<div class="stillmsg" id="label" role="status">Loading…</div>
+<!-- Grab3D · https://grab3d.com/models/characters/man-base-character/ · CC0-1.0 -->
+<script>
+// Thin shell: the app (styles, markup and code) is loaded from the xcom2 repo, listed in manifest.json.
+(async()=>{
+ const bases=['https://raw.githubusercontent.com/rxguzma/xcom2/main/','https://cdn.jsdelivr.net/gh/rxguzma/xcom2@main/'];
+ const fail=msg=>{const l=document.getElementById('label');if(l)l.textContent=msg;};
+ async function get(path,manifest){
+  for(const base of bases){
+   try{
+    const res=await fetch(base+path+(manifest?'?t='+Date.now():''),manifest?{cache:'no-store'}:undefined);
+    if(res.ok)return res;
+   }catch{}
+  }
+  return null;
+ }
+ try{
+  const mr=await get('manifest.json',true);
+  if(!mr)throw Error('manifest');
+  const m=await mr.json();
+  const app=m.app;
+  if(!app||!app.path)throw Error('app entry');
+  const ar=await get(app.path,false);
+  if(!ar)throw Error('app');
+  const buf=await ar.arrayBuffer();
+  if(app.bytes&&buf.byteLength!==app.bytes)throw Error('app size');
+  const code=new TextDecoder().decode(buf);
+  const s=document.createElement('script');
+  s.textContent=code;
+  document.body.appendChild(s);
+ }catch(err){
+  console.error(err);
+  fail('Assets not reachable. The xcom2 repo must be public.');
+ }
+})();
+</script>
+</body>
+</html>
