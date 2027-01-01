@@ -57,4 +57,4 @@ jobs:
           git commit -m "Decode Female Mechanic normal and roughness maps"
           git push
 
-# rerun: add Female Mechanic normal map
+# rerun: replace blotchy baked normal with source normal 1536
