@@ -306,9 +306,9 @@
    "sha256": "a46663b82cf5f028256b9d4289d4e8fe3bbddd12c7c8a87694e742a09d2b8257"
   },
   "pilot": {
-   "path": "assets/pilot.bin",
-   "bytes": 307719,
-   "sha256": "b7dd020a764393c4c83099fb6a1f0199e667497e7c76e6dd9b2f3555fc112258"
+   "path": "assets/pilot.989602b3.bin",
+   "bytes": 303022,
+   "sha256": "989602b311430f08de32e208ee8ca4a44187faf6ed357c50489a892cf81906ff"
   },
   "pilotBoots": {
    "path": "assets/pilotBoots.bin",
@@ -316,9 +316,9 @@
    "sha256": "3d290a70751f4b8cc72b219c85982f4119bb2b960c29544c7d82a62632e4f241"
   },
   "pilotJoin": {
-   "path": "assets/pilotJoin.bin",
-   "bytes": 23057,
-   "sha256": "b952f6ad7fe3c4144542eec5c403a743fea5ccac0909c62a8f44f987f1e8e892"
+   "path": "assets/pilotJoin.936e0a45.bin",
+   "bytes": 22744,
+   "sha256": "936e0a4513b91a76d59e2022cab6da3cb12f053d1a69c143f8b4a6635d61c7e1"
   },
   "rig": {
    "path": "assets/rig.bin",

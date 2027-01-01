@@ -43,3 +43,5 @@ jobs:
           git add -A
           git commit -m "Decode asset files to binary"
           git push
+
+# rerun: decode new pilot head assets
