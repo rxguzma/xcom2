@@ -520,14 +520,14 @@
         "sha256": "8d3cc3e2d74700ca705b23d71fc1d863fc362e29bf2911b8596af7aa1f864743"
       },
       "k_sidewalk": {
-        "path": "assets/interiors/lib/k_sidewalk.d470817c.glb",
-        "bytes": 5000,
-        "sha256": "d470817ce52137fcaa365e72b653ca72dc57cf17a266ca900617ebf19c715cf2"
+        "path": "assets/interiors/lib/k_sidewalk.613d48d6.glb",
+        "bytes": 2836,
+        "sha256": "613d48d6c934abc7d979e02fc626b25cc1535e56379610236ee41c4b9b352f70"
       },
       "k_street_curb": {
-        "path": "assets/interiors/lib/k_street_curb.ab3271d3.glb",
-        "bytes": 6716,
-        "sha256": "ab3271d3106012bd8aa465f2b87ca5c68bda3d93dcd3cd8346548fe2ecbfd67a"
+        "path": "assets/interiors/lib/k_street_curb.a00ef228.glb",
+        "bytes": 5744,
+        "sha256": "a00ef228a11f771d8174ac2cf8a92e55b750b2c9ebec93632a1b028ed7217553"
       },
       "k_mailbox": {
         "path": "assets/interiors/lib/k_mailbox.7770ceb8.glb",
@@ -562,11 +562,11 @@
     },
     "scenes": [
       {
-        "id": "boulder_16th_unit5_cp3",
-        "name": "Boulder #5 \u00b7 Furnished",
-        "path": "assets/interiors/boulder_16th.3565f85a.json",
-        "bytes": 11715,
-        "sha256": "3565f85ab532c72f8113f44b0a1a73f332bb8d266ca23bb4348f36a3cc2b69e1",
+        "id": "boulder_16th_unit5_cp4",
+        "name": "Boulder #5 \u00b7 Exterior",
+        "path": "assets/interiors/boulder_16th.a57dea9a.json",
+        "bytes": 33960,
+        "sha256": "a57dea9a70d662002137fc63a9a0e625dff572902a33d92138ecd1c1d341c433",
         "tiles": [
           5,
           4
@@ -607,9 +607,9 @@
       "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
     },
     "kits": {
-      "path": "assets/interiors/lib/kits.ac3ed7c8.json",
+      "path": "assets/interiors/lib/kits.ec93769f.json",
       "bytes": 45089,
-      "sha256": "ac3ed7c8fe86643d2673e5e38c795f0a70a13b6f5c3b7b3d5b7c1bdef0ad94b0"
+      "sha256": "ec93769f1b4b5af7137cb4e56bb1840848b6e76bd1450cb6ccc39c57bb5ddef2"
     }
   }
 }
