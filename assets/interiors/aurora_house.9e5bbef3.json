@@ -1,0 +1,2160 @@
+{
+  "id": "aurora_house_cp3b",
+  "name": "Aurora \u00b7 Whole House (3b)",
+  "tiles": [
+    8,
+    16
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -6.0,
+    -12.0
+  ],
+  "levels": [
+    {
+      "id": "first",
+      "name": "1st Floor",
+      "short": "1F",
+      "elevation": 0.0,
+      "soldier": {
+        "pos": [
+          -0.75,
+          0.0,
+          3.0
+        ],
+        "rotY": -0.5
+      },
+      "tactical": {
+        "pos": [
+          -18.0,
+          32.0,
+          23.0
+        ],
+        "target": [
+          0.2,
+          0.0,
+          -0.3
+        ]
+      }
+    },
+    {
+      "id": "basement",
+      "name": "Basement",
+      "short": "B",
+      "elevation": -3.0,
+      "soldier": {
+        "pos": [
+          -1.8,
+          -3.0,
+          -3.0
+        ],
+        "rotY": 0.4
+      },
+      "tactical": {
+        "pos": [
+          -17.0,
+          28.0,
+          22.0
+        ],
+        "target": [
+          0.5,
+          -3.0,
+          0.5
+        ]
+      }
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -18.0,
+        32.0,
+        23.0
+      ],
+      "target": [
+        0.2,
+        0.0,
+        -0.3
+      ]
+    },
+    "tactical_basement": {
+      "pos": [
+        -17.0,
+        28.0,
+        22.0
+      ],
+      "target": [
+        0.5,
+        -3.0,
+        0.5
+      ]
+    },
+    "foyer": {
+      "pos": [
+        -2.35,
+        1.62,
+        5.45
+      ],
+      "target": [
+        -0.35,
+        0.98,
+        3.65
+      ]
+    },
+    "living_kitchen": {
+      "pos": [
+        -4.6,
+        1.65,
+        -10.2
+      ],
+      "target": [
+        -1.4,
+        1.25,
+        -2.0
+      ]
+    },
+    "garage": {
+      "pos": [
+        5.4,
+        1.7,
+        5.3
+      ],
+      "target": [
+        1.4,
+        1.1,
+        8.4
+      ]
+    },
+    "stair": {
+      "pos": [
+        0.75,
+        1.65,
+        1.3
+      ],
+      "target": [
+        0.75,
+        -0.8,
+        -3.2
+      ]
+    },
+    "basement_family": {
+      "pos": [
+        -3.6,
+        -1.35,
+        -0.8
+      ],
+      "target": [
+        0.75,
+        -1.6,
+        -3.5
+      ]
+    },
+    "bedroom1": {
+      "pos": [
+        4.9,
+        1.7,
+        -5.0
+      ],
+      "target": [
+        1.5,
+        0.65,
+        -8.0
+      ]
+    },
+    "garage_man": {
+      "pos": [
+        2.25,
+        1.6,
+        4.3
+      ],
+      "target": [
+        2.25,
+        1.15,
+        1.5
+      ]
+    },
+    "kitchen": {
+      "pos": [
+        -0.55,
+        1.72,
+        -4.15
+      ],
+      "target": [
+        -4.6,
+        0.88,
+        -1.5
+      ]
+    },
+    "living": {
+      "pos": [
+        -0.55,
+        1.72,
+        -4.65
+      ],
+      "target": [
+        -3.6,
+        0.88,
+        -8.8
+      ]
+    },
+    "bath": {
+      "pos": [
+        -3.3,
+        1.7,
+        5.55
+      ],
+      "target": [
+        -5.15,
+        0.55,
+        4.15
+      ]
+    },
+    "ensuite": {
+      "pos": [
+        4.85,
+        1.7,
+        -3.25
+      ],
+      "target": [
+        1.8,
+        0.8,
+        -2.8
+      ]
+    },
+    "office": {
+      "pos": [
+        3.3,
+        1.7,
+        0.6
+      ],
+      "target": [
+        4.5,
+        0.75,
+        -1.068
+      ]
+    },
+    "bedroom2": {
+      "pos": [
+        -1.9,
+        1.7,
+        6.3
+      ],
+      "target": [
+        -4.915,
+        0.75,
+        7.5
+      ]
+    },
+    "bedroom3": {
+      "pos": [
+        -1.9,
+        1.7,
+        2.7
+      ],
+      "target": [
+        -4.915,
+        0.75,
+        1.0
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      -0.75,
+      0.0,
+      3.0
+    ],
+    "rotY": -0.5
+  },
+  "shells": [
+    {
+      "id": "house_first",
+      "level": "first",
+      "path": "assets/interiors/aurora_house_first.f9260161.glb",
+      "bytes": 422068,
+      "sha256": "f926016137700731975f56c632117eb80bf096621c3d7a2b38ffa5e73b818a76",
+      "tris": 3120,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    },
+    {
+      "id": "house_basement",
+      "level": "basement",
+      "path": "assets/interiors/aurora_house_basement.a5f49986.glb",
+      "bytes": 262964,
+      "sha256": "a5f49986a79066167dad99950431daaf668ca65818578284a2636887ad556bf0",
+      "tris": 1788,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    }
+  ],
+  "props": [
+    {
+      "id": "arch_door_front",
+      "level": "first",
+      "pos": [
+        -1.33,
+        0.0,
+        6.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_garage",
+      "level": "first",
+      "pos": [
+        3.0,
+        0.0,
+        9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        1.72,
+        0.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_sliding",
+      "level": "first",
+      "pos": [
+        0.0,
+        0.0,
+        -9.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        0.0,
+        0.0,
+        -5.78
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        3.22,
+        0.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        3.0,
+        0.0,
+        0.09
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        3.0,
+        0.0,
+        1.41
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        -1.5,
+        0.0,
+        1.72
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        -3.0,
+        0.0,
+        4.72
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "first",
+      "pos": [
+        -2.78,
+        0.0,
+        6.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        -1.28,
+        -3.0,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        1.72,
+        -3.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        3.0,
+        -3.0,
+        -2.78
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        1.72,
+        -3.0,
+        0.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        -2.56,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        -0.44,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ],
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "basement",
+      "pos": [
+        0.22,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -5.25,
+        0.86,
+        -12.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -0.75,
+        0.86,
+        -12.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -11.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -6.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        2.25,
+        0.86,
+        -9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        5.25,
+        0.86,
+        -9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        0.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -3.75,
+        0.86,
+        9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -2.25,
+        -1.56,
+        -10.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        -8.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        6.0,
+        -1.56,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_stairs",
+      "level": "both",
+      "pos": [
+        0.75,
+        -3.0,
+        -1.5
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet_corner",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.58,
+        0.0,
+        -0.42
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet_drawer",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.6,
+        0.0,
+        -1.16
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_stove",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.6,
+        0.0,
+        -1.94
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.6,
+        0.0,
+        -2.72
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_fridge",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.56,
+        0.0,
+        -3.6
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_microwave",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.6,
+        0.9,
+        -1.16
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_coffee",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.6,
+        0.9,
+        -2.72
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -4.84,
+        0.0,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_sink",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -4.06,
+        0.0,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet_drawer",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -3.28,
+        0.0,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_trashcan",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -2.65,
+        0.0,
+        -0.32
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_bar",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -3.6,
+        0.0,
+        -2.45
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_kitchen_bar",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -2.65,
+        0.0,
+        -2.45
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_stool_bar",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -3.65,
+        0.0,
+        -3.02
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "k_stool_bar",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -2.95,
+        0.0,
+        -3.08
+      ],
+      "rot": [
+        0.0,
+        0.28,
+        0.0
+      ]
+    },
+    {
+      "id": "k_stool_bar",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -2.28,
+        0.22,
+        -3.12
+      ],
+      "rot": [
+        1.5708,
+        0.45,
+        0.0
+      ]
+    },
+    {
+      "id": "cardboard_box",
+      "level": "first",
+      "room": "f_kitchen",
+      "pos": [
+        -5.05,
+        0.0,
+        -4.28
+      ],
+      "rot": [
+        0.0,
+        1.9208,
+        0.0
+      ]
+    },
+    {
+      "id": "k_rug_rect",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.0,
+        0.004,
+        -9.3
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "sofa",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.0,
+        0.0,
+        -8.2
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "coffee_table",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.0,
+        0.0,
+        -9.55
+      ],
+      "rot": [
+        0.0,
+        3.0916,
+        0.0
+      ]
+    },
+    {
+      "id": "vase",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -2.75,
+        0.42,
+        -9.63
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "armchair",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -4.75,
+        0.0,
+        -9.5
+      ],
+      "rot": [
+        0.0,
+        1.1208,
+        0.0
+      ]
+    },
+    {
+      "id": "ottoman",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -4.15,
+        0.0,
+        -8.45
+      ],
+      "rot": [
+        0.0,
+        3.3916,
+        0.0
+      ]
+    },
+    {
+      "id": "side_table",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -4.55,
+        0.0,
+        -8.15
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "lamp",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -4.55,
+        0.54,
+        -8.15
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_bookcase",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -5.72,
+        0.0,
+        -9.05
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_tv_cabinet",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -0.32,
+        0.0,
+        -7.55
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_tv_modern",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -0.32,
+        0.56,
+        -7.55
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_dining_table",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.45,
+        0.0,
+        -6.05
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.85,
+        0.0,
+        -6.75
+      ],
+      "rot": [
+        0.0,
+        0.12,
+        0.0
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.05,
+        0.0,
+        -6.78
+      ],
+      "rot": [
+        0.0,
+        -0.22,
+        0.0
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -3.85,
+        0.0,
+        -5.32
+      ],
+      "rot": [
+        0.0,
+        3.3216,
+        0.0
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -2.95,
+        0.21,
+        -5.22
+      ],
+      "rot": [
+        1.5708,
+        3.6416,
+        0.0
+      ]
+    },
+    {
+      "id": "cardboard_box",
+      "level": "first",
+      "room": "f_living",
+      "pos": [
+        -5.6,
+        0.0,
+        -7.9
+      ],
+      "rot": [
+        0.0,
+        1.8508,
+        0.0
+      ]
+    },
+    {
+      "id": "k_doormat",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -0.75,
+        0.004,
+        5.52
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ]
+    },
+    {
+      "id": "k_side_table_drawers",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -0.28,
+        0.0,
+        4.35
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "lamp",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -0.28,
+        0.77,
+        4.17
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "vase",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -0.28,
+        0.77,
+        4.57
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_coat_rack",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -0.34,
+        0.0,
+        3.4
+      ],
+      "rot": [
+        0.0,
+        -1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_bench",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        -2.7,
+        0.0,
+        3.75
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ]
+    },
+    {
+      "id": "k_washer_dryer",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        2.45,
+        0.0,
+        -1.06
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cardboard_box",
+      "level": "first",
+      "room": "f_foyer",
+      "pos": [
+        1.82,
+        0.0,
+        -1.12
+      ],
+      "rot": [
+        0.0,
+        -0.22,
+        0.0
+      ]
+    },
+    {
+      "id": "k_bed_double_unmade",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        1.25,
+        0.0,
+        -7.89
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_nightstand_open",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        2.428,
+        0.0,
+        -8.548
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        2.428,
+        0.587,
+        -8.668
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_wardrobe",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        0.355,
+        0.0,
+        -3.75
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_dresser",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        5.68,
+        0.0,
+        -6.705
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_plant",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        1.208,
+        0.0,
+        -3.307
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_box_open",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        5.5,
+        0.0,
+        -8.738
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_rug_round",
+      "level": "first",
+      "room": "f_bed1",
+      "pos": [
+        1.25,
+        0.004,
+        -6.15
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "k_shower",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        2.056,
+        0.0,
+        -2.056
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_vanity",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        5.0,
+        0.0,
+        -4.12
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_mirror",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        5.0,
+        1.3,
+        -4.364
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_toilet",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        1.928,
+        0.0,
+        -3.0
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_cabinet",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        5.77,
+        0.0,
+        -4.145
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_rug_round",
+      "level": "first",
+      "room": "f_ens",
+      "pos": [
+        3.75,
+        0.004,
+        -3.05
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "k_bed_single",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -4.915,
+        0.0,
+        7.5
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_nightstand_open",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -5.548,
+        0.0,
+        8.297
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_nightstand",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -5.724,
+        0.0,
+        6.702
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -5.668,
+        0.587,
+        8.297
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -5.724,
+        0.558,
+        6.702
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_wardrobe",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -1.855,
+        0.0,
+        8.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_dresser",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -3.75,
+        0.0,
+        8.68
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_plant",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -4.792,
+        0.0,
+        8.694
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_box_open",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -5.0,
+        0.0,
+        6.262
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_rug_round",
+      "level": "first",
+      "room": "f_bed2",
+      "pos": [
+        -3.15,
+        0.004,
+        7.55
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "k_bed_single",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -4.915,
+        0.0,
+        1.0
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_nightstand",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -5.724,
+        0.0,
+        1.798
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -5.724,
+        0.558,
+        1.798
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_wardrobe",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -2.25,
+        0.0,
+        0.355
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_dresser",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -3.75,
+        0.0,
+        2.68
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_plant",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -5.708,
+        0.0,
+        2.693
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_box_open",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -5.659,
+        0.0,
+        0.262
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_rug_round",
+      "level": "first",
+      "room": "f_bed3",
+      "pos": [
+        -3.15,
+        0.004,
+        1.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "k_bathtub",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -5.045,
+        0.0,
+        5.53
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_sink",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -4.5,
+        0.0,
+        3.33
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_mirror",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -4.5,
+        1.3,
+        3.136
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_toilet",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -5.572,
+        0.0,
+        4.25
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_bath_cabinet",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -3.23,
+        0.0,
+        3.355
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_rug_round",
+      "level": "first",
+      "room": "f_bath",
+      "pos": [
+        -4.45,
+        0.004,
+        4.45
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "k_desk",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        4.5,
+        0.0,
+        -1.068
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_monitor",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        4.5,
+        0.769,
+        -1.188
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        4.93,
+        0.769,
+        -1.098
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_chair_desk",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        3.977,
+        0.304,
+        -0.166
+      ],
+      "rot": [
+        0,
+        3.1416,
+        1.5708
+      ]
+    },
+    {
+      "id": "k_bookcase",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        5.49,
+        0.0,
+        1.214
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    },
+    {
+      "id": "k_box_open",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        5.738,
+        0.0,
+        -1.158
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "k_plant",
+      "level": "first",
+      "room": "f_office",
+      "pos": [
+        3.292,
+        0.0,
+        -1.194
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    }
+  ],
+  "kitsPath": "assets/interiors/lib/kits.fa294633.json"
+}

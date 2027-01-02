@@ -1,0 +1,990 @@
+{
+  "schemaVersion": 1,
+  "setting": "post-EMP recently abandoned suburban house (dead intact electronics, restrained disorder, muted greige palette)",
+  "tileMeters": 1.5,
+  "rules": {
+    "minPathWidthTiles": 1.0,
+    "doorClearanceM": 0.85,
+    "stairClearanceM": 0.3,
+    "wallInsetM": 0.08
+  },
+  "kits": {
+    "kitchen": {
+      "description": "L-shaped counter run along two solid walls with fridge, stove, sink, dead countertop appliances, center island (half cover) and stools (1 overturned looted variant).",
+      "cover": {
+        "full": [
+          "k_kitchen_fridge"
+        ],
+        "half": [
+          "k_kitchen_cabinet",
+          "k_kitchen_cabinet_drawer",
+          "k_kitchen_sink",
+          "k_kitchen_stove",
+          "k_kitchen_bar"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_kitchen_cabinet_corner",
+          "anchor": "corner_sw",
+          "inset": [
+            0.42,
+            0.42
+          ],
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet_drawer",
+          "anchor": "wall_west",
+          "alongFromSouth": 1.16,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half",
+          "tag": "counter_micro"
+        },
+        {
+          "id": "k_kitchen_stove",
+          "anchor": "wall_west",
+          "alongFromSouth": 1.94,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet",
+          "anchor": "wall_west",
+          "alongFromSouth": 2.72,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half",
+          "tag": "counter_coffee"
+        },
+        {
+          "id": "k_kitchen_fridge",
+          "anchor": "wall_west",
+          "alongFromSouth": 3.6,
+          "inset": 0.44,
+          "facing": "east",
+          "cover": "full"
+        },
+        {
+          "id": "k_kitchen_microwave",
+          "anchor": "surface_of",
+          "target": "counter_micro",
+          "y": 0.9,
+          "facing": "east"
+        },
+        {
+          "id": "k_kitchen_coffee",
+          "anchor": "surface_of",
+          "target": "counter_coffee",
+          "y": 0.9,
+          "facing": "east"
+        },
+        {
+          "id": "k_kitchen_cabinet",
+          "anchor": "wall_south",
+          "alongFromWest": 1.16,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_sink",
+          "anchor": "wall_south",
+          "alongFromWest": 1.94,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet_drawer",
+          "anchor": "wall_south",
+          "alongFromWest": 2.72,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_trashcan",
+          "anchor": "wall_south",
+          "alongFromWest": 3.35,
+          "inset": 0.32,
+          "facing": "north"
+        },
+        {
+          "id": "k_kitchen_bar",
+          "anchor": "room_rel",
+          "rx": 2.4,
+          "rz": 2.05,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_bar",
+          "anchor": "room_rel",
+          "rx": 3.35,
+          "rz": 2.05,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 2.35,
+          "rz": 1.48,
+          "facing": "south"
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 3.05,
+          "rz": 1.42,
+          "facing": "south",
+          "yawJitter": 0.28
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 3.72,
+          "rz": 1.38,
+          "facing": "south",
+          "looted": "overturned",
+          "y": 0.22,
+          "rotOffset": [
+            1.5708,
+            0.45,
+            0.0
+          ]
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "wall_west",
+          "alongFromSouth": 4.28,
+          "inset": 0.95,
+          "facing": "east",
+          "yawJitter": 0.35,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "living": {
+      "description": "Open living/dining combo: seating cluster facing fireplace/TV (half cover), bookcase against solid wall (full cover), dining set in south zone with 1 overturned chair.",
+      "cover": {
+        "full": [
+          "k_bookcase"
+        ],
+        "half": [
+          "sofa",
+          "coffee_table",
+          "armchair",
+          "k_tv_cabinet",
+          "k_dining_table"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_rug_rect",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 2.7,
+          "y": 0.004,
+          "facing": "north"
+        },
+        {
+          "id": "sofa",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 3.8,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "coffee_table",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 2.45,
+          "facing": "north",
+          "yawJitter": -0.05,
+          "cover": "half",
+          "tag": "coffee"
+        },
+        {
+          "id": "vase",
+          "anchor": "surface_of",
+          "target": "coffee",
+          "y": 0.42,
+          "dx": 0.25,
+          "dz": -0.08,
+          "facing": "north"
+        },
+        {
+          "id": "armchair",
+          "anchor": "room_rel",
+          "rx": 1.25,
+          "rz": 2.5,
+          "facing": "east",
+          "yawJitter": -0.45,
+          "cover": "half"
+        },
+        {
+          "id": "ottoman",
+          "anchor": "room_rel",
+          "rx": 1.85,
+          "rz": 3.55,
+          "facing": "north",
+          "yawJitter": 0.25
+        },
+        {
+          "id": "side_table",
+          "anchor": "room_rel",
+          "rx": 1.45,
+          "rz": 3.85,
+          "facing": "north",
+          "tag": "living_side"
+        },
+        {
+          "id": "lamp",
+          "anchor": "surface_of",
+          "target": "living_side",
+          "y": 0.54,
+          "facing": "north"
+        },
+        {
+          "id": "k_bookcase",
+          "anchor": "wall_west",
+          "alongFromNorth": 2.95,
+          "inset": 0.28,
+          "facing": "east",
+          "cover": "full"
+        },
+        {
+          "id": "k_tv_cabinet",
+          "anchor": "wall_east",
+          "alongFromNorth": 4.45,
+          "inset": 0.32,
+          "facing": "west",
+          "cover": "half",
+          "tag": "tv_console"
+        },
+        {
+          "id": "k_tv_modern",
+          "anchor": "surface_of",
+          "target": "tv_console",
+          "y": 0.56,
+          "facing": "west"
+        },
+        {
+          "id": "k_dining_table",
+          "anchor": "room_rel",
+          "rx": 2.55,
+          "rz": 5.95,
+          "facing": "north",
+          "cover": "half",
+          "tag": "dining"
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.15,
+          "rz": 5.25,
+          "facing": "south",
+          "yawJitter": 0.12
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.95,
+          "rz": 5.22,
+          "facing": "south",
+          "yawJitter": -0.22
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.15,
+          "rz": 6.68,
+          "facing": "north",
+          "yawJitter": 0.18
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 3.05,
+          "rz": 6.78,
+          "facing": "north",
+          "looted": "overturned",
+          "y": 0.21,
+          "rotOffset": [
+            1.5708,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "wall_west",
+          "alongFromNorth": 4.1,
+          "inset": 0.4,
+          "facing": "east",
+          "yawJitter": 0.28,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "foyer": {
+      "description": "Entry foyer + merged hall/laundry alcove: doormat, wall console with lamp, entry bench, coat rack, and stacked washer/dryer in the laundry alcove. All doors, central corridor, and stairs stay completely clear.",
+      "cover": {
+        "full": [
+          "k_washer_dryer"
+        ],
+        "half": [
+          "k_side_table_drawers",
+          "k_bench"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_doormat",
+          "anchor": "foyer_main",
+          "rx": 2.25,
+          "rz": 2.52,
+          "y": 0.004,
+          "facing": "north"
+        },
+        {
+          "id": "k_side_table_drawers",
+          "anchor": "foyer_main",
+          "rx": 2.72,
+          "rz": 1.35,
+          "facing": "west",
+          "cover": "half",
+          "tag": "foyer_console"
+        },
+        {
+          "id": "lamp",
+          "anchor": "surface_of",
+          "target": "foyer_console",
+          "y": 0.77,
+          "dz": -0.18,
+          "facing": "west"
+        },
+        {
+          "id": "vase",
+          "anchor": "surface_of",
+          "target": "foyer_console",
+          "y": 0.77,
+          "dz": 0.22,
+          "facing": "west"
+        },
+        {
+          "id": "k_coat_rack",
+          "anchor": "foyer_main",
+          "rx": 2.66,
+          "rz": 0.4,
+          "facing": "west"
+        },
+        {
+          "id": "k_bench",
+          "anchor": "foyer_main",
+          "rx": 0.3,
+          "rz": 0.75,
+          "facing": "east",
+          "cover": "half"
+        },
+        {
+          "id": "k_washer_dryer",
+          "anchor": "laundry_alcove",
+          "rx": 0.95,
+          "rz": 0.44,
+          "facing": "south",
+          "cover": "full"
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "laundry_alcove",
+          "rx": 0.32,
+          "rz": 0.38,
+          "facing": "south",
+          "yawJitter": -0.22,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "bedroom": {
+      "description": "Bedroom kit: bed headboard against a solid wall, nightstands, wardrobe and dresser, leaving doors and central path clear.",
+      "cover": {
+        "full": [
+          "k_wardrobe",
+          "k_bookcase"
+        ],
+        "half": [
+          "k_bed_double",
+          "k_bed_double_unmade",
+          "k_bed_single",
+          "k_dresser"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_bed_double",
+          "anchor": "wall",
+          "prefer": [
+            "north",
+            "west",
+            "east",
+            "south"
+          ],
+          "corner": false,
+          "avoidWindows": false,
+          "tag": "bed",
+          "cover": "half",
+          "fallback": "k_bed_single"
+        },
+        {
+          "id": "k_nightstand",
+          "anchor": "beside",
+          "target": "bed",
+          "side": "left",
+          "tag": "night_l",
+          "fallback": null
+        },
+        {
+          "id": "k_nightstand",
+          "anchor": "beside",
+          "target": "bed",
+          "side": "right",
+          "tag": "night_r",
+          "optional": true
+        },
+        {
+          "id": "k_lamp_round",
+          "anchor": "on",
+          "target": "night_l",
+          "optional": true
+        },
+        {
+          "id": "k_lamp_round",
+          "anchor": "on",
+          "target": "night_r",
+          "optional": true
+        },
+        {
+          "id": "k_wardrobe",
+          "anchor": "corner",
+          "prefer": [
+            "west",
+            "east",
+            "north",
+            "south"
+          ],
+          "avoidWindows": true,
+          "cover": "full"
+        },
+        {
+          "id": "k_dresser",
+          "anchor": "wall",
+          "prefer": [
+            "east",
+            "south",
+            "west",
+            "north"
+          ],
+          "cover": "half",
+          "tag": "dresser",
+          "optional": true
+        },
+        {
+          "id": "k_plant",
+          "anchor": "corner",
+          "prefer": [
+            "south",
+            "east",
+            "west",
+            "north"
+          ],
+          "optional": true
+        },
+        {
+          "id": "k_box_open",
+          "anchor": "corner",
+          "prefer": [
+            "north",
+            "east",
+            "west",
+            "south"
+          ],
+          "optional": true,
+          "looted": "scattered_box"
+        },
+        {
+          "id": "k_rug_round",
+          "anchor": "rug",
+          "prefer": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ],
+          "optional": true
+        }
+      ],
+      "variants": {
+        "unmade": {
+          "replaceTags": {
+            "bed": "k_bed_double_unmade",
+            "night_l": "k_nightstand_open"
+          },
+          "description": "Unmade bed, open nightstand drawer, cardboard box"
+        },
+        "single": {
+          "replaceTags": {
+            "bed": "k_bed_single"
+          },
+          "description": "Single bed for narrow bedrooms"
+        },
+        "single_open": {
+          "replaceTags": {
+            "bed": "k_bed_single",
+            "night_l": "k_nightstand_open"
+          },
+          "description": "Single bed with open drawer"
+        }
+      }
+    },
+    "bath": {
+      "description": "Bath or ensuite: tub or shower in a corner, sink/vanity with mirror, toilet; door and path remain clear.",
+      "cover": {
+        "full": [
+          "k_shower"
+        ],
+        "half": [
+          "k_bathtub",
+          "k_bath_sink",
+          "k_bath_vanity"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_bathtub",
+          "anchor": "corner",
+          "prefer": [
+            "south",
+            "west",
+            "north",
+            "east"
+          ],
+          "tag": "bath",
+          "cover": "half"
+        },
+        {
+          "id": "k_bath_sink",
+          "anchor": "wall",
+          "prefer": [
+            "north",
+            "west",
+            "south",
+            "east"
+          ],
+          "tag": "sink",
+          "cover": "half"
+        },
+        {
+          "id": "k_bath_mirror",
+          "anchor": "wall_above",
+          "target": "sink",
+          "y": 1.3,
+          "optional": true
+        },
+        {
+          "id": "k_toilet",
+          "anchor": "wall",
+          "prefer": [
+            "west",
+            "north",
+            "south",
+            "east"
+          ],
+          "tag": "toilet"
+        },
+        {
+          "id": "k_bath_cabinet",
+          "anchor": "corner",
+          "prefer": [
+            "east",
+            "south",
+            "north",
+            "west"
+          ],
+          "optional": true
+        },
+        {
+          "id": "k_rug_round",
+          "anchor": "rug",
+          "prefer": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ],
+          "optional": true
+        }
+      ],
+      "variants": {
+        "shower": {
+          "replaceTags": {
+            "bath": "k_shower",
+            "sink": "k_bath_vanity"
+          },
+          "description": "Ensuite with shower and vanity"
+        }
+      }
+    },
+    "office": {
+      "description": "Office: desk against a wall with dead monitor, desk chair, bookcase and storage.",
+      "cover": {
+        "full": [
+          "k_bookcase"
+        ],
+        "half": [
+          "k_desk"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_desk",
+          "anchor": "wall",
+          "prefer": [
+            "north",
+            "east",
+            "south",
+            "west"
+          ],
+          "tag": "desk",
+          "cover": "half"
+        },
+        {
+          "id": "k_monitor",
+          "anchor": "on",
+          "target": "desk",
+          "offset": [
+            0,
+            -0.12
+          ]
+        },
+        {
+          "id": "k_lamp_round",
+          "anchor": "on",
+          "target": "desk",
+          "offset": [
+            0.43,
+            -0.03
+          ],
+          "optional": true
+        },
+        {
+          "id": "k_chair_desk",
+          "anchor": "front",
+          "target": "desk",
+          "gap": 0.1,
+          "tag": "chair"
+        },
+        {
+          "id": "k_bookcase",
+          "anchor": "corner",
+          "prefer": [
+            "south",
+            "east",
+            "west",
+            "north"
+          ],
+          "avoidWindows": true,
+          "cover": "full",
+          "optional": true
+        },
+        {
+          "id": "k_box_open",
+          "anchor": "corner",
+          "prefer": [
+            "east",
+            "south",
+            "west",
+            "north"
+          ],
+          "optional": true,
+          "looted": "scattered_box"
+        },
+        {
+          "id": "k_plant",
+          "anchor": "corner",
+          "prefer": [
+            "north",
+            "west",
+            "south",
+            "east"
+          ],
+          "optional": true
+        }
+      ],
+      "variants": {
+        "overturned": {
+          "flipTags": [
+            "chair"
+          ],
+          "description": "Office chair overturned beside the desk"
+        }
+      }
+    },
+    "garage": {
+      "status": "planned_3c",
+      "placements": []
+    },
+    "outdoor": {
+      "status": "planned_3c",
+      "placements": []
+    },
+    "basement_family": {
+      "status": "planned_3d",
+      "placements": []
+    },
+    "basement_hall": {
+      "status": "planned_3d",
+      "placements": []
+    },
+    "storage": {
+      "status": "planned_3d",
+      "placements": []
+    }
+  },
+  "roomTypes": {
+    "bedroom": "bedroom",
+    "bath": "bath",
+    "office": "office",
+    "kitchen": "kitchen",
+    "living": "living",
+    "hall": "foyer"
+  },
+  "assets": {
+    "k_kitchen_cabinet": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenCabinet.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_cabinet_drawer": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenCabinetDrawer.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_cabinet_corner": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenCabinetCornerInner.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_sink": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenSink.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_stove": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenStoveElectric.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_fridge": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenFridgeLarge.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_bar": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenBar.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_stool_bar": {
+      "name": "Kenney Furniture Kit 2.0 (stoolBar.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_microwave": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenMicrowave.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_kitchen_coffee": {
+      "name": "Kenney Furniture Kit 2.0 (kitchenCoffeeMachine.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_trashcan": {
+      "name": "Kenney Furniture Kit 2.0 (trashcan.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_tv_modern": {
+      "name": "Kenney Furniture Kit 2.0 (televisionModern.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_tv_cabinet": {
+      "name": "Kenney Furniture Kit 2.0 (cabinetTelevisionDoors.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_rug_rect": {
+      "name": "Kenney Furniture Kit 2.0 (rugRectangle.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_dining_table": {
+      "name": "Kenney Furniture Kit 2.0 (table.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_dining_chair": {
+      "name": "Kenney Furniture Kit 2.0 (chairCushion.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bookcase": {
+      "name": "Kenney Furniture Kit 2.0 (bookcaseOpen.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_washer_dryer": {
+      "name": "Kenney Furniture Kit 2.0 (washerDryerStacked.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_coat_rack": {
+      "name": "Kenney Furniture Kit 2.0 (coatRackStanding.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_doormat": {
+      "name": "Kenney Furniture Kit 2.0 (rugDoormat.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bench": {
+      "name": "Kenney Furniture Kit 2.0 (benchCushionLow.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_side_table_drawers": {
+      "name": "Kenney Furniture Kit 2.0 (sideTableDrawers.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bed_double": {
+      "name": "Kenney Furniture Kit 2.0 (bedDouble.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bed_double_unmade": {
+      "name": "Kenney Furniture Kit 2.0 (bedDouble.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bed_single": {
+      "name": "Kenney Furniture Kit 2.0 (bedSingle.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_nightstand": {
+      "name": "Kenney Furniture Kit 2.0 (cabinetBed.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_nightstand_open": {
+      "name": "Kenney Furniture Kit 2.0 (cabinetBedDrawer.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_dresser": {
+      "name": "Kenney Furniture Kit 2.0 (cabinetTelevisionDoors.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_wardrobe": {
+      "name": "Kenney Furniture Kit 2.0 (bookcaseClosedDoors.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_desk": {
+      "name": "Kenney Furniture Kit 2.0 (desk.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_chair_desk": {
+      "name": "Kenney Furniture Kit 2.0 (chairDesk.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_toilet": {
+      "name": "Kenney Furniture Kit 2.0 (toilet.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bathtub": {
+      "name": "Kenney Furniture Kit 2.0 (bathtub.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_shower": {
+      "name": "Kenney Furniture Kit 2.0 (shower.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bath_sink": {
+      "name": "Kenney Furniture Kit 2.0 (bathroomSink.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bath_vanity": {
+      "name": "Kenney Furniture Kit 2.0 (bathroomCabinetDrawer.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bath_cabinet": {
+      "name": "Kenney Furniture Kit 2.0 (bathroomCabinet.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_bath_mirror": {
+      "name": "Kenney Furniture Kit 2.0 (bathroomMirror.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_lamp_round": {
+      "name": "Kenney Furniture Kit 2.0 (lampRoundTable.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_box_open": {
+      "name": "Kenney Furniture Kit 2.0 (cardboardBoxOpen.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_plant": {
+      "name": "Kenney Furniture Kit 2.0 (pottedPlant.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_rug_round": {
+      "name": "Kenney Furniture Kit 2.0 (rugRound.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_monitor": {
+      "name": "Kenney Furniture Kit 2.0 (computerScreen.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    },
+    "k_lounge_chair": {
+      "name": "Kenney Furniture Kit 2.0 (loungeChair.glb)",
+      "source": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0 1.0"
+    }
+  }
+}
