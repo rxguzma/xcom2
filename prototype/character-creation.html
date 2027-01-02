@@ -125,9 +125,8 @@
   let state = empty(), step = 0, selected = null, saveMessage = "";
 
   function esc(v) {
-    return String(v).replace(/[&<>"']/g, ch => ({
-      "&":"&", "<":"<", ">":">", '"':""", "'":"&#39;"
-    })[ch]);
+    const entities = {38:"amp", 60:"lt", 62:"gt", 34:"quot", 39:"#39"};
+    return String(v).replace(/[&<>"']/g, ch => String.fromCharCode(38) + entities[ch.charCodeAt(0)] + ";");
   }
   function figure(sex) {
     const details = sex === "Woman"
