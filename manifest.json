@@ -79,9 +79,9 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.bc7ebc71.js",
-      "bytes": 19178,
-      "sha256": "bc7ebc71d146520a86bf054c1ae9f0ad7dbfb4e51026547e4c9cdd1b5a233a46"
+      "path": "interiors-app.410bcec2.js",
+      "bytes": 21256,
+      "sha256": "410bcec2b6846608c786b6ed739e03e5c7b02f0a75785373858f5b26e02b25d0"
     },
     "library": {
       "sofa": {
@@ -225,9 +225,9 @@
         "sha256": "49d498c08c50ce012a12529c46bc481cec59e660df7fc7cbf741ca383112ef2a"
       },
       "arch_door_front": {
-        "path": "assets/interiors/lib/arch_door_front.4ab4edfd.glb",
-        "bytes": 181888,
-        "sha256": "4ab4edfd54f659fa2961c91ecb012d839a4d1c56fd17d490b1a44dae3413a547"
+        "path": "assets/interiors/lib/arch_door_front.4e8da2e5.glb",
+        "bytes": 12644,
+        "sha256": "4e8da2e572ca69f02c0766de668de415cb16c9a1546e5047548d6036d9c882af"
       },
       "arch_door_garage": {
         "path": "assets/interiors/lib/arch_door_garage.17e3a558.glb",
@@ -558,12 +558,39 @@
         "path": "assets/interiors/lib/k_monitor_dead.801aa436.glb",
         "bytes": 6232,
         "sha256": "801aa436ab4c96ca2eaa1fc711a8ef1e7493f11d8c4230fce5abe0edcdf9afc0"
+      },
+      "k_dining_table_round": {
+        "path": "assets/interiors/lib/k_dining_table_round.d4a4afa8.glb",
+        "bytes": 5896,
+        "sha256": "d4a4afa8733b2f8c95a0c494cefeec7810729806e802dc183ff29a5542b85bb7"
       }
     },
     "scenes": [
       {
+        "id": "boulder_24th",
+        "name": "Boulder · 2991 24th St",
+        "path": "assets/interiors/boulder_24th.edfef1f5.json",
+        "bytes": 44457,
+        "sha256": "edfef1f5539aab2bd12cc977a4b7af336685bb676ec386b62e7f40679531f864",
+        "layout": {
+          "path": "assets/interiors/boulder_24th_layout.3b4e5372.json",
+          "bytes": 24372,
+          "sha256": "3b4e537237ef5c76cab78993086b3f46caa0376c387c48c5bc61bb2698a61f56"
+        },
+        "levels": [
+          {
+            "id": "first",
+            "name": "1st Floor",
+            "elev": 0,
+            "path": "assets/interiors/boulder_24th_first.f95c8f50.glb",
+            "bytes": 335852,
+            "sha256": "f95c8f505a663fd3df2fe821b196d278b8f764ea00af3e0d8e376d08e692a9fd"
+          }
+        ]
+      },
+      {
         "id": "boulder_16th_unit5_cp4",
-        "name": "Boulder #5 \u00b7 Exterior",
+        "name": "Boulder #5 · Exterior",
         "path": "assets/interiors/boulder_16th.a57dea9a.json",
         "bytes": 33960,
         "sha256": "a57dea9a70d662002137fc63a9a0e625dff572902a33d92138ecd1c1d341c433",
@@ -575,7 +602,7 @@
       },
       {
         "id": "aurora_house_cp3b",
-        "name": "Aurora \u00b7 Whole House (3b)",
+        "name": "Aurora · Whole House (3b)",
         "path": "assets/interiors/aurora_house.9e5bbef3.json",
         "bytes": 30770,
         "sha256": "9e5bbef3286d99df3ef10c1fda272623cfac35b64f255278d506e9ef4f4b8592",
@@ -607,9 +634,9 @@
       "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
     },
     "kits": {
-      "path": "assets/interiors/lib/kits.ec93769f.json",
-      "bytes": 45089,
-      "sha256": "ec93769f1b4b5af7137cb4e56bb1840848b6e76bd1450cb6ccc39c57bb5ddef2"
+      "path": "assets/interiors/lib/kits.347e646c.json",
+      "bytes": 45971,
+      "sha256": "347e646cca53ce71cf81cc4fb18183533c7cb8d6def58ee792d55c073f940573"
     }
   }
 }
