@@ -79,9 +79,9 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.d4d1d327.js",
-      "bytes": 19231,
-      "sha256": "d4d1d32732eb350a890f0860335598126e30e47ba8d3458f60a56dfc73e31d47"
+      "path": "interiors-app.bc7ebc71.js",
+      "bytes": 19178,
+      "sha256": "bc7ebc71d146520a86bf054c1ae9f0ad7dbfb4e51026547e4c9cdd1b5a233a46"
     },
     "library": {
       "sofa": {
@@ -561,6 +561,18 @@
       }
     },
     "scenes": [
+      {
+        "id": "boulder_16th_unit5_cp2",
+        "name": "Boulder \u00b7 961 16th St #5 (Empty)",
+        "path": "assets/interiors/boulder_16th.e1ae1dbe.json",
+        "bytes": 3482,
+        "sha256": "e1ae1dbebdf8629b89a9ca70cfd208e16cbd40f4c58ecbbdc73d1b60db4d0973",
+        "tiles": [
+          5,
+          4
+        ],
+        "tileMeters": 1.5
+      },
       {
         "id": "aurora_house_cp3b",
         "name": "Aurora \u00b7 Whole House (3b)",
