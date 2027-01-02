@@ -1,0 +1,408 @@
+{
+  "assets": {
+    "mechanic": {
+      "path": "assets/mechanic.3c275b83.bin",
+      "bytes": 886815,
+      "sha256": "3c275b83c30003bb380ea0c01d1ba4249f7d96fabfefc8bb23c0ff612a8933f2"
+    },
+    "mechanicTex": {
+      "path": "assets/mechanicTex.485e3bb4.bin",
+      "bytes": 553867,
+      "sha256": "485e3bb4e49a0fb7eb9feae8274a5998d39c5c35005ead7129e9791abb103faf"
+    },
+    "mechanicRig": {
+      "path": "assets/mechanicRig.a0cedb89.bin",
+      "bytes": 131411,
+      "sha256": "a0cedb89c2df726f390271e4436496795043b1ab99c5e4acd7483c92f72302d3"
+    },
+    "mechanicNrm": {
+      "path": "assets/mechanicNrm.37adaa5f.bin",
+      "bytes": 403073,
+      "sha256": "37adaa5fb18f5df9e3ee8248b21b6e84cbfcee2ec734063da3c9098bd2e7c33a"
+    },
+    "mechanicRough": {
+      "path": "assets/mechanicRough.8ea0c6f0.bin",
+      "bytes": 40947,
+      "sha256": "8ea0c6f0eb4b6ccb2848fbc2bc378dfeb4a5b3fa9aec1c916146835a94a90df9"
+    },
+    "dirtBike": {
+      "path": "assets/dirtBike.8cc7fd7b.bin",
+      "bytes": 339391,
+      "sha256": "8cc7fd7b9a15e688daccb281d34caf7ed01ec0f74c1b878ac0183f209b47469c"
+    },
+    "dirtBikeTex": {
+      "path": "assets/dirtBikeTex.fae9f5b6.bin",
+      "bytes": 757,
+      "sha256": "fae9f5b64850826fbf90ca43819f6d291725d67ede3ba6436fe224f2fb0685db"
+    },
+    "commuterBike": {
+      "path": "assets/commuterBike.cd59836e.bin",
+      "bytes": 256041,
+      "sha256": "cd59836e891b12f779c61b076ef9715529b8b68f96315731eade7476eaba8b81"
+    },
+    "commuterBikeTex": {
+      "path": "assets/commuterBikeTex.0efd95ad.bin",
+      "bytes": 1246,
+      "sha256": "0efd95ad5088dcfcbaf21a0fa00a1e63711d82f3c222b1cefc378506fc39f2f8"
+    }
+  },
+  "files": [
+    [
+      "assets/inter-400.woff",
+      24292
+    ],
+    [
+      "assets/inter-700.woff",
+      24956
+    ],
+    [
+      "assets/barlow-700.woff",
+      24300
+    ],
+    [
+      "assets/background.png",
+      1992615
+    ],
+    [
+      "assets/photo.webp",
+      42954
+    ],
+    [
+      "assets/standby.webp",
+      59882
+    ]
+  ],
+  "app": {
+    "path": "app.ddd1a56e.js",
+    "bytes": 75859,
+    "sha256": "ddd1a56e15df0744309711fc27dffe72ab03a93bbf69a7c2e7e1a1afadac8852"
+  },
+  "interiors": {
+    "app": {
+      "path": "interiors-app.d4d1d327.js",
+      "bytes": 19231,
+      "sha256": "d4d1d32732eb350a890f0860335598126e30e47ba8d3458f60a56dfc73e31d47"
+    },
+    "library": {
+      "sofa": {
+        "path": "assets/interiors/lib/sofa.03509b67.glb",
+        "bytes": 254724,
+        "sha256": "03509b679b3acde8d9aca952a32993bbaef001bc284c985b2353fa8cbb70cb01"
+      },
+      "armchair": {
+        "path": "assets/interiors/lib/armchair.9fa34a2c.glb",
+        "bytes": 237504,
+        "sha256": "9fa34a2c403dcf569de84124321c801d54cdeb3c251807add791ca162081e050"
+      },
+      "ottoman": {
+        "path": "assets/interiors/lib/ottoman.a3cc9967.glb",
+        "bytes": 232260,
+        "sha256": "a3cc99674aea224ffaee15ab25ff0148e77158a97b44fac8978b1693e386c7bd"
+      },
+      "coffee_table": {
+        "path": "assets/interiors/lib/coffee_table.fddd49b4.glb",
+        "bytes": 297224,
+        "sha256": "fddd49b437976d8cf4907584d66e5105ee132497b3fbb66561c176c1012ff678"
+      },
+      "side_table": {
+        "path": "assets/interiors/lib/side_table.1d5911d5.glb",
+        "bytes": 165812,
+        "sha256": "1d5911d5b132c9bfccdb432409b56302a74beea784118a9c8f001c91c1d54b99"
+      },
+      "side_table_tall": {
+        "path": "assets/interiors/lib/side_table_tall.d1d7e4ef.glb",
+        "bytes": 123196,
+        "sha256": "d1d7e4efc0cdbe704adf8138f71cf28a9b8804ac3fb612c11cc9c00e68addc6a"
+      },
+      "lamp": {
+        "path": "assets/interiors/lib/lamp.b2ad612d.glb",
+        "bytes": 202312,
+        "sha256": "b2ad612d2018a4b24f304e51b6c0cf76424cda5fdb11cd6a60a311ed406da131"
+      },
+      "tv_flatscreen": {
+        "path": "assets/interiors/lib/tv_flatscreen.8fc61f69.glb",
+        "bytes": 9948,
+        "sha256": "8fc61f69e5e037df47df9d81d81e949747bb5f867fabeb3906735057e9c3c005"
+      },
+      "rug_living": {
+        "path": "assets/interiors/lib/rug_living.8f56883b.glb",
+        "bytes": 47284,
+        "sha256": "8f56883ba68ed3dd9bb875d7528bbce2b81bc1171f783f6b62662ec84624190d"
+      },
+      "cardboard_box": {
+        "path": "assets/interiors/lib/cardboard_box.fd1d8430.glb",
+        "bytes": 180952,
+        "sha256": "fd1d8430cab6327a6e8d70fd2862de15a6fa96dcc514af0e6353db93494c9eb7"
+      },
+      "vase": {
+        "path": "assets/interiors/lib/vase.b93617c4.glb",
+        "bytes": 86684,
+        "sha256": "b93617c4201fa33f0c2e547ea78cc64b589baf1e682ce9ef5ed372492df3da56"
+      },
+      "shelf": {
+        "path": "assets/interiors/lib/shelf.b38618a5.glb",
+        "bytes": 244976,
+        "sha256": "b38618a501cb0ca8f4e9811a8f81d4078f21d95cb880b5254122a61591c1166b"
+      },
+      "bicycle": {
+        "path": "assets/interiors/lib/bicycle.21d13933.glb",
+        "bytes": 371784,
+        "sha256": "21d13933a89564fd6b853ba3f2a7ea85d95effd8bfbb7323e6856f972bffd51d"
+      },
+      "cement_bag": {
+        "path": "assets/interiors/lib/cement_bag.2d946eb8.glb",
+        "bytes": 45356,
+        "sha256": "2d946eb8c04a544e76004ee105b54bb0f04d78539f1eb39d0609ca7f85042133"
+      },
+      "covered_car": {
+        "path": "assets/interiors/lib/covered_car.c867f119.glb",
+        "bytes": 242008,
+        "sha256": "c867f1198d2adedefcc4119beae43ccedf55cca042dcac7d1da7d7afad9cf544"
+      },
+      "gas_can": {
+        "path": "assets/interiors/lib/gas_can.aef23f26.glb",
+        "bytes": 118804,
+        "sha256": "aef23f26df07662be8c4f39f59d9e44cdbba4730e86d4938ca16218e813982a4"
+      },
+      "ladder": {
+        "path": "assets/interiors/lib/ladder.5593c315.glb",
+        "bytes": 147156,
+        "sha256": "5593c31578873781a0173abfbca1a576c9b27a3baa0bca1d682871c488a5e1cd"
+      },
+      "metal_shelving": {
+        "path": "assets/interiors/lib/metal_shelving.13419499.glb",
+        "bytes": 113720,
+        "sha256": "134194997094ceda043c44e113c77a3ccbc6bfe15429e099432e41a77b7b2de1"
+      },
+      "paint_cans": {
+        "path": "assets/interiors/lib/paint_cans.3c6910b6.glb",
+        "bytes": 100004,
+        "sha256": "3c6910b6c6de2fdc683851861154c682faf2da978b24a51e0bfdbc85595a3284"
+      },
+      "sandbag_barricade": {
+        "path": "assets/interiors/lib/sandbag_barricade.df27712a.glb",
+        "bytes": 57976,
+        "sha256": "df27712aa0c4587ad3e8bdfe86fd029385981ec0bd06ccf2ead48cc77b058607"
+      },
+      "tire": {
+        "path": "assets/interiors/lib/tire.7bf5a20f.glb",
+        "bytes": 101724,
+        "sha256": "7bf5a20fefaf066e433142673eb03342953c79affe983428771f56840d75b4c1"
+      },
+      "tool_cart": {
+        "path": "assets/interiors/lib/tool_cart.56f770f9.glb",
+        "bytes": 188340,
+        "sha256": "56f770f9e434d4098eff2d27622fdfcbc972e324c897846c64cb33676441e4ef"
+      },
+      "tool_chest": {
+        "path": "assets/interiors/lib/tool_chest.d208fc6b.glb",
+        "bytes": 179920,
+        "sha256": "d208fc6bcc12db0560e4792cf167aeeaac3477e3e80d1c35d5bfd439affc61ca"
+      },
+      "trash_cans": {
+        "path": "assets/interiors/lib/trash_cans.b4636158.glb",
+        "bytes": 268792,
+        "sha256": "b46361589db95d761543aed917fbd316d438345d976dbb1cd0c23a42c0b7395e"
+      },
+      "workbench": {
+        "path": "assets/interiors/lib/workbench.e5ba8e9a.glb",
+        "bytes": 374572,
+        "sha256": "e5ba8e9ac0cadc2144c45fdc2bfd6ad88a9b8e5b8bc6662971f5997e32af9cdf"
+      },
+      "sedan": {
+        "path": "assets/interiors/lib/sedan.9c69f93c.glb",
+        "bytes": 620188,
+        "sha256": "9c69f93c29f79133eafda42237b39d02b76a4bf339d026082075ecd1baa6b8aa"
+      },
+      "garage_shelf": {
+        "path": "assets/interiors/lib/garage_shelf.f4e1a5fb.glb",
+        "bytes": 227816,
+        "sha256": "f4e1a5fb2e23569132855edeb9425db82cc46ed16eb79f3b57eddcfc867559ae"
+      },
+      "arch_door_interior": {
+        "path": "assets/interiors/lib/arch_door_interior.49d498c0.glb",
+        "bytes": 197504,
+        "sha256": "49d498c08c50ce012a12529c46bc481cec59e660df7fc7cbf741ca383112ef2a"
+      },
+      "arch_door_front": {
+        "path": "assets/interiors/lib/arch_door_front.4ab4edfd.glb",
+        "bytes": 181888,
+        "sha256": "4ab4edfd54f659fa2961c91ecb012d839a4d1c56fd17d490b1a44dae3413a547"
+      },
+      "arch_door_garage": {
+        "path": "assets/interiors/lib/arch_door_garage.17e3a558.glb",
+        "bytes": 184380,
+        "sha256": "17e3a55852917401c01150d9e0d27aec9525aab2652b92bef36b38d0ff60770d"
+      },
+      "arch_door_sliding": {
+        "path": "assets/interiors/lib/arch_door_sliding.395d55c0.glb",
+        "bytes": 216648,
+        "sha256": "395d55c0d5ed69b17d3697b7da9aceb84597bbd4037118807b820b591ccd9422"
+      },
+      "arch_window": {
+        "path": "assets/interiors/lib/arch_window.ee259a01.glb",
+        "bytes": 168012,
+        "sha256": "ee259a0162b2a332437ff31e6d9b47a30e1d2500f25dcc42996078c9c1e107f9"
+      },
+      "arch_stairs": {
+        "path": "assets/interiors/lib/arch_stairs.0033402f.glb",
+        "bytes": 188552,
+        "sha256": "0033402f4fca39be56654f9686018e6c364f5feecb88808305d0a65fd8bf9aa4"
+      },
+      "arch_door_open": {
+        "path": "assets/interiors/lib/arch_door_open.ca30618e.glb",
+        "bytes": 198388,
+        "sha256": "ca30618e229cd9838b6f28a4b844d3de138ff33b04add493b622487315d0719a"
+      },
+      "k_kitchen_cabinet": {
+        "path": "assets/interiors/lib/k_kitchen_cabinet.dbf4d8da.glb",
+        "bytes": 9576,
+        "sha256": "dbf4d8da29bac31c91a96eaa9c4e091899863afef822878f50a4790d3c671f4b"
+      },
+      "k_kitchen_cabinet_drawer": {
+        "path": "assets/interiors/lib/k_kitchen_cabinet_drawer.b2c281eb.glb",
+        "bytes": 12840,
+        "sha256": "b2c281eb524028e1a8cc2962b5d50a6c85fe162453a5cd1ecf2dd6c5ee067ce7"
+      },
+      "k_kitchen_cabinet_corner": {
+        "path": "assets/interiors/lib/k_kitchen_cabinet_corner.494bdba5.glb",
+        "bytes": 5396,
+        "sha256": "494bdba5bd851646b74142fdc5336aa755fbfae0613007bd6185046919c0ec47"
+      },
+      "k_kitchen_sink": {
+        "path": "assets/interiors/lib/k_kitchen_sink.f85ecacc.glb",
+        "bytes": 23000,
+        "sha256": "f85ecaccca22fc92338963ef7539d9ce45aa97e45c0acac598a6a49b641cbac1"
+      },
+      "k_kitchen_stove": {
+        "path": "assets/interiors/lib/k_kitchen_stove.d7504b45.glb",
+        "bytes": 22228,
+        "sha256": "d7504b45c9e18df0cea5428f609a8cca34ee01e1a6a6ec76bc9bdf645fe915d0"
+      },
+      "k_kitchen_fridge": {
+        "path": "assets/interiors/lib/k_kitchen_fridge.e589bd55.glb",
+        "bytes": 26612,
+        "sha256": "e589bd55115482bf207dad512147bae48d91b8fa2692fecc1746fd0b814dc2fe"
+      },
+      "k_kitchen_bar": {
+        "path": "assets/interiors/lib/k_kitchen_bar.280d60d7.glb",
+        "bytes": 6916,
+        "sha256": "280d60d751e6489abf0d2b9de16bb1c68637f281e37371ca15382ab734701c2f"
+      },
+      "k_stool_bar": {
+        "path": "assets/interiors/lib/k_stool_bar.8d6f2953.glb",
+        "bytes": 11320,
+        "sha256": "8d6f29532f66f94d6e0a9445f6332ae8df2e61766e196d76b446fd175f6349b1"
+      },
+      "k_kitchen_microwave": {
+        "path": "assets/interiors/lib/k_kitchen_microwave.f717c001.glb",
+        "bytes": 11692,
+        "sha256": "f717c001535b32aa253a6d27c9f2095c1f3d70a1fbb42b9d17d1dc22e99d3b99"
+      },
+      "k_kitchen_coffee": {
+        "path": "assets/interiors/lib/k_kitchen_coffee.afb732b8.glb",
+        "bytes": 12760,
+        "sha256": "afb732b80c1fb44f100a3d8d088c97243df4c0623e74fc349e7328c177bfc468"
+      },
+      "k_trashcan": {
+        "path": "assets/interiors/lib/k_trashcan.d737b66e.glb",
+        "bytes": 6572,
+        "sha256": "d737b66ee653cd5146d60fffa0a3ac204abeda79068b647fab73dcbe56ade0c3"
+      },
+      "k_tv_modern": {
+        "path": "assets/interiors/lib/k_tv_modern.d04708b8.glb",
+        "bytes": 6216,
+        "sha256": "d04708b8a853878fafc03fe7e12854f543cd7464a69fea6f6a3635b975fb7100"
+      },
+      "k_tv_cabinet": {
+        "path": "assets/interiors/lib/k_tv_cabinet.8ffe8fd4.glb",
+        "bytes": 13968,
+        "sha256": "8ffe8fd4403583117e11179758baea59534664f2a9cb77ea9890b3054d90451c"
+      },
+      "k_rug_rect": {
+        "path": "assets/interiors/lib/k_rug_rect.272adc28.glb",
+        "bytes": 3548,
+        "sha256": "272adc2849606f6b8643ddf8a2a36bcedbedd683f9e7df872e86e99f720a51d8"
+      },
+      "k_dining_table": {
+        "path": "assets/interiors/lib/k_dining_table.7af24068.glb",
+        "bytes": 7836,
+        "sha256": "7af24068c96195da22a0de8f8bff8798167dad62f70e0a208b4367398edc430d"
+      },
+      "k_dining_chair": {
+        "path": "assets/interiors/lib/k_dining_chair.62766861.glb",
+        "bytes": 12420,
+        "sha256": "627668615e494c4fce36d0e24f18eb53c7e5137f33fca38f81c2e0d1da0f62dd"
+      },
+      "k_bookcase": {
+        "path": "assets/interiors/lib/k_bookcase.236f475b.glb",
+        "bytes": 17268,
+        "sha256": "236f475bca3c10a674b90697df9157cbf94435ffaddfda22ba1113d93dedf87e"
+      },
+      "k_washer_dryer": {
+        "path": "assets/interiors/lib/k_washer_dryer.7af2d861.glb",
+        "bytes": 60324,
+        "sha256": "7af2d861bf649f8913466b6049f0d467a6b97bac5fc7e410035ea7ca54548ee8"
+      },
+      "k_coat_rack": {
+        "path": "assets/interiors/lib/k_coat_rack.72b79d41.glb",
+        "bytes": 12088,
+        "sha256": "72b79d41a720780e3b89aa4763879ce2acb45423a788401bd0ec228689dc735a"
+      },
+      "k_doormat": {
+        "path": "assets/interiors/lib/k_doormat.7215250b.glb",
+        "bytes": 12404,
+        "sha256": "7215250b0442a72c3a722d730ac22dd28111910198dc3dd9770aac814b662d9a"
+      },
+      "k_bench": {
+        "path": "assets/interiors/lib/k_bench.4955e3f5.glb",
+        "bytes": 10396,
+        "sha256": "4955e3f5c4bd20746c7954c7df3207d0019d25858c89c792102666a540b85e50"
+      },
+      "k_side_table_drawers": {
+        "path": "assets/interiors/lib/k_side_table_drawers.9810438b.glb",
+        "bytes": 16360,
+        "sha256": "9810438ba44cef747c11b06c547aabf55eadc0af61beb23fa988b2ad4bc5ab14"
+      }
+    },
+    "scenes": [
+      {
+        "id": "aurora_house_cp3a",
+        "name": "Aurora \u00b7 Whole House (3a)",
+        "path": "assets/interiors/aurora_house.51e21a17.json",
+        "bytes": 20409,
+        "sha256": "51e21a17ffd30c53c3df94264f7dbfa798ef9c2624086d47ddf90534d63ac7d6",
+        "tiles": [
+          8,
+          16
+        ],
+        "tileMeters": 1.5
+      }
+    ],
+    "first": {
+      "path": "assets/interiors/aurora_house_first.f9260161.glb",
+      "bytes": 422068,
+      "sha256": "f926016137700731975f56c632117eb80bf096621c3d7a2b38ffa5e73b818a76"
+    },
+    "basement": {
+      "path": "assets/interiors/aurora_house_basement.a5f49986.glb",
+      "bytes": 262964,
+      "sha256": "a5f49986a79066167dad99950431daaf668ca65818578284a2636887ad556bf0"
+    },
+    "layout": {
+      "path": "assets/interiors/layout_v3.6d08dd28.json",
+      "bytes": 54205,
+      "sha256": "6d08dd28b29e57710fab717425cf33ffbf4ca02e3b710bd79e01731e38cdbf04"
+    },
+    "plan": {
+      "path": "assets/interiors/plan_grid_v3.18db776d.png",
+      "bytes": 324078,
+      "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
+    },
+    "kits": {
+      "path": "assets/interiors/lib/kits.026a1bd6.json",
+      "bytes": 10848,
+      "sha256": "026a1bd63a972383f6435fb6122dbdb6aaf4e4c4221520cd73024cf768a5a505"
+    }
+  }
+}
