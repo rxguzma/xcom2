@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" class="still">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102127">
+<title>Soldier 01 · Modular wardrobe</title>
+<style id="xcom-shell-style">html,body{margin:0;width:100%;height:100%;background:#05171e;color:#f2fcff;font:14px -apple-system,system-ui,sans-serif}</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+<script>
+(function(){
+ const interiors=location.hash==='#interiors';
+ if(!interiors)return;
+ document.documentElement.classList.remove('still');
+ document.querySelector('meta[name="viewport"]').content='width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no';
+ document.querySelector('meta[name="theme-color"]').content='#0d1b22';
+ document.title='XCOM Interiors';
+ document.getElementById('xcom-shell-style').textContent="html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0a141a;color:#e8f6fb;font:14px -apple-system,system-ui,sans-serif}#label{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#7bd8ef}";
+})();
+</script>
+<style id="xcom-mode-style">
+nav#xcom-mode-switch{position:fixed!important;z-index:2147483647!important;display:flex!important;gap:2px!important;padding:3px!important;box-sizing:border-box!important;background:rgba(5,23,30,.92)!important;border:1px solid rgba(140,223,241,.45)!important;border-radius:5px!important;margin:0!important;bottom:calc(136px + env(safe-area-inset-bottom))!important;left:50%!important;right:auto!important;top:auto!important;transform:translateX(-50%)!important;pointer-events:auto!important}
+nav#xcom-mode-switch button{box-sizing:border-box!important;display:block!important;position:static!important;margin:0!important;padding:5px 9px!important;min-width:0!important;min-height:28px!important;width:auto!important;height:auto!important;border:0!important;border-radius:3px!important;background:transparent!important;color:#c8dce0!important;font:600 10px/1.2 -apple-system,system-ui,sans-serif!important;letter-spacing:.05em!important;text-transform:uppercase!important;white-space:nowrap!important;cursor:pointer!important;clip-path:none!important;box-shadow:none!important;text-shadow:none!important;touch-action:manipulation!important}
+nav#xcom-mode-switch button[aria-pressed="true"]{background:#28b8d2!important;color:#06171d!important}
+nav#xcom-mode-switch[data-mode="interiors"]{top:calc(10px + env(safe-area-inset-top))!important;right:calc(10px + env(safe-area-inset-right))!important;bottom:auto!important;left:auto!important;transform:none!important}
+</style>
+</head>
+<body>
+<div class="stillmsg" id="label" role="status">Loading…</div>
+<!-- Grab3D · https://grab3d.com/models/characters/man-base-character/ · CC0-1.0 -->
+<nav id="xcom-mode-switch" aria-label="View">
+ <button type="button" data-xcom-mode="soldier" aria-pressed="true">SOLDIER</button>
+ <button type="button" data-xcom-mode="interiors" aria-pressed="false">INTERIORS</button>
+</nav>
+<script>
+(function(){
+ const current=location.hash==='#interiors'?'interiors':'soldier';
+ const nav=document.getElementById('xcom-mode-switch');
+ nav.dataset.mode=current;
+ if(current==='interiors'){
+  const l=document.getElementById('label');
+  l.removeAttribute('class');
+  l.textContent='Loading interior…';
+ }
+ nav.querySelectorAll('button').forEach(function(btn){
+  const mode=btn.dataset.xcomMode;
+  btn.setAttribute('aria-pressed',String(mode===current));
+  btn.addEventListener('click',function(){
+   if(mode===current)return;
+   location.hash='#'+mode;
+   location.reload();
+  });
+ });
+ window.addEventListener('hashchange',function(){
+  const next=location.hash==='#interiors'?'interiors':'soldier';
+  if(next!==current)location.reload();
+ });
+})();
+</script>
+<script>
+if(location.hash!=='#interiors'){
+// Thin shell: the app (styles, markup and code) is loaded from the xcom2 repo, listed in manifest.json.
+(async()=>{
+ const bases=['https://raw.githubusercontent.com/rxguzma/xcom2/main/','https://cdn.jsdelivr.net/gh/rxguzma/xcom2@main/'];
+ const fail=msg=>{const l=document.getElementById('label');if(l)l.textContent=msg;};
+ async function get(path,manifest){
+  for(const base of bases){
+   try{
+    const res=await fetch(base+path+(manifest?'?t='+Date.now():''),manifest?{cache:'no-store'}:undefined);
+    if(res.ok)return res;
+   }catch{}
+  }
+  return null;
+ }
+ try{
+  const mr=await get('manifest.json',true);
+  if(!mr)throw Error('manifest');
+  const m=await mr.json();
+  const app=m.app;
+  if(!app||!app.path)throw Error('app entry');
+  const ar=await get(app.path,false);
+  if(!ar)throw Error('app');
+  const buf=await ar.arrayBuffer();
+  if(app.bytes&&buf.byteLength!==app.bytes)throw Error('app size');
+  const code=new TextDecoder().decode(buf);
+  const s=document.createElement('script');
+  s.textContent=code;
+  document.body.appendChild(s);
+ }catch(err){
+  console.error(err);
+  fail('Assets not reachable. The xcom2 repo must be public.');
+ }
+})();
+}
+</script>
+<script type="module">
+if(location.hash==='#interiors'){
+// Thin shell: loads manifest.json and the versioned interiors viewer app from rxguzma/xcom2.
+const bases=['https://raw.githubusercontent.com/rxguzma/xcom2/main/','https://cdn.jsdelivr.net/gh/rxguzma/xcom2@main/'];
+const fail=msg=>{const l=document.getElementById('label');if(l)l.textContent=msg;};
+async function get(path,bust){
+  for(const base of bases){
+    try{
+      const res=await fetch(base+path+(bust?'?t='+Date.now():''),bust?{cache:'no-store'}:undefined);
+      if(res.ok)return {res,base};
+    }catch{}
+  }
+  return null;
+}
+try{
+  const mr=await get('manifest.json',true);
+  if(!mr)throw Error('manifest');
+  const m=await mr.res.json();
+  const app=m.interiors&&m.interiors.app;
+  if(!app||!app.path)throw Error('interiors app entry');
+  const ar=await get(app.path,false);
+  if(!ar)throw Error('app');
+  const buf=await ar.res.arrayBuffer();
+  if(app.bytes&&buf.byteLength!==app.bytes)throw Error('app size');
+  const code=new TextDecoder().decode(buf);
+  window.__XCOM_INTERIORS__={manifest:m,bases,get};
+  const blobUrl=URL.createObjectURL(new Blob([code],{type:'text/javascript'}));
+  await import(blobUrl);
+  URL.revokeObjectURL(blobUrl);
+}catch(err){
+  console.error(err);
+  fail('Interiors assets not reachable. The xcom2 repo must be public.');
+}
+}
+</script>
+</body>
+</html>
