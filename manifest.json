@@ -59,20 +59,82 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.31dec840.js",
-      "bytes": 14118,
-      "sha256": "31dec840e8e8adfce0269b78886f82c2d7b67eb6401675652899a421130622c7"
+      "path": "interiors-app.65f685a6.js",
+      "bytes": 16170,
+      "sha256": "65f685a6f928f3647dd336d31ad773198155a725e389852fb17f66d2b186c3cd"
+    },
+    "library": {
+      "sofa": {
+        "path": "assets/interiors/lib/sofa.03509b67.glb",
+        "bytes": 254724,
+        "sha256": "03509b679b3acde8d9aca952a32993bbaef001bc284c985b2353fa8cbb70cb01"
+      },
+      "armchair": {
+        "path": "assets/interiors/lib/armchair.9fa34a2c.glb",
+        "bytes": 237504,
+        "sha256": "9fa34a2c403dcf569de84124321c801d54cdeb3c251807add791ca162081e050"
+      },
+      "ottoman": {
+        "path": "assets/interiors/lib/ottoman.a3cc9967.glb",
+        "bytes": 232260,
+        "sha256": "a3cc99674aea224ffaee15ab25ff0148e77158a97b44fac8978b1693e386c7bd"
+      },
+      "coffee_table": {
+        "path": "assets/interiors/lib/coffee_table.fddd49b4.glb",
+        "bytes": 297224,
+        "sha256": "fddd49b437976d8cf4907584d66e5105ee132497b3fbb66561c176c1012ff678"
+      },
+      "side_table": {
+        "path": "assets/interiors/lib/side_table.1d5911d5.glb",
+        "bytes": 165812,
+        "sha256": "1d5911d5b132c9bfccdb432409b56302a74beea784118a9c8f001c91c1d54b99"
+      },
+      "side_table_tall": {
+        "path": "assets/interiors/lib/side_table_tall.d1d7e4ef.glb",
+        "bytes": 123196,
+        "sha256": "d1d7e4efc0cdbe704adf8138f71cf28a9b8804ac3fb612c11cc9c00e68addc6a"
+      },
+      "lamp": {
+        "path": "assets/interiors/lib/lamp.b2ad612d.glb",
+        "bytes": 202312,
+        "sha256": "b2ad612d2018a4b24f304e51b6c0cf76424cda5fdb11cd6a60a311ed406da131"
+      },
+      "tv_flatscreen": {
+        "path": "assets/interiors/lib/tv_flatscreen.8fc61f69.glb",
+        "bytes": 9948,
+        "sha256": "8fc61f69e5e037df47df9d81d81e949747bb5f867fabeb3906735057e9c3c005"
+      },
+      "rug_living": {
+        "path": "assets/interiors/lib/rug_living.8f56883b.glb",
+        "bytes": 47284,
+        "sha256": "8f56883ba68ed3dd9bb875d7528bbce2b81bc1171f783f6b62662ec84624190d"
+      },
+      "cardboard_box": {
+        "path": "assets/interiors/lib/cardboard_box.fd1d8430.glb",
+        "bytes": 180952,
+        "sha256": "fd1d8430cab6327a6e8d70fd2862de15a6fa96dcc514af0e6353db93494c9eb7"
+      },
+      "vase": {
+        "path": "assets/interiors/lib/vase.b93617c4.glb",
+        "bytes": 86684,
+        "sha256": "b93617c4201fa33f0c2e547ea78cc64b589baf1e682ce9ef5ed372492df3da56"
+      },
+      "shelf": {
+        "path": "assets/interiors/lib/shelf.b38618a5.glb",
+        "bytes": 244976,
+        "sha256": "b38618a501cb0ca8f4e9811a8f81d4078f21d95cb880b5254122a61591c1166b"
+      }
     },
     "scenes": [
       {
-        "id": "aurora_kitchen",
-        "name": "Aurora Ranch · Kitchen",
-        "path": "assets/interiors/aurora_kitchen.21cd4dbe.glb",
-        "bytes": 4790400,
-        "sha256": "21cd4dbee08bd390870a9c5a93472f62a45c4a01162ae19fe7b59e4d6d7049a1",
+        "id": "aurora_ranch",
+        "name": "Aurora · Kitchen & Living",
+        "path": "assets/interiors/aurora_ranch.06cc4a71.json",
+        "bytes": 3860,
+        "sha256": "06cc4a7136a8b907bf0d72924d305b4901930a24ca5e35fc53a9274a291d0068",
         "tiles": [
           4,
-          4
+          8
         ],
         "tileMeters": 1.5
       }
