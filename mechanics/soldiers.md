@@ -223,7 +223,7 @@
 
 ## Sex differences (approved 2027-01-01)
 
-- **Men:** +1 HP and +1 Mobility on top of the rookie baseline. Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
+- **Men:** +1 Iron (may go above the 3 starting range; stat cap 5). Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
 - **Women:** +1 Heart on top of the starting spread. This can raise Heart above 3, the same way a background bonus can; the stat cap remains 5. Once per mission, re-roll the action die (d6) on a **Heart** or **Wits** action roll.
 - The five Ironsworn stats and the 3/2/2/1/1 spread are the same for everyone; backgrounds and the spread still drive individual differences. **CHANGE — player request; re-rolls keep the small 1–3 stat scale intact.**
 
@@ -253,6 +253,7 @@
 21. Survivors, including founders, start with no gear and 0 assets; gear is found during play and 1 free asset is earned in early missions.
 22. Drop Will entirely: remove it from derived stats, the Heart +5 Will bonus, and anything else referencing Will. Keep the stress system exactly as it is.
 23. Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.
+25. Men's bonus changes from +1 HP and +1 Mobility to +1 Iron (may exceed the 3 starting range; cap 5), matching women's +1 Heart. Both re-roll rules stay unchanged.
 24. Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules.
 
 ## Approved details (2027-01-01)

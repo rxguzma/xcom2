@@ -1180,8 +1180,9 @@
     "status": "APPROVED 2027-01-01",
     "label": "CHANGE — player request",
     "male": {
-      "hp": 1,
-      "mobility": 1,
+      "iron": 1,
+      "iron_may_exceed_starting_range": true,
+      "stat_cap": 5,
       "reroll_action_die_per_mission": 1,
       "reroll_stats": [
         "iron",
