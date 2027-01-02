@@ -85,3 +85,5 @@ jobs:
 # rerun: decode Aurora checkpoint 2b cameras
 
 # rerun: decode Bike pose rig and motorcycle assets
+
+# rerun: decode corrected Bike pose rig and dirt bike texture
