@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171713">
+<title>Walking XCOM — Create a survivor</title>
+<style>
+  :root { color-scheme: dark; --bg:#171713; --panel:#24231d; --line:#494537; --text:#e4dcc8; --muted:#b1a993; --accent:#d99a4e; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; min-height:100%; background:var(--bg); color:var(--text); }
+  body { font-family: ui-monospace, "Courier New", monospace; line-height:1.35; }
+  main { width:100%; max-width:480px; min-height:100vh; min-height:100dvh; margin:0 auto; padding:18px 16px calc(18px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; }
+  header { border-bottom:2px solid var(--line); padding-bottom:12px; margin-bottom:14px; }
+  .brand { color:var(--accent); font-size:12px; letter-spacing:2px; text-transform:uppercase; }
+  h1 { font-size:25px; margin:4px 0 0; overflow-wrap:anywhere; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  p { margin:0; }
+  .muted { color:var(--muted); font-size:14px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:18px; padding:0; list-style:none; }
+  .steps li { border-top:4px solid var(--line); padding-top:6px; font-size:12px; color:var(--muted); }
+  .steps li.active { border-color:var(--accent); color:var(--text); }
+  [hidden] { display:none !important; }
+  button, input { font:inherit; color:inherit; }
+  button { min-height:48px; background:var(--panel); border:1px solid var(--line); border-radius:3px; padding:10px 12px; cursor:pointer; touch-action:manipulation; }
+  button:disabled { opacity:.4; cursor:default; }
+  button:focus-visible, input:focus-visible { outline:3px solid #f1d7a8; outline-offset:2px; }
+  button.selected { border:2px solid var(--accent); background:#3c3020; padding:9px 11px; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#1b1710; font-weight:bold; }
+  .field { margin:4px 0 20px; }
+  label { display:block; font-weight:bold; margin-bottom:8px; }
+  input { width:100%; min-height:52px; padding:12px; background:var(--panel); border:1px solid var(--line); border-radius:3px; font-size:18px; }
+  .sexes { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .sex { padding:14px 8px !important; display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; }
+  .sex.selected { outline:2px solid var(--accent); outline-offset:-2px; }
+  .sex strong { font-size:20px; }
+  .sex span { color:var(--muted); font-size:13px; }
+  svg { display:block; fill:none; stroke:currentColor; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
+  .sex svg { width:110px; height:170px; color:#c9bfa7; }
+  .sex.selected svg { color:var(--accent); }
+  .pool { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin:12px 0 16px; }
+  .token { min-height:56px; font-size:24px; font-weight:bold; padding:4px; }
+  .token.selected { background:var(--accent); color:#1b1710; }
+  .token:disabled { font-size:0; opacity:.35; border-style:dashed; background:transparent; }
+  .stats { display:grid; gap:8px; }
+  .stat { width:100%; min-height:62px; display:flex; justify-content:space-between; align-items:center; text-align:left; padding:8px 12px; }
+  .stat.selected { border:2px solid var(--accent); padding:7px 11px; }
+  .stat strong { display:block; font-size:18px; }
+  .stat small { display:block; color:var(--muted); font-size:12px; }
+  .value { min-width:42px; height:42px; display:grid; place-items:center; background:#171713; border:1px solid var(--line); font-size:22px; font-weight:bold; }
+  .toolbar { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:12px; }
+  .toolbar button { font-size:14px; }
+  .derived { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:12px 0; }
+  .derived div { background:var(--panel); border:1px solid var(--line); padding:10px 12px; }
+  .derived strong { font-size:22px; color:var(--accent); margin-left:6px; }
+  .jobs { display:grid; gap:8px; margin:14px 0; }
+  .job { display:flex; justify-content:space-between; align-items:center; gap:8px; min-height:54px; text-align:left; width:100%; }
+  .job.selected { padding:9px 11px; }
+  .job span:last-child { color:var(--accent); white-space:nowrap; font-size:14px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:6px 4px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+  th { color:var(--muted); font-weight:normal; font-size:11px; }
+  td.final, th.final { text-align:right; }
+  td.final { font-size:19px; font-weight:bold; color:var(--accent); }
+  .card { background:var(--panel); border:1px solid var(--line); border-top:4px solid var(--accent); padding:14px; }
+  .identity { display:flex; align-items:center; gap:16px; margin-bottom:10px; }
+  .identity svg { width:72px; height:112px; flex:none; color:var(--accent); }
+  .identity h2 { font-size:23px; margin:0 0 5px; overflow-wrap:anywhere; }
+  .identity div { min-width:0; }
+  .perk { border:1px solid var(--line); padding:10px; margin:10px 0; font-size:14px; }
+  .perk strong { color:var(--accent); display:block; margin-bottom:3px; }
+  .card .derived { margin:10px 0; }
+  nav { margin-top:auto; padding-top:18px; display:flex; gap:10px; }
+  nav button { flex:1; min-height:52px; font-size:16px; }
+  .feedback { margin-top:12px; min-height:20px; font-size:14px; color:var(--accent); }
+  .saved { margin-top:10px; font-size:12px; color:var(--muted); text-align:center; }
+  @media (min-width:481px) { main { border-left:1px solid var(--line); border-right:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Walking XCOM · Test build</div>
+    <h1 id="title">Create a survivor</h1>
+  </header>
+  <ol class="steps" id="steps" aria-label="Character creation steps">
+    <li>1. Character</li><li>2. Stats</li><li>3. Occupation</li>
+  </ol>
+  <section id="content"></section>
+  <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+  <nav>
+    <button id="back" type="button">Back</button>
+    <button id="next" type="button" class="primary">Next</button>
+    <button id="restart" type="button" class="primary" hidden>Start over</button>
+  </nav>
+</main>
+<script>
+(() => {
+  "use strict";
+  const KEY = "walking-xcom.prototype.character.v1";
+  const ARRAY = [3, 2, 2, 1, 1];
+  const STATS = {
+    Edge: "Movement and firearms",
+    Heart: "Composure and resisting panic",
+    Iron: "Melee, carrying and forcing doors",
+    Shadow: "Quiet movement and concealment",
+    Wits: "Spotting, building, healing and searching"
+  };
+  const NAMES = Object.keys(STATS);
+  const SEXES = {
+    Woman: { stat:"Heart", reroll:["Heart", "Wits"] },
+    Man: { stat:"Iron", reroll:["Iron", "Edge"] }
+  };
+  const JOBS = {
+    "Nurse":"Wits",
+    "Mechanic":"Wits",
+    "High-school coach":"Iron",
+    "Delivery driver":"Edge"
+  };
+  const $ = id => document.getElementById(id);
+  const empty = () => ({
+    name:"", sex:null, occupation:null,
+    assigned:Object.fromEntries(NAMES.map(n => [n, null]))
+  });
+  let state = empty(), step = 0, selected = null, saveMessage = "";
+
+  function esc(v) {
+    return String(v).replace(/[&<>"']/g, ch => ({
+      "&":"&", "<":"<", ">":">", '"':""", "'":"&#39;"
+    })[ch]);
+  }
+  function figure(sex) {
+    const details = sex === "Woman"
+      ? '<path d="M28 21 Q27 9 40 9 Q59 8 59 20 Q66 22 62 36 Q59 30 53 28"/><path d="M40 64 L27 88 H53 Z"/>'
+      : sex === "Man"
+        ? '<path d="M28 20 L28 12 L40 8 L52 12 L52 20"/><path d="M25 54 L40 40 L55 54"/>'
+        : "";
+    const arms = sex === "Man" ? "M17 66 L26 53 L40 43 L54 53 L63 66" : "M20 65 L40 45 L60 65";
+    return '<svg viewBox="0 0 80 136" role="img" aria-label="' + esc(sex || "") + ' stick figure">' +
+      '<circle cx="40" cy="23" r="13"/><path d="M40 36 V88 M40 88 L24 128 M40 88 L56 128"/>' +
+      '<path d="' + arms + '"/>' + details + '</svg>';
+  }
+  function base(stat) {
+    const i = state.assigned[stat];
+    return i === null ? null : ARRAY[i];
+  }
+  function build() {
+    const sex = SEXES[state.sex];
+    const stats = {};
+    for (const n of NAMES) {
+      const b = base(n);
+      const sexBonus = sex && sex.stat === n ? 1 : 0;
+      const occupationBonus = state.occupation && JOBS[state.occupation] === n ? 1 : 0;
+      stats[n] = {
+        base:b, sexBonus, occupationBonus,
+        final:b === null ? null : Math.min(5, b + sexBonus + occupationBonus)
+      };
+    }
+    const edge = stats.Edge.final;
+    return {
+      version:1, name:state.name.trim(), sex:state.sex, occupation:state.occupation,
+      stats, hp:5, mobility:edge === null ? null : 12 + Math.floor(edge / 2),
+      reroll:sex ? { usesPerMission:1, die:"d6", stats:sex.reroll.slice() } : null,
+      assets:[], gear:[]
+    };
+  }
+  function valid(n) {
+    if (n === 0) return state.name.trim().length > 0 && !!state.sex;
+    if (n === 1) {
+      const a = NAMES.map(s => state.assigned[s]);
+      return a.every(v => Number.isInteger(v)) && new Set(a).size === 5 && a.every(v => v >= 0 && v < 5);
+    }
+    if (n === 2) return Object.prototype.hasOwnProperty.call(JOBS, state.occupation);
+    return true;
+  }
+  function hint() {
+    if (step === 0) return !state.name.trim() ? "Enter a name and choose man or woman." : !state.sex ? "Choose man or woman." : "";
+    if (step === 1) {
+      if (selected?.type === "pool") return "Selected " + ARRAY[selected.id] + ". Tap a stat to assign or replace its value.";
+      if (selected?.type === "stat") return selected.id + " selected. Tap another stat to swap, or an available value.";
+      return valid(1) ? "All values assigned. Tap two stats to swap them." : "Tap a value, then tap a stat.";
+    }
+    if (step === 2 && !state.occupation) return "Choose an occupation.";
+    return "";
+  }
+  function perk(c) {
+    return "Once per mission, re-roll one action die (d6) on " + c.reroll.stats.join(" or ") + ".";
+  }
+  function table(c) {
+    return '<table><thead><tr><th>Stat</th><th>Base</th><th>Bonuses</th><th class="final">Final</th></tr></thead><tbody>' +
+      NAMES.map(n => {
+        const s = c.stats[n];
+        const bonuses = [];
+        if (s.sexBonus) bonuses.push("+1 sex");
+        if (s.occupationBonus) bonuses.push("+1 job");
+        return '<tr data-result="' + n + '"><td>' + n + '</td><td>' + s.base + '</td><td>' +
+          (bonuses.join(", ") || "—") + '</td><td class="final">' + s.final + '</td></tr>';
+      }).join("") + '</tbody></table>';
+  }
+  function derived(c) {
+    return '<div class="derived"><div>HP<strong id="hp">' + c.hp + '</strong></div><div>Mobility<strong id="mobility">' +
+      (c.mobility === null ? "—" : c.mobility) + '</strong></div></div>';
+  }
+  function render() {
+    const c = build();
+    let html = "";
+    $("title").textContent = ["Create a survivor", "Assign stats", "Choose occupation", "Survivor ready"][step];
+    [...$("steps").children].forEach((el, i) => {
+      el.classList.toggle("active", i === step);
+      if (i === step) el.setAttribute("aria-current", "step"); else el.removeAttribute("aria-current");
+    });
+    $("steps").hidden = step === 3;
+
+    if (step === 0) {
+      html = '<div class="field"><label for="name">Survivor name</label>' +
+        '<input id="name" type="text" maxlength="30" autocomplete="off" placeholder="Enter a name" value="' + esc(state.name) + '"></div>' +
+        '<h2>Choose your survivor</h2><div class="sexes">' +
+        ["Woman","Man"].map(s => '<button type="button" class="sex ' + (state.sex === s ? "selected" : "") +
+          '" data-sex="' + s + '" aria-pressed="' + (state.sex === s) + '">' + figure(s) +
+          '<strong>' + s + '</strong><span>+1 ' + SEXES[s].stat + '</span><span>Once per mission:<br>re-roll ' +
+          SEXES[s].reroll.join(" or ") + '</span></button>').join("") + '</div>';
+    } else if (step === 1) {
+      const used = new Set(Object.values(state.assigned));
+      html = '<p class="muted">Assign these five values to your stats: 3, 2, 2, 1, 1.</p><div class="pool" aria-label="Available values">' +
+        ARRAY.map((v,i) => {
+          const isSel = selected?.type === "pool" && selected.id === i;
+          return '<button type="button" class="token ' + (isSel ? "selected" : "") + '" data-pool="' + i +
+            '" aria-label="Value ' + v + '" aria-pressed="' + isSel + '" ' + (used.has(i) ? "disabled" : "") + '>' + v + '</button>';
+        }).join("") + '</div><div class="stats">' +
+        NAMES.map(n => {
+          const isSel = selected?.type === "stat" && selected.id === n;
+          const bonus = SEXES[state.sex].stat === n ? " · +1 sex" : "";
+          return '<button type="button" class="stat ' + (isSel ? "selected" : "") + '" data-stat="' + n +
+            '" aria-pressed="' + isSel + '"><span><strong>' + n + '</strong><small>' + STATS[n] + bonus +
+            '</small></span><span class="value">' + (base(n) === null ? "—" : base(n)) + '</span></button>';
+        }).join("") + '</div><div class="toolbar"><p class="muted">Your survivor gets +1 ' + SEXES[state.sex].stat + ' on top.</p>' +
+        '<button type="button" id="clear">Clear</button></div>';
+    } else if (step === 2) {
+      html = '<p class="muted">Your life before the collapse gives +1 to one stat. This can raise it above 3.</p><div class="jobs">' +
+        Object.entries(JOBS).map(([j,s]) => '<button type="button" class="job ' + (state.occupation === j ? "selected" : "") +
+          '" data-job="' + j + '" aria-pressed="' + (state.occupation === j) + '"><span>' + j + '</span><span>+1 ' + s + '</span></button>').join("") +
+        '</div><h2>Preview</h2>' + table(c);
+    } else {
+      html = '<article class="card"><div class="identity">' + figure(c.sex) + '<div><h2>' + esc(c.name) + '</h2><p>' +
+        c.sex + '</p><p class="muted">' + esc(c.occupation) + '</p></div></div>' + table(c) + derived(c) +
+        '<div class="perk"><strong>Re-roll perk</strong>' + perk(c) + '</div>' +
+        '<p class="muted">Starting assets: 0 · Starting gear: none</p></article><p class="saved" id="saved">' + esc(saveMessage) + '</p>';
+    }
+    $("content").innerHTML = html;
+    $("back").hidden = step === 0;
+    $("next").hidden = step === 3;
+    $("restart").hidden = step !== 3;
+    $("next").textContent = step === 2 ? "Finish" : "Next";
+    update();
+  }
+  function update() {
+    if (step < 3) $("next").disabled = !valid(step);
+    $("feedback").textContent = step < 3 ? hint() : "";
+  }
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(build()));
+      saveMessage = "Character saved on this device.";
+    } catch (e) {
+      saveMessage = "Could not save on this device. Your character is still shown here.";
+    }
+  }
+  function chooseValuePair(poolId, stat) {
+    state.assigned[stat] = poolId;
+    // The replaced value returns to the pool automatically.
+    selected = null;
+  }
+  $("content").addEventListener("input", e => {
+    if (e.target.id === "name") {
+      state.name = e.target.value;
+      update();
+    }
+  });
+  $("content").addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b || b.disabled) return;
+    let focusSelector = null;
+    if (b.dataset.sex) {
+      state.sex = b.dataset.sex;
+      focusSelector = '[data-sex="' + state.sex + '"]';
+    } else if (b.dataset.pool !== undefined) {
+      const id = Number(b.dataset.pool);
+      if (selected?.type === "stat") {
+        chooseValuePair(id, selected.id);
+      } else {
+        selected = selected?.type === "pool" && selected.id === id ? null : {type:"pool", id};
+        if (selected) focusSelector = '[data-pool="' + id + '"]';
+      }
+    } else if (b.dataset.stat) {
+      const n = b.dataset.stat;
+      if (selected?.type === "pool") {
+        chooseValuePair(selected.id, n);
+      } else if (selected?.type === "stat") {
+        if (selected.id !== n) {
+          const a = selected.id;
+          [state.assigned[a], state.assigned[n]] = [state.assigned[n], state.assigned[a]];
+        }
+        selected = null;
+      } else {
+        selected = {type:"stat", id:n};
+        focusSelector = '[data-stat="' + n + '"]';
+      }
+    } else if (b.id === "clear") {
+      NAMES.forEach(n => state.assigned[n] = null);
+      selected = null;
+    } else if (b.dataset.job) {
+      state.occupation = b.dataset.job;
+      focusSelector = '[data-job="' + state.occupation + '"]';
+    } else {
+      return;
+    }
+    render();
+    if (focusSelector) $("content").querySelector(focusSelector)?.focus({preventScroll:true});
+  });
+  $("next").addEventListener("click", () => {
+    if (step >= 3 || !valid(step)) return;
+    selected = null;
+    step++;
+    if (step === 3) save();
+    render();
+    window.scrollTo(0,0);
+  });
+  $("back").addEventListener("click", () => {
+    if (step === 0) return;
+    selected = null;
+    step--;
+    render();
+    window.scrollTo(0,0);
+  });
+  $("restart").addEventListener("click", () => {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    state = empty();
+    step = 0;
+    selected = null;
+    saveMessage = "";
+    render();
+    window.scrollTo(0,0);
+  });
+
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (raw) {
+      const c = JSON.parse(raw);
+      const restored = empty();
+      restored.name = c.name;
+      restored.sex = c.sex;
+      restored.occupation = c.occupation;
+      const remaining = ARRAY.map((v,i) => i);
+      for (const n of NAMES) {
+        const k = remaining.findIndex(i => ARRAY[i] === c.stats[n].base);
+        if (k < 0) throw new Error("Invalid saved stats");
+        restored.assigned[n] = remaining.splice(k,1)[0];
+      }
+      if (typeof restored.name === "string" &&
+          Object.prototype.hasOwnProperty.call(SEXES, restored.sex)) {
+        state = restored;
+        if ([0,1,2].every(valid)) {
+          step = 3;
+          saveMessage = "Character saved on this device.";
+        } else state = empty();
+      }
+    }
+  } catch (e) {
+    state = empty();
+    step = 0;
+  }
+  render();
+})();
+</script>
+</body>
+</html>
