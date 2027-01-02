@@ -123,18 +123,83 @@
         "path": "assets/interiors/lib/shelf.b38618a5.glb",
         "bytes": 244976,
         "sha256": "b38618a501cb0ca8f4e9811a8f81d4078f21d95cb880b5254122a61591c1166b"
+      },
+      "bicycle": {
+        "path": "assets/interiors/lib/bicycle.94b0fe6d.glb",
+        "bytes": 40252,
+        "sha256": "94b0fe6dac393e71b381feaf6cab9ede6c5e304d876b8e933a806652177a2c40"
+      },
+      "cement_bag": {
+        "path": "assets/interiors/lib/cement_bag.2d946eb8.glb",
+        "bytes": 45356,
+        "sha256": "2d946eb8c04a544e76004ee105b54bb0f04d78539f1eb39d0609ca7f85042133"
+      },
+      "covered_car": {
+        "path": "assets/interiors/lib/covered_car.c867f119.glb",
+        "bytes": 242008,
+        "sha256": "c867f1198d2adedefcc4119beae43ccedf55cca042dcac7d1da7d7afad9cf544"
+      },
+      "gas_can": {
+        "path": "assets/interiors/lib/gas_can.aef23f26.glb",
+        "bytes": 118804,
+        "sha256": "aef23f26df07662be8c4f39f59d9e44cdbba4730e86d4938ca16218e813982a4"
+      },
+      "ladder": {
+        "path": "assets/interiors/lib/ladder.5593c315.glb",
+        "bytes": 147156,
+        "sha256": "5593c31578873781a0173abfbca1a576c9b27a3baa0bca1d682871c488a5e1cd"
+      },
+      "metal_shelving": {
+        "path": "assets/interiors/lib/metal_shelving.d32323c1.glb",
+        "bytes": 111992,
+        "sha256": "d32323c1b7a70bcf0e7e0e46457be83663a72259d5e8191a32394e0d83bd0951"
+      },
+      "paint_cans": {
+        "path": "assets/interiors/lib/paint_cans.3c6910b6.glb",
+        "bytes": 100004,
+        "sha256": "3c6910b6c6de2fdc683851861154c682faf2da978b24a51e0bfdbc85595a3284"
+      },
+      "sandbag_barricade": {
+        "path": "assets/interiors/lib/sandbag_barricade.df27712a.glb",
+        "bytes": 57976,
+        "sha256": "df27712aa0c4587ad3e8bdfe86fd029385981ec0bd06ccf2ead48cc77b058607"
+      },
+      "tire": {
+        "path": "assets/interiors/lib/tire.7bf5a20f.glb",
+        "bytes": 101724,
+        "sha256": "7bf5a20fefaf066e433142673eb03342953c79affe983428771f56840d75b4c1"
+      },
+      "tool_cart": {
+        "path": "assets/interiors/lib/tool_cart.56f770f9.glb",
+        "bytes": 188340,
+        "sha256": "56f770f9e434d4098eff2d27622fdfcbc972e324c897846c64cb33676441e4ef"
+      },
+      "tool_chest": {
+        "path": "assets/interiors/lib/tool_chest.d208fc6b.glb",
+        "bytes": 179920,
+        "sha256": "d208fc6bcc12db0560e4792cf167aeeaac3477e3e80d1c35d5bfd439affc61ca"
+      },
+      "trash_cans": {
+        "path": "assets/interiors/lib/trash_cans.b4636158.glb",
+        "bytes": 268792,
+        "sha256": "b46361589db95d761543aed917fbd316d438345d976dbb1cd0c23a42c0b7395e"
+      },
+      "workbench": {
+        "path": "assets/interiors/lib/workbench.94904c6f.glb",
+        "bytes": 10768,
+        "sha256": "94904c6ff367e48fa60d443ea785c3dcab27bf73cc9f61026c53d327c6720e6c"
       }
     },
     "scenes": [
       {
         "id": "aurora_ranch",
-        "name": "Aurora · Kitchen & Living",
-        "path": "assets/interiors/aurora_ranch.06cc4a71.json",
-        "bytes": 3860,
-        "sha256": "06cc4a7136a8b907bf0d72924d305b4901930a24ca5e35fc53a9274a291d0068",
+        "name": "Aurora \u00b7 Kitchen, Living & Garage",
+        "path": "assets/interiors/aurora_ranch.8efb6007.json",
+        "bytes": 7655,
+        "sha256": "8efb6007a323ef4ab2dddfbe0f78b22d98d1a84c3431ff0562f7f88da7183627",
         "tiles": [
-          4,
-          8
+          9,
+          14
         ],
         "tileMeters": 1.5
       }
