@@ -211,7 +211,7 @@
     }
   },
   "progression": {
-    "label": "CHANGE — shorter civilian progression rewards survival and support as well as kills",
+    "label": "CHANGE — slow Ironsworn-scale progression uses missions rather than kills",
     "ranks": [
       {
         "id": "newcomer",
@@ -225,16 +225,17 @@
       {
         "id": "survivor",
         "name": "Survivor",
-        "xp_required": 10,
+        "xp_required": null,
         "hp_gain": 1,
         "unlock": "Random class; starting ability",
         "class_stat_points": 1,
-        "free_stat_points": 0
+        "free_stat_points": 0,
+        "promotion_requirement": "first completed mission"
       },
       {
         "id": "seasoned",
         "name": "Seasoned",
-        "xp_required": 60,
+        "xp_required": 3,
         "hp_gain": 0,
         "unlock": "Ability choice 1",
         "class_stat_points": 0,
@@ -243,7 +244,7 @@
       {
         "id": "veteran",
         "name": "Veteran",
-        "xp_required": 130,
+        "xp_required": 6,
         "hp_gain": 1,
         "unlock": "—",
         "class_stat_points": 0,
@@ -252,7 +253,7 @@
       {
         "id": "hardened",
         "name": "Hardened",
-        "xp_required": 220,
+        "xp_required": 9,
         "hp_gain": 0,
         "unlock": "Ability choice 2",
         "class_stat_points": 0,
@@ -261,7 +262,7 @@
       {
         "id": "pillar",
         "name": "Pillar",
-        "xp_required": 330,
+        "xp_required": 12,
         "hp_gain": 1,
         "unlock": "Ability choice 3",
         "class_stat_points": 0,
@@ -269,16 +270,13 @@
       }
     ],
     "xp_awards": {
-      "mission_completed": 10,
-      "zombie_kill": 2,
-      "zombie_kill_xp_cap_per_mission": 12,
-      "human_kill": 5,
-      "assist": 1,
-      "heal_or_stabilize": 3,
-      "build_barricade": 3,
-      "successful_search": 2,
-      "rescue_civilian": 6,
-      "support_xp_cap_per_mission": 15
+      "source": "goal completion only (APPROVED 2027-01-01); see approved_goals",
+      "goal_minor": 1,
+      "goal_major": 2,
+      "goal_critical": 3,
+      "completed_mission": 0,
+      "kills": 0,
+      "individual_support_actions": 0
     },
     "first_completed_mission_guarantees_first_rank": true,
     "class_assignment": "random on first promotion, independent of player choice and background",
@@ -288,6 +286,11 @@
       "max_stat": 5,
       "free_points": "player chooses any stat below the cap",
       "capped_class_point": "becomes a free point"
+    },
+    "status": "APPROVED 2027-01-01",
+    "xp_tracking": {
+      "ranks": "cumulative lifetime XP",
+      "spending_reduces_rank_progress": false
     }
   },
   "classes": {
@@ -879,53 +882,20 @@
       "Bites are always fatal, with no cure.",
       "Every dead human reanimates, bitten or not, unless the brain is destroyed.",
       "Permadeath always applies; squadmates left behind on extraction are lost permanently.",
-      "The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them."
+      "The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them.",
+      "Characters can acquire Ironsworn-style assets during the initial missions; assets are like path, companion or combat talent cards, with abilities unlocked over time.",
+      "Assets are training, and some require gear to work; for example, medical training requires a med kit.",
+      "Keep the five randomly assigned XCOM-style classes (Stalker, Marksman, Medic, Survivalist, Protector); assets add on top of classes.",
+      "Leveling is slow, like Ironsworn, and uses Ironsworn XP as a reference while retaining the existing XCOM rank structure where possible.",
+      "Approved all seven asset and XP proposals; see Approved details: assets and XP (2027-01-01).",
+      "Approved all five supply proposals; see Approved details: supplies (2027-01-01).",
+      "Approved all five goal proposals; goal XP replaces per-mission XP; see approved_goals (2027-01-01).",
+      "Some assets and classes need replenishing consumables acquired by scavenging during missions; for example, medical assets consume medicine or medical supplies, and the Marksman class and Hunter asset consume ammunition.",
+      "Each character starts with a personal goal, such as a parent retrieving their child or an adult stuck at an office getting home first.",
+      "After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.",
+      "These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.",
+      "Goals and side stories have different levels, and different levels award different amounts of XP."
     ]
-  },
-  "approved_details": {
-    "status": "APPROVED 2027-01-01",
-    "backgrounds": {
-      "label": "CHANGE — distinguishes civilians without changing the rookie baseline",
-      "bonus": 1,
-      "rule": "+1 to one relevant stat per background",
-      "translation": "see approved_details"
-    },
-    "infection_timeline": {
-      "label": "CHANGE — new infection timing; XCOM 2 has no equivalent",
-      "days_until_death": 3,
-      "stages": [
-        {
-          "day": 0,
-          "aim_modifier": 0,
-          "mobility_modifier": 0,
-          "effect": "No symptoms"
-        },
-        {
-          "day": 1,
-          "aim_modifier": -10,
-          "mobility_modifier": -2,
-          "effect": "Fever"
-        },
-        {
-          "day": 2,
-          "aim_modifier": -20,
-          "mobility_modifier": -4,
-          "effect": "Severe fever"
-        },
-        {
-          "day": 3,
-          "effect": "Dies, skipping bleed-out"
-        }
-      ],
-      "additional_bites_reset_timer": false
-    },
-    "reanimation": {
-      "label": "CHANGE — new reanimation timing and action; XCOM 2 has no equivalent",
-      "delay_zombie_turns": 2,
-      "finish_corpse_ap": 1,
-      "finish_corpse_noise_radius": 0,
-      "prevention_available_at_base": true
-    }
   },
   "approved_details": {
     "status": "APPROVED 2027-01-01",
@@ -955,6 +925,264 @@
           "edge": 1
         }
       }
+    }
+  },
+  "assets": {
+    "rules": {
+      "acquisition": "Characters can acquire Ironsworn-style assets during the initial missions; assets add on top of the five random classes.",
+      "types": [
+        "path",
+        "companion",
+        "combat talent"
+      ],
+      "abilities": "unlock over time",
+      "gear": "Assets are training; some require gear to work."
+    },
+    "ironsworn_reference": {
+      "label": "Ironsworn",
+      "new_asset_xp": 3,
+      "upgrade_ability_xp": 2,
+      "abilities_per_asset": 3,
+      "starting_assets": 3,
+      "vow_xp_strong_hit": {
+        "troublesome": 1,
+        "dangerous": 2,
+        "formidable": 3,
+        "extreme": 4,
+        "epic": 5
+      },
+      "vow_xp_weak_hit": {
+        "troublesome": 0,
+        "dangerous": 1,
+        "formidable": 2,
+        "extreme": 3,
+        "epic": 4
+      },
+      "companion_death_xp_per_marked_ability": 1
+    },
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — adapts Ironsworn assets and slow progression to existing soldier classes",
+    "entries": {
+      "field_medicine": {
+        "name": "Field Medicine",
+        "type": "Path",
+        "required_gear": "Med kit",
+        "abilities": [
+          "Heal an adjacent ally for +1 HP",
+          "Stabilize without consuming a charge, once per mission",
+          "Revive a bleeding-out ally"
+        ]
+      },
+      "carpentry": {
+        "name": "Carpentry",
+        "type": "Path",
+        "required_gear": "Toolbox",
+        "abilities": [
+          "Build a reinforced barricade",
+          "Repair a barricade",
+          "Build a barricade using fewer materials"
+        ]
+      },
+      "scavenger": {
+        "name": "Scavenger",
+        "type": "Path",
+        "required_gear": null,
+        "abilities": [
+          "Bonus to search checks",
+          "Spot nearby unsearched containers",
+          "Chance to find extra supplies"
+        ]
+      },
+      "hunter": {
+        "name": "Hunter",
+        "type": "Combat talent",
+        "required_gear": "Rifle",
+        "abilities": [
+          "Bonus to aimed rifle shots",
+          "Mark a visible enemy for allies",
+          "Improved rifle overwatch"
+        ]
+      },
+      "brawler": {
+        "name": "Brawler",
+        "type": "Combat talent",
+        "required_gear": "Melee weapon",
+        "abilities": [
+          "Bonus to melee hit chance",
+          "Push an adjacent enemy",
+          "Free melee attack against an approaching enemy"
+        ]
+      },
+      "infiltrator": {
+        "name": "Infiltrator",
+        "type": "Path",
+        "required_gear": null,
+        "abilities": [
+          "Reduce movement noise",
+          "Remain harder to detect",
+          "Re-enter concealment after leaving enemy sight"
+        ]
+      },
+      "dog": {
+        "name": "Dog",
+        "type": "Companion",
+        "required_gear": null,
+        "abilities": [
+          "Warn of nearby hidden walkers",
+          "Locate nearby supplies",
+          "Distract an enemy"
+        ]
+      }
+    },
+    "missing_gear": "Keep asset and unlocked abilities; disable abilities until required gear is carried.",
+    "acquisition": {
+      "starting_assets": 0,
+      "free_assets_per_survivor_during_initial_missions": 1,
+      "initial_sources": [
+        "trainer",
+        "learning during a mission"
+      ],
+      "later_acquisition": "spend XP"
+    },
+    "xp_costs": {
+      "label": "Ironsworn",
+      "new_asset": 3,
+      "upgrade_ability": 2
+    },
+    "class_interaction": {
+      "any_class_any_asset": true,
+      "stat_or_class_restrictions": false,
+      "class_abilities": "remain separate and granted by rank as before"
+    },
+    "consumables": {
+      "rule": "Some assets and classes need replenishing consumables acquired by scavenging during missions; for example, medical assets consume medicine or medical supplies, and the Marksman class and Hunter asset consume ammunition.",
+      "details": "APPROVED 2027-01-01; see approved_supplies"
+    }
+  },
+  "approved_assets_and_xp": {
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — adapts Ironsworn assets and slow progression to existing soldier classes",
+    "items": [
+      "**Sample assets and gear:** use the seven-asset sample in the Assets section; Field Medicine needs a med kit, Carpentry a toolbox, Hunter a rifle, and Brawler a melee weapon, while Scavenger, Infiltrator and Dog need no gear.",
+      "**Missing gear:** keep the asset and its unlocked abilities, but disable its abilities until the survivor carries the required gear.",
+      "**Starting and initial assets:** survivors start with 0 assets; during the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission, after which assets are bought with XP.",
+      "**XP costs:** spend 3 XP to acquire an asset with its first ability, and 2 XP to unlock each of its two remaining abilities, as in Ironsworn.",
+      "**XP sources:** each returning survivor earns 1 XP for a completed mission, or 2 XP for a major campaign mission; no XP comes from kills or individual support actions, and a failed extraction gives 0 XP.",
+      "**Ranks:** keep the six ranks and their existing rewards, switching to cumulative lifetime XP thresholds of 0 / first completed mission / 3 / 6 / 9 / 12; spending XP on assets does not reduce rank progress, and the existing XP awards are replaced.",
+      "**Classes and assets:** any class can acquire any asset, without stat or class restrictions; class abilities remain separate and are still granted by rank as before."
+    ]
+  },
+  "approved_supplies": {
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — limited supplies replenished through missions make scarcity and scavenging matter",
+    "items": [
+      "**Consumers:** Medic class healing and Field Medicine consume medicine; every firearm attack, including those by Marksmen and Hunters, consumes ammunition. Med kits, toolboxes and weapons remain reusable, and Carpentry continues to use the existing barricade materials.",
+      "**Uses:** 1 medicine unit powers 1 heal, stabilize or revive, while Field Medicine retains its once-per-mission charge-free stabilization; 1 ammo pack provides 4 firearm shots.",
+      "**Tracking:** keep a squad stockpile at base and distribute supplies before missions to individual survivors, with each survivor carrying their own medicine and ammunition; unused carried supplies persist between missions.",
+      "**Restocking:** each successful Wits-based search yields 1 medicine unit from a medical container or 1 ammo pack from an ammunition container, with existing Scavenger and Survivalist search bonuses still applying; supplies are not automatically refilled between missions.",
+      "**When out:** the survivor cannot use an action that requires the missing supply until restocked, but keeps the asset or class ability and can use other actions, such as melee or the existing attempt to stabilize without medical supplies."
+    ],
+    "consumables": {
+      "medicine": {
+        "consumers": [
+          "medic class healing",
+          "field_medicine"
+        ],
+        "uses_per_unit": 1,
+        "actions": [
+          "heal",
+          "stabilize",
+          "revive"
+        ],
+        "exception": "Field Medicine retains its once-per-mission charge-free stabilization"
+      },
+      "ammunition": {
+        "consumers": [
+          "all firearm attacks, including marksman class and hunter"
+        ],
+        "shots_per_unit": 4,
+        "unit": "ammo pack"
+      },
+      "reusable_gear": [
+        "med kit",
+        "toolbox",
+        "weapons"
+      ],
+      "carpentry": "continues to use existing barricade materials"
+    },
+    "tracking": {
+      "base": "squad stockpile",
+      "mission": "per survivor, distributed before missions",
+      "unused_supplies_persist": true
+    },
+    "restocking": {
+      "search_stat": "wits",
+      "medical_container_medicine": 1,
+      "ammunition_container_ammo_packs": 1,
+      "on_successful_search": true,
+      "existing_search_bonuses_apply": true,
+      "automatic_refill_between_missions": false
+    },
+    "when_out": "Dependent action unavailable until restocked; asset or class ability retained; other actions remain available, including melee and existing stabilization attempt without medical supplies."
+  },
+  "goals": {
+    "status": "APPROVED 2027-01-01",
+    "rules": [
+      "Each character starts with a personal goal, such as a parent retrieving their child or an adult stuck at an office getting home first.",
+      "After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.",
+      "These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.",
+      "Goals and side stories have different levels, and different levels award different amounts of XP."
+    ],
+    "content_owner": "story writer",
+    "ironsworn_reference": {
+      "label": "Ironsworn — reference only; level names are not adopted",
+      "xp_on_full_completion": {
+        "troublesome": 1,
+        "dangerous": 2,
+        "formidable": 3,
+        "extreme": 4,
+        "epic": 5
+      }
+    }
+  },
+  "approved_goals": {
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — goals and side stories become a source of slow, variable XP",
+    "items": [
+      "**Levels and XP:** use 3 levels — Minor (1 XP), Major (2 XP) and Critical (3 XP) — simpler than Ironsworn's five levels, which give 1 / 2 / 3 / 4 / 5 XP.",
+      "**XP relationship:** goal XP replaces the existing flat 1 XP per mission and 2 XP per major mission; personal-goal XP goes only to its character, shared-goal XP goes to every surviving contributor, and all goal XP counts toward both spendable XP and lifetime-XP ranks at the existing thresholds.",
+      "**Progress:** complete 1 / 3 / 5 goal steps for Minor / Major / Critical goals, with at most 1 step per goal per mission; completing the final step completes the goal and awards XP immediately, without a dice roll.",
+      "**Shared goals:** every survivor who completes their personal goal can contribute to the same community goal, and progress made by any contributor counts toward that goal.",
+      "**Death and failure:** a failed mission adds no progress but does not erase earlier progress, allowing a retry; if a character dies or is left behind permanently, their personal goal ends without XP, while their contributions to a shared goal remain."
+    ],
+    "goals": {
+      "levels": {
+        "minor": {
+          "xp": 1,
+          "steps": 1
+        },
+        "major": {
+          "xp": 2,
+          "steps": 3
+        },
+        "critical": {
+          "xp": 3,
+          "steps": 5
+        }
+      },
+      "max_steps_per_goal_per_mission": 1,
+      "completion_roll": false,
+      "xp": {
+        "relationship_to_existing_mission_xp": "replaces flat mission XP",
+        "personal_recipient": "character who owns the goal",
+        "shared_recipients": "every surviving contributor",
+        "counts_toward_spendable_xp": true,
+        "counts_toward_lifetime_rank_xp": true,
+        "rank_thresholds": "unchanged"
+      },
+      "shared_progress": "every contributor's steps count toward the same community goal",
+      "failed_mission": "no new progress; retain earlier progress and allow retry",
+      "death_or_permanently_left_behind": "personal goal ends without XP; shared-goal contributions remain"
     }
   }
 }

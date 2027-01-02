@@ -54,25 +54,25 @@
 
 ## Ranks, XP and progression
 
-- **All numbers in this section:** CHANGE — shorter civilian progression rewards survival and support as well as kills.
+- **All numbers in this section, unless noted:** CHANGE — slow Ironsworn-scale progression uses missions rather than kills. **APPROVED 2027-01-01.**
 
 - XCOM 2 reference: default progression uses kills, with the full XP system disabled in its config. Veteran thresholds are 1, 6, 12, 24, 38, 57 and 81 kills across Rookie to Colonel. Assists per kill: Ranger 4, Specialist 3, Sharpshooter and Grenadier 5.
 
 | Rank | Total XP | HP gain | Class stat points | Free stat points | Unlock |
 |---|---:|---:|---:|---:|---|
 | Newcomer | 0 | 0 | 0 | 0 | — |
-| Survivor | 10 | 1 | 1 | 0 | Random class; starting ability |
-| Seasoned | 60 | 0 | 0 | 0 | Ability choice 1 |
-| Veteran | 130 | 1 | 0 | 1 | — |
-| Hardened | 220 | 0 | 0 | 0 | Ability choice 2 |
-| Pillar | 330 | 1 | 0 | 1 | Ability choice 3 |
+| Survivor | First completed mission | 1 | 1 | 0 | Random class; starting ability |
+| Seasoned | 3 | 0 | 0 | 0 | Ability choice 1 |
+| Veteran | 6 | 1 | 0 | 1 | — |
+| Hardened | 9 | 0 | 0 | 0 | Ability choice 2 |
+| Pillar | 12 | 1 | 0 | 1 | Ability choice 3 |
 
 - After a newcomer's first completed mission (success or safe extraction), they become a Survivor regardless of XP. Their class is assigned randomly on first promotion, as in XCOM 2; it is neither chosen by the player nor determined by background.
 - on first promotion, the assigned class gives +1 to its primary stat. At Veteran and Pillar, the player gives +1 to any stat. Maximum stat value: 5; if a class increase would exceed this, that point becomes free.
 - XCOM 2 reference: a Ranger gains +1 HP on most promotions and +1 to +3 Aim per promotion; Will increases globally by 4 plus a random component configured as 9, capped at 100. Here every class goes from 5 to 8 HP; Aim and Will otherwise increase through the five character stats.
 
-- XP: 10 for completing a mission; 2 per walker kill (maximum 12 XP per mission from walker kills, so hordes don't trivialize leveling); 5 per hostile human kill; 1 per assist.
-- Support XP: 3 per heal or stabilize, 3 per barricade built, 2 per successful search, 6 per rescued civilian; maximum 15 support XP per mission. Only survivors who return alive receive XP. Searching an already emptied container gives no XP.
+- XP (**APPROVED 2027-01-01**): XP comes only from completing goals (Minor 1, Major 2, Critical 3); see Approved details: goals. Kills, individual support actions and plain missions give no XP.
+- Ranks use cumulative lifetime XP. The same earned XP can be spent on assets; spending it does not reduce rank progress.
 
 ## Classes and abilities
 
@@ -135,6 +135,39 @@
 | Hardened | **Guard** (passive): Adjacent allies gain +10 Defense against ranged attacks. | **Second Wind** (1 AP): 1 adjacent ally recovers 3 stamina. 1 use per mission. |
 | Pillar | **Unbreakable** (passive): Once per mission, a hit that would reduce this survivor to 0 HP leaves them at 1 HP. | **Rally** (1 AP): Once per mission, allies within 6 tiles stop panicking and reduce stress by 20. |
 
+## Assets
+
+- During the initial missions, characters can acquire Ironsworn-style assets: path, companion or combat talent cards whose abilities unlock over time.
+- Assets are training. Some require gear to work; for example, a survivor may have medical training but still need a med kit.
+- Assets add on top of the five randomly assigned classes: Stalker, Marksman, Medic, Survivalist and Protector.
+- Leveling is slow, following Ironsworn.
+- **Ironsworn reference (verified):** a new asset costs **3 XP** and an upgrade costs **2 XP**. Each asset has **3** abilities; usually the first is unlocked when acquired. Ironsworn characters start with **3** assets.
+- **Ironsworn XP (verified):** XP mainly comes from **Fulfill Your Vow**. A strong hit gives 1 XP for a troublesome vow, 2 for dangerous, 3 for formidable, 4 for extreme and 5 for epic; a weak hit gives 0, 1, 2, 3 and 4 respectively. Separately, when a companion dies, the character gains **1 XP per marked ability** on that companion asset.
+- **APPROVED 2027-01-01:** survivors start with 0 assets. During the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission; later assets are bought with XP.
+- A new asset costs **3 XP** and unlocks its first ability; each of its two remaining abilities costs **2 XP** (**Ironsworn**).
+- If required gear is missing, the survivor keeps the asset and its unlocked abilities, but cannot use those abilities until carrying the required gear.
+- Any class can acquire any asset, without stat or class restrictions. Class abilities remain separate and are still granted by rank.
+- **APPROVED 2027-01-01 — initial asset set.** These are new character options (**CHANGE** — adapted from Ironsworn to tactical survivor gameplay; XCOM 2 classes provide fixed ability trees). Each row lists the initial ability followed by two upgrades.
+
+| Asset | Type | Required gear | Abilities (initial → upgrades) |
+|---|---|---|---|
+| Field Medicine | Path | Med kit | Heal an adjacent ally for +1 HP → Stabilize without consuming a charge, once per mission → Revive a bleeding-out ally |
+| Carpentry | Path | Toolbox | Build a reinforced barricade → Repair a barricade → Build a barricade using fewer materials |
+| Scavenger | Path | None | Bonus to search checks → Spot nearby unsearched containers → Chance to find extra supplies |
+| Hunter | Combat talent | Rifle | Bonus to aimed rifle shots → Mark a visible enemy for allies → Improved rifle overwatch |
+| Brawler | Combat talent | Melee weapon | Bonus to melee hit chance → Push an adjacent enemy → Free melee attack against an approaching enemy |
+| Infiltrator | Path | None | Reduce movement noise → Remain harder to detect → Re-enter concealment after leaving enemy sight |
+| Dog | Companion | None | Warn of nearby hidden walkers → Locate nearby supplies → Distract an enemy |
+
+- Some assets need replenishing consumables, acquired by scavenging during missions. Medical assets consume medicine or medical supplies; the Marksman class and Hunter asset consume ammunition. Details are listed under **Approved details: supplies (2027-01-01)**.
+
+## Goals
+
+- Each character starts with a **personal goal**, such as a parent retrieving their child.
+- After that, each character works toward a **shared community goal**, such as a medic obtaining a med kit and extra supplies.
+- Goals are played as side stories. Different goal levels award different amounts of XP. Goal and side-story content belongs to the story writer.
+- **Ironsworn reference (verified):** five levels award XP on full completion: troublesome **1**, dangerous **2**, formidable **3**, extreme **4**, epic **5**. These names are reference only; the game uses its own goal terminology. Approved levels are listed under **Approved details: goals (2027-01-01)**.
+
 ## Wounds and recovery
 
 - **All numbers below, unless noted:** CHANGE — shorter, predictable recovery keeps a small civilian roster playable
@@ -183,7 +216,7 @@
 - [XCOM Wiki: Hit Points](https://xcom.fandom.com/wiki/Hit_Points_(XCOM_2)) — bleed-out chance and stabilization.
 - [Overwatch (XCOM 2)](https://xcom.fandom.com/wiki/Overwatch_(XCOM_2)) — reaction-fire multiplier.
 - [WotC fatigue analysis](https://vigaroe.com/Analyses/XCOM2/Fatigue) — fatigue durations.
-- [Ironsworn System Reference Document](https://tedtschopp.github.io/Ironsworn-SRD/Ironsworn%20SRD.html) — five stats, starting range and starting spread.
+- [Ironsworn System Reference Document](https://tedtschopp.github.io/Ironsworn-SRD/Ironsworn%20SRD.html) — five stats, starting range and starting spread; assets, experience and advancement.
 
 ## Decisions (2027-01-01)
 
@@ -193,6 +226,18 @@
 4. Every dead human reanimates, bitten or not, unless the brain is destroyed.
 5. Permadeath always applies; squadmates left behind on extraction are lost permanently.
 6. The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them.
+7. Characters can acquire Ironsworn-style assets during the initial missions; assets are like path, companion or combat talent cards, with abilities unlocked over time.
+8. Assets are training, and some require gear to work; for example, medical training requires a med kit.
+9. Keep the five randomly assigned XCOM-style classes (Stalker, Marksman, Medic, Survivalist, Protector); assets add on top of classes.
+10. Leveling is slow, like Ironsworn, and uses Ironsworn XP as a reference while retaining the existing XCOM rank structure where possible.
+11. Approved all seven asset and XP proposals; see Approved details: assets and XP (2027-01-01).
+12. Approved all five supply proposals; see Approved details: supplies (2027-01-01).
+13. Approved all five goal proposals; goal XP replaces per-mission XP. See Approved details: goals (2027-01-01).
+13. Some assets and classes need replenishing consumables acquired by scavenging during missions; for example, medical assets consume medicine or medical supplies, and the Marksman class and Hunter asset consume ammunition.
+14. Each character starts with a personal goal, such as a parent retrieving their child or an adult stuck at an office getting home first.
+15. After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.
+16. These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.
+17. Goals and side stories have different levels, and different levels award different amounts of XP.
 
 ## Approved details (2027-01-01)
 
@@ -209,3 +254,32 @@
 - **Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.
 - **Background bonus:** add the approved +1 after arranging the starting stats, even if this raises a stat above 3: Nurse +1 Wits, Mechanic +1 Wits, High-school coach +1 Iron, Delivery driver +1 Edge.
 - **Progression:** the player chooses +1 to any stat at Veteran and at Pillar; other promotions give no free stat points. Stats are capped at 5, and a class increase above that cap becomes a free point.
+
+## Approved details: assets and XP (2027-01-01)
+
+- All details below are **APPROVED 2027-01-01**. They are **CHANGE — adapts Ironsworn assets and slow progression to the existing soldier classes**, except asset costs, which retain **Ironsworn** values.
+- **Sample assets and gear:** use the seven-asset sample in the Assets section; Field Medicine needs a med kit, Carpentry a toolbox, Hunter a rifle, and Brawler a melee weapon, while Scavenger, Infiltrator and Dog need no gear.
+- **Missing gear:** keep the asset and its unlocked abilities, but disable its abilities until the survivor carries the required gear.
+- **Starting and initial assets:** survivors start with 0 assets; during the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission, after which assets are bought with XP.
+- **XP costs:** spend 3 XP to acquire an asset with its first ability, and 2 XP to unlock each of its two remaining abilities, as in Ironsworn.
+- **XP sources (superseded 2027-01-01 by goal XP):** each returning survivor earns 1 XP for a completed mission, or 2 XP for a major campaign mission; no XP comes from kills or individual support actions, and a failed extraction gives 0 XP.
+- **Ranks:** keep the six ranks and their existing rewards, switching to cumulative lifetime XP thresholds of 0 / first completed mission / 3 / 6 / 9 / 12; spending XP on assets does not reduce rank progress, and the existing XP awards are replaced.
+- **Classes and assets:** any class can acquire any asset, without stat or class restrictions; class abilities remain separate and are still granted by rank as before.
+
+## Approved details: supplies (2027-01-01)
+
+- All items below were approved by the player on 2027-01-01. They are **CHANGE — limited supplies replenished through missions make scarcity and scavenging matter**.
+- **Consumers:** Medic class healing and Field Medicine consume medicine; every firearm attack, including those by Marksmen and Hunters, consumes ammunition. Med kits, toolboxes and weapons remain reusable, and Carpentry continues to use the existing barricade materials.
+- **Uses:** 1 medicine unit powers 1 heal, stabilize or revive, while Field Medicine retains its once-per-mission charge-free stabilization; 1 ammo pack provides 4 firearm shots.
+- **Tracking:** keep a squad stockpile at base and distribute supplies before missions to individual survivors, with each survivor carrying their own medicine and ammunition; unused carried supplies persist between missions.
+- **Restocking:** each successful Wits-based search yields 1 medicine unit from a medical container or 1 ammo pack from an ammunition container, with existing Scavenger and Survivalist search bonuses still applying; supplies are not automatically refilled between missions.
+- **When out:** the survivor cannot use an action that requires the missing supply until restocked, but keeps the asset or class ability and can use other actions, such as melee or the existing attempt to stabilize without medical supplies.
+
+## Approved details: goals (2027-01-01)
+
+- All items below were approved by the player on 2027-01-01. They are **CHANGE — goals and side stories become a source of slow, variable XP**.
+- **Levels and XP:** use 3 levels — Minor (1 XP), Major (2 XP) and Critical (3 XP) — simpler than Ironsworn's five levels, which give 1 / 2 / 3 / 4 / 5 XP.
+- **XP relationship:** goal XP replaces the existing flat 1 XP per mission and 2 XP per major mission; personal-goal XP goes only to its character, shared-goal XP goes to every surviving contributor, and all goal XP counts toward both spendable XP and lifetime-XP ranks at the existing thresholds.
+- **Progress:** complete 1 / 3 / 5 goal steps for Minor / Major / Critical goals, with at most 1 step per goal per mission; completing the final step completes the goal and awards XP immediately, without a dice roll.
+- **Shared goals:** every survivor who completes their personal goal can contribute to the same community goal, and progress made by any contributor counts toward that goal.
+- **Death and failure:** a failed mission adds no progress but does not erase earlier progress, allowing a retry; if a character dies or is left behind permanently, their personal goal ends without XP, while their contributions to a shared goal remain.
