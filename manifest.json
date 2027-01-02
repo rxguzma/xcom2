@@ -199,9 +199,9 @@
       {
         "id": "aurora_ranch",
         "name": "Aurora \u00b7 Kitchen, Living & Garage",
-        "path": "assets/interiors/aurora_ranch.3837a17c.json",
-        "bytes": 7329,
-        "sha256": "3837a17c645b5d8f98d748d539f63bb3446456453f6eda423a49dde02f624394",
+        "path": "assets/interiors/aurora_ranch.af8c55e5.json",
+        "bytes": 7330,
+        "sha256": "af8c55e587f20bb082c6ee9f7ea8692ee668cc0fde5a9892154b76d132c783f2",
         "tiles": [
           9,
           14
