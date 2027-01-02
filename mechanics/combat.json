@@ -291,56 +291,57 @@
     "table": [
       {
         "min": 1,
-        "max": 25,
-        "outcome": "take_damage",
-        "effect": "Take 2 damage.",
-        "damage": 2
+        "max": 10,
+        "outcome": "bitten",
+        "effect": "Bitten: fatal infection, following the existing timeline in soldiers."
       },
       {
-        "min": 26,
-        "max": 40,
-        "outcome": "drop_weapon",
-        "effect": "Drop held weapon on the survivor's current tile."
-      },
-      {
-        "min": 41,
-        "max": 55,
-        "outcome": "knocked_prone",
-        "effect": "Knocked prone; spend 1 AP to stand up.",
-        "stand_up_ap": 1
-      },
-      {
-        "min": 56,
-        "max": 75,
-        "outcome": "grabbed",
-        "effect": "Grabbed by the attacking walker; cannot move until freed."
-      },
-      {
-        "min": 76,
-        "max": 85,
-        "outcome": "lose_item",
-        "effect": "Lose 1 carried ammo pack; if carrying none, lose 1 carried item."
-      },
-      {
-        "min": 86,
-        "max": 95,
+        "min": 11,
+        "max": 20,
         "outcome": "stress",
         "effect": "Gain 10 stress.",
         "stress": 10
       },
       {
-        "min": 96,
+        "min": 21,
+        "max": 30,
+        "outcome": "lose_item",
+        "effect": "Lose 1 carried ammo pack; if carrying none, lose 1 carried item."
+      },
+      {
+        "min": 31,
+        "max": 50,
+        "outcome": "grabbed",
+        "effect": "Grabbed by the attacking walker; cannot move until freed."
+      },
+      {
+        "min": 51,
+        "max": 65,
+        "outcome": "knocked_prone",
+        "effect": "Knocked prone; spend 1 AP to stand up.",
+        "stand_up_ap": 1
+      },
+      {
+        "min": 66,
+        "max": 80,
+        "outcome": "drop_weapon",
+        "effect": "Drop held weapon on the survivor's current tile."
+      },
+      {
+        "min": 81,
         "max": 100,
-        "outcome": "bitten",
-        "effect": "Bitten: fatal infection, following the existing timeline in soldiers."
+        "outcome": "take_damage",
+        "effect": "Take 2 damage.",
+        "damage": 2
       }
     ],
     "bite_scaling": {
-      "base_percent": 5,
+      "base_percent": 10,
       "additional_percent_per_adjacent_walker": 10,
       "include_attacking_walker": true,
       "maximum_percent": 100,
-      "direction": "expands downward from 100, replacing other outcomes"
-    }
+      "direction": "low rolls are bad: Bitten is 01-10 and expands upward from 01, replacing other outcomes"
+    },
+    "order_note": "Reversed 2027-01-01 per player: low rolls are worst."
   }
 }

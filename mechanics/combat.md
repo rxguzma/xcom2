@@ -77,13 +77,13 @@
 
 | d100 | Outcome |
 |---|---|
-| 01–25 | Take 2 damage. |
-| 26–40 | Drop held weapon on the survivor's current tile. |
-| 41–55 | Knocked prone; spend 1 AP to stand up. |
-| 56–75 | Grabbed by the attacking walker; cannot move until freed. |
-| 76–85 | Lose 1 carried ammo pack; if carrying none, lose 1 carried item. |
-| 86–95 | Gain 10 stress. |
-| 96–100 | Bitten: fatal infection, following the existing timeline in soldiers. |
+| 01–10 | Bitten: fatal infection, following the existing timeline in soldiers. |
+| 11–20 | Gain 10 stress. |
+| 21–30 | Lose 1 carried ammo pack; if carrying none, lose 1 carried item. |
+| 31–50 | Grabbed by the attacking walker; cannot move until freed. |
+| 51–65 | Knocked prone; spend 1 AP to stand up. |
+| 66–80 | Drop held weapon on the survivor's current tile. |
+| 81–100 | Take 2 damage. |
 
-- Bite range widens by **+10 for each adjacent walker beyond the first**, counting the attacking walker: 1 walker = 96–100 (5%); 2 = 86–100 (15%); 3 = 76–100 (25%), and so on, up to 1–100. The expanding bite range replaces the upper part of the other outcomes.
+- Low rolls are worst (reversed 2027-01-01). Bite range widens by **+10 for each adjacent walker beyond the first**, counting the attacking walker: 1 walker = 01–10 (10%); 2 = 01–20 (20%); 3 = 01–30 (30%), and so on, up to 01–100. The expanding bite range replaces the lower part of the other outcomes.
 - A bite means certain death; use the existing fatal infection timeline in [soldiers.md](soldiers.md).
