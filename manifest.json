@@ -11,9 +11,9 @@
       "sha256": "485e3bb4e49a0fb7eb9feae8274a5998d39c5c35005ead7129e9791abb103faf"
     },
     "mechanicRig": {
-      "path": "assets/mechanicRig.97384765.bin",
-      "bytes": 130270,
-      "sha256": "973847658edc1dd40e4ff231bc95fcc6defa7aeb4859c663ba5270ebe5f6d2a9"
+      "path": "assets/mechanicRig.3a0c2730.bin",
+      "bytes": 130568,
+      "sha256": "3a0c273043c293c7bf4e7ce3dea6e3ba77c8b3cc48fc7fcd99e36f93fb7b6b97"
     },
     "mechanicNrm": {
       "path": "assets/mechanicNrm.37adaa5f.bin",
@@ -53,29 +53,8 @@
     ]
   ],
   "app": {
-    "path": "app.76ad6124.js",
-    "bytes": 73027,
-    "sha256": "76ad612495d9af6d16d8d62d681bb2b5d75539cab1d0c647c9104c836885fa25"
-  },
-  "interiors": {
-    "app": {
-      "path": "interiors-app.077281ea.js",
-      "bytes": 15277,
-      "sha256": "077281eab03c47687b4c6561a91d6856aa263bfaa0e0109681dab096e108e879"
-    },
-    "scenes": [
-      {
-        "id": "aurora_kitchen",
-        "name": "Aurora Ranch \u00b7 Kitchen",
-        "path": "assets/interiors/aurora_kitchen.466a56f6.glb",
-        "bytes": 4083720,
-        "sha256": "466a56f61bcadb2553b894aa4dc55b058136abeef5fe98df40cd7af85d8fcd14",
-        "tiles": [
-          4,
-          4
-        ],
-        "tileMeters": 1.5
-      }
-    ]
+    "path": "app.4fa224aa.js",
+    "bytes": 73069,
+    "sha256": "4fa224aa0e2b09a54a9cfff8306b58ce2cf17a14f7aa5a862c853d0e62b5b900"
   }
 }

@@ -67,7 +67,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Decode Aurora kitchen v2 soldier-grade interior asset"
+          git commit -m "Decode Female Mechanic Sit rig"
           git push
 
-# rerun: decode assets/interiors/aurora_kitchen.466a56f6.glb
+
+# rerun: decode Female Mechanic Sit rig
