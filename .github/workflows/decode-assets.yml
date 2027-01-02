@@ -14,6 +14,7 @@ jobs:
       - name: Reassemble and decode assets
         run: |
           set -euo pipefail
+          rm -f chunks/interiors/lib/sedan.430a2a1a.* chunks/interiors/lib/workbench.275372b4.* chunks/interiors/lib/bicycle.45984c8a.*
           mkdir -p assets assets/interiors assets/interiors/lib
           for f in chunks/*.b64.part000; do
             [ -e "$f" ] || continue
@@ -78,4 +79,4 @@ jobs:
           git push
 
 
-# rerun: decode revised Aurora garage shell and sedan
+# rerun: decode downloaded CC0 Aurora garage placeholders
