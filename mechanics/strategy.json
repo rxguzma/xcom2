@@ -1,0 +1,101 @@
+{
+  "status": "first-pass draft; only decisions are settled",
+  "scope": "home base and mission map only",
+  "decisions": {
+    "date": "2027-01-01",
+    "items": [
+      "One home base that the community fortifies and expands; this is the default, and the player may revisit it.",
+      "The player is guided to missions by a Geoscape-style area map, where missions appear as pins that expire if ignored.",
+      "Mission sources are character goals (personal and community goals spawn missions), scouting (send a survivor out for a day or two; they return with locations), radio (hand-crank or battery radios pick up distress calls, trade offers and rumors), and threats (approaching hordes and rival groups) with deadlines, like XCOM 2 Dark Events."
+    ]
+  },
+  "references_to_existing_rules": {
+    "soldiers": "soldiers.json",
+    "combat": "combat.json",
+    "vehicles": "vehicles.json"
+  },
+  "xcom2_reference": {
+    "mission_expiry_hours": {
+      "min": 18,
+      "max": 26,
+      "label": "XCOM 2 — Guerrilla Ops, Supply Raids, Landed UFOs, Retaliation Strikes and Council missions"
+    },
+    "non_expiring_missions": [
+      "Alien Facilities",
+      "story missions"
+    ],
+    "dark_events": {
+      "have_individual_timers": true,
+      "duration_days": null,
+      "label": "UNVERIFIED — exact duration in days"
+    }
+  },
+  "later_systems": {
+    "resources_economy": "placeholder",
+    "research": "placeholder",
+    "campaign_clock": "placeholder"
+  },
+  "proposed_needs_player_ok": {
+    "status": "PROPOSAL",
+    "label": "PROPOSAL; CHANGE — adds a daily area map, expiring mission pins and a fortifiable home base",
+    "items": [
+      "**Time:** the area map advances in whole days; travel, scouting and pin expiry are counted in days.",
+      "**Pins:** at most 4 mission pins can be active at once, including at most 1 threat; a new pin waits until one expires or is completed.",
+      "**Expiry:** goal pins last 5 days, scouted pins 4 days, radio pins 3 days, and threat pins 3 days; an expired pin disappears, and an expired goal step can return later without losing earlier goal progress.",
+      "**Scouting:** send 1 available survivor for 1 or 2 days; make a Wits action roll, with +1 for 2 days. A strong hit reveals 2 locations, a weak hit reveals 1, and a miss reveals none. The scout is unavailable until they return.",
+      "**Radio:** the base needs a hand-crank or battery radio to receive calls. A battery radio uses 1 battery charge per day of listening; a hand-crank radio needs no batteries. Listening reveals at most 1 radio pin per day.",
+      "**Threats and travel:** an ignored threat reaches its deadline and then attacks the base; the base defense mission uses the existing tactical rules. Travel to a pin takes 1 day on foot, or 0 days with a usable vehicle if the route is clear; vehicles use their existing fuel or feed rules.",
+      "**Starting base:** start with the chosen home, a storage area for the existing supply stockpile, and space for survivors to rest; no other facilities are present at the start."
+    ],
+    "time_unit": "day",
+    "pins": {
+      "maximum_active": 4,
+      "maximum_active_threats": 1,
+      "new_pin_waits_for_slot": true
+    },
+    "expiry_days": {
+      "goal": 5,
+      "scouting": 4,
+      "radio": 3,
+      "threat": 3
+    },
+    "expired_goal_step": "can return later; earlier goal progress remains",
+    "scouting": {
+      "survivors": 1,
+      "duration_days": [
+        1,
+        2
+      ],
+      "roll": "wits",
+      "two_day_add": 1,
+      "strong_hit_locations": 2,
+      "weak_hit_locations": 1,
+      "miss_locations": 0,
+      "scout_unavailable_until_return": true
+    },
+    "radio": {
+      "requires_radio": true,
+      "battery_radio_charges_per_listening_day": 1,
+      "hand_crank_requires_batteries": false,
+      "maximum_radio_pins_per_day": 1
+    },
+    "threats": {
+      "deadline_reached_without_response": "base attack",
+      "defense_uses": "combat.json"
+    },
+    "travel": {
+      "on_foot_days": 1,
+      "usable_vehicle_days_if_route_clear": 0,
+      "vehicle_supplies": "vehicles.json"
+    },
+    "starting_base": [
+      "chosen home",
+      "storage for existing supply stockpile",
+      "survivor rest space"
+    ]
+  },
+  "references": [
+    "https://gaming.stackexchange.com/questions/254946/can-i-safely-wait-before-starting-a-mission",
+    "https://xcom.fandom.com/wiki/Dark_Events"
+  ]
+}
