@@ -94,3 +94,4 @@ jobs:
 # rerun: decode Boulder 16th St checkpoint 2 empty unit
 # rerun: decode Boulder 16th St checkpoint 3 furnished unit
 # rerun: decode Boulder 16th St checkpoint 4 exterior
+# rerun: decode Boulder 2991 24th St end-to-end and shared cutaway/library fixes
