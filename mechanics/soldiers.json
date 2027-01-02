@@ -1211,6 +1211,33 @@
           "As above; on a hit also nudge their attitude (e.g. a hostile person hesitates a turn).",
           "Calm someone's distress with Heart: on a hit +1 next roll; an ally loses 20 stress."
         ]
+      },
+      "gearhead": {
+        "slot": "occupation_or_hobby",
+        "source": "Starforged Gearhead",
+        "abilities": [
+          "Craft/repair/repurpose/modify gear or vehicle: +1; on a hit +1 next roll.",
+          "Study or take apart a machine: re-roll any dice; on a match find a hidden use or danger.",
+          "A couple of hours at base: Wits roll to rig a one-off device; first use is an automatic strong hit."
+        ]
+      },
+      "healer": {
+        "slot": "occupation_or_hobby",
+        "source": "Starforged Healer",
+        "abilities": [
+          "Medical care: +1; treating another, on a hit +1 next roll or remove 10 stress from them.",
+          "Examine wounds or a body: +1; on a hit +1 next roll.",
+          "Once per day at base, spend 1 medicine, roll action die only: 1-4 everyone hurt heals 1 HP, 5-6 heals 2."
+        ]
+      },
+      "scavenger": {
+        "slot": "occupation_or_hobby",
+        "source": "Starforged Scavenger",
+        "abilities": [
+          "Search a wreck, ruin or abandoned house: +1; on a hit +1 next roll; strong hit with match finds something rare.",
+          "Cobble a makeshift tool/weapon: +1 to rolls using it; breaks on an action-die 1.",
+          "Check supplies: roll Wits; on a hit +1 next roll."
+        ]
       }
     }
   }

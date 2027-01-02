@@ -233,6 +233,21 @@
 2. As above, and on a hit you may also nudge their attitude, such as making a hostile person hesitate for a turn.
 3. When you calm someone's distress by connecting with them, roll Heart. On a hit, take +1 on your next roll; if they are an ally, they lose 20 stress.
 
+### GEARHEAD (occupation/hobby: mechanic; adapted from Starforged Gearhead)
+1. When you craft, repair, repurpose or modify gear or a vehicle, add +1; on a hit, take +1 on your next roll.
+2. When you study or take apart a machine to learn about it, re-roll any dice. On a match, you find a hidden use or danger.
+3. With a couple of hours at base, roll Wits to rig a one-off device. On a hit it is ready; the first time you or an ally use it, the roll is an automatic strong hit.
+
+### HEALER (occupation: nurse or doctor; adapted from Starforged Healer)
+1. When you give medical care, add +1. If treating someone else, on a hit take +1 on your next roll or remove 10 stress from them.
+2. When you examine wounds or a body, add +1; on a hit, take +1 on your next roll.
+3. Once per day at base, spend 1 medicine and roll only your action die: on 1–4 everyone hurt heals 1 HP; on 5–6 they heal 2.
+
+### SCAVENGER (occupation/hobby; adapted from Starforged Scavenger)
+1. When you search a wreck, ruin or abandoned house, add +1; on a hit, take +1 on your next roll. On a strong hit with a match, you find something rare.
+2. When you cobble together a makeshift tool or weapon, add +1 to rolls using it. If you roll a 1 on the action die with it, it breaks.
+3. When you check your supplies, roll Wits; on a hit, take +1 on your next roll.
+
 ## Starting gear
 
 - **Starting gear (approved 2027-01-01):** survivors, including founders, start with no gear; all gear is found during play. Starting assets: see Starting assets (3 assets).
