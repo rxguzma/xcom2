@@ -83,3 +83,5 @@ jobs:
 # rerun: decode Aurora whole house checkpoint 2
 # rerun: decode Aurora whole house checkpoint 2b
 # rerun: decode Aurora checkpoint 2b cameras
+
+# rerun: decode Bike pose rig and motorcycle assets

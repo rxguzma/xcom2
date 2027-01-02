@@ -13,3 +13,11 @@ checked in Blender. Skeleton, skinning and the walk and run clips were added aut
 Auto-Rig.
 If your platform requires disclosure of AI-generated content (for example Steam), this asset counts as
 AI-assisted.
+
+Innerscene motorcycles
+----------------------
+Dirt motorcycle and Commuter motorcycle 125 cc are CC0 1.0 assets from Innerscene.
+Dirt bike: https://www.innerscene.com/tools/library/3d-parts/dirt-motorcycle-0a9c8589
+Commuter 125: https://www.innerscene.com/tools/library/3d-parts/commuter-motorcycle-125-cc-with-alloy-wheels-and-front-disc-cbca1e08
+Riding pose reference, motorcyclist in upright riding posture: https://www.innerscene.com/tools/library/3d-parts/motorcyclist-in-upright-riding-posture-helmet-and-jacket-0d293133
+https://creativecommons.org/publicdomain/zero/1.0/
