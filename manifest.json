@@ -363,15 +363,125 @@
         "path": "assets/interiors/lib/k_side_table_drawers.9810438b.glb",
         "bytes": 16360,
         "sha256": "9810438ba44cef747c11b06c547aabf55eadc0af61beb23fa988b2ad4bc5ab14"
+      },
+      "k_bed_double": {
+        "path": "assets/interiors/lib/k_bed_double.bedfbd9b.glb",
+        "bytes": 20552,
+        "sha256": "bedfbd9bd4a59fe1cf007f74b5c5701b5edccaa6edc0acde910f94ab571c9dac"
+      },
+      "k_bed_double_unmade": {
+        "path": "assets/interiors/lib/k_bed_double_unmade.a70581e3.glb",
+        "bytes": 20556,
+        "sha256": "a70581e3e548f57e972e8fe68426d0df9df28e93d2600ee7d47bff08a28ad7db"
+      },
+      "k_bed_single": {
+        "path": "assets/interiors/lib/k_bed_single.b7808b3a.glb",
+        "bytes": 16916,
+        "sha256": "b7808b3aa6e0b7297378421a78b8ce59f2e9f338f6f13199320d6ef6dbf4a8b5"
+      },
+      "k_nightstand": {
+        "path": "assets/interiors/lib/k_nightstand.6af8f106.glb",
+        "bytes": 6372,
+        "sha256": "6af8f106f688eabd416fb47005e56bfe60e3d1f90ee42919c4b9af9d46d5c7e5"
+      },
+      "k_nightstand_open": {
+        "path": "assets/interiors/lib/k_nightstand_open.f321adb8.glb",
+        "bytes": 13524,
+        "sha256": "f321adb811af9e9d577f66efbfc3ff0c4667d947e168381037e2da13bd3f66ff"
+      },
+      "k_dresser": {
+        "path": "assets/interiors/lib/k_dresser.3c0c74cd.glb",
+        "bytes": 13876,
+        "sha256": "3c0c74cd067c22f73ec96a0409e8cd10a978f5d146131bc79a1306cec9ca5085"
+      },
+      "k_wardrobe": {
+        "path": "assets/interiors/lib/k_wardrobe.3af4c9b0.glb",
+        "bytes": 19444,
+        "sha256": "3af4c9b09e0615c19b6c58e7cd3f10ba16be048d8483f2df900998a5f73c5619"
+      },
+      "k_desk": {
+        "path": "assets/interiors/lib/k_desk.eed67f9e.glb",
+        "bytes": 13356,
+        "sha256": "eed67f9efe80cdd33c7fd020c10ee1623b098736acd1d956e506724dddf7c793"
+      },
+      "k_chair_desk": {
+        "path": "assets/interiors/lib/k_chair_desk.33b1c90e.glb",
+        "bytes": 35712,
+        "sha256": "33b1c90e4fda92588f2cb3d2909f8e328c2ef2f9c3bf5019ed2cf3b4b0d9b939"
+      },
+      "k_toilet": {
+        "path": "assets/interiors/lib/k_toilet.b6b7e8ab.glb",
+        "bytes": 17560,
+        "sha256": "b6b7e8ab50f1ad2227990722fa3d352a77105b602a10fc2e2fe069217a990393"
+      },
+      "k_bathtub": {
+        "path": "assets/interiors/lib/k_bathtub.e739e2ff.glb",
+        "bytes": 37252,
+        "sha256": "e739e2ff17339415e6cfee984799037d043e5301f1fdad76142ed54582c73c5e"
+      },
+      "k_shower": {
+        "path": "assets/interiors/lib/k_shower.65e383b4.glb",
+        "bytes": 48136,
+        "sha256": "65e383b4c29d4b7e251d09edcf5c24fb9a56cfa880f23604dec79e3bf484aad1"
+      },
+      "k_bath_sink": {
+        "path": "assets/interiors/lib/k_bath_sink.8b05e6fb.glb",
+        "bytes": 21664,
+        "sha256": "8b05e6fbfbae48a3e50a4f5bc9e335aa6c8bb29c4e62d71dd3e3d5a06057777f"
+      },
+      "k_bath_vanity": {
+        "path": "assets/interiors/lib/k_bath_vanity.7bd0e7d6.glb",
+        "bytes": 31432,
+        "sha256": "7bd0e7d66754b24e4ec57d0f34bdeb8e2ff9ca5caf30d39b6d2a9da23a38650f"
+      },
+      "k_bath_cabinet": {
+        "path": "assets/interiors/lib/k_bath_cabinet.bb73bb7b.glb",
+        "bytes": 6712,
+        "sha256": "bb73bb7b5667aac2c26e598f1d166f4bb1efd44e33f85ce9ef15d715f7e99aaf"
+      },
+      "k_bath_mirror": {
+        "path": "assets/interiors/lib/k_bath_mirror.9d731850.glb",
+        "bytes": 7416,
+        "sha256": "9d731850978a403af93578b73f9529b1bcc67e8fe538bb78a8e59e13b8a56ed8"
+      },
+      "k_lamp_round": {
+        "path": "assets/interiors/lib/k_lamp_round.ca9416c8.glb",
+        "bytes": 6408,
+        "sha256": "ca9416c8be24df17411e82d2f2e492ac0f79cfb9e8bf68465188b4106aa09ded"
+      },
+      "k_box_open": {
+        "path": "assets/interiors/lib/k_box_open.6acd15cb.glb",
+        "bytes": 5520,
+        "sha256": "6acd15cb54f2808ac4328da2dccb211f1055d6e9843159a512825c8e7f830790"
+      },
+      "k_plant": {
+        "path": "assets/interiors/lib/k_plant.9dba521b.glb",
+        "bytes": 7188,
+        "sha256": "9dba521b22bce86dd57839c4b4ec32500186a526b74c3e2f51a12e2eea5d48f8"
+      },
+      "k_rug_round": {
+        "path": "assets/interiors/lib/k_rug_round.e65c9b9a.glb",
+        "bytes": 10864,
+        "sha256": "e65c9b9ae7e79b7e20bd9ae7db969f10b24c76c06ac0547d2ddea5ea9ddd6cbd"
+      },
+      "k_monitor": {
+        "path": "assets/interiors/lib/k_monitor.e0b8cf90.glb",
+        "bytes": 6212,
+        "sha256": "e0b8cf90bf833341f7e2a94c50c1e9f4e4a5b5a5df03f96e6c7d9f9d219dfa8e"
+      },
+      "k_lounge_chair": {
+        "path": "assets/interiors/lib/k_lounge_chair.6b74d654.glb",
+        "bytes": 9820,
+        "sha256": "6b74d654169f6ad602a5f06735275ebb3f8b28d8f2540a2c589cda63fe9a42f5"
       }
     },
     "scenes": [
       {
-        "id": "aurora_house_cp3a",
-        "name": "Aurora \u00b7 Whole House (3a)",
-        "path": "assets/interiors/aurora_house.51e21a17.json",
-        "bytes": 20409,
-        "sha256": "51e21a17ffd30c53c3df94264f7dbfa798ef9c2624086d47ddf90534d63ac7d6",
+        "id": "aurora_house_cp3b",
+        "name": "Aurora · Whole House (3b)",
+        "path": "assets/interiors/aurora_house.9e5bbef3.json",
+        "bytes": 30770,
+        "sha256": "9e5bbef3286d99df3ef10c1fda272623cfac35b64f255278d506e9ef4f4b8592",
         "tiles": [
           8,
           16
@@ -400,9 +510,9 @@
       "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
     },
     "kits": {
-      "path": "assets/interiors/lib/kits.026a1bd6.json",
-      "bytes": 10848,
-      "sha256": "026a1bd63a972383f6435fb6122dbdb6aaf4e4c4221520cd73024cf768a5a505"
+      "path": "assets/interiors/lib/kits.fa294633.json",
+      "bytes": 25813,
+      "sha256": "fa2946339d2b0bf6e8e29ca7e816018e9265d88bb792a4cb15ea320a00d6ffe7"
     }
   }
 }
