@@ -142,7 +142,7 @@
 - Leveling is slow, following Ironsworn.
 - **Ironsworn reference (verified):** a new asset costs **3 XP** and an upgrade costs **2 XP**. Each asset has **3** abilities; usually the first is unlocked when acquired. Ironsworn characters start with **3** assets.
 - **Ironsworn XP (verified):** XP mainly comes from **Fulfill Your Vow**. A strong hit gives 1 XP for a troublesome vow, 2 for dangerous, 3 for formidable, 4 for extreme and 5 for epic; a weak hit gives 0, 1, 2, 3 and 4 respectively. Separately, when a companion dies, the character gains **1 XP per marked ability** on that companion asset.
-- **APPROVED 2027-01-01:** survivors start with 0 assets. During the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission; later assets are bought with XP.
+- **SUPERSEDED 2027-01-02 (now 3 starting assets; see Starting assets):** survivors start with 0 assets. During the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission; later assets are bought with XP.
 - A new asset costs **3 XP** and unlocks its first ability; each of its two remaining abilities costs **2 XP** (**Ironsworn**).
 - If required gear is missing, the survivor keeps the asset and its unlocked abilities, but cannot use those abilities until carrying the required gear.
 - Any class can acquire any asset, without stat or class restrictions. Class abilities remain separate and are still granted by rank.
@@ -217,15 +217,29 @@
 - [Ironsworn System Reference Document](https://tedtschopp.github.io/Ironsworn-SRD/Ironsworn%20SRD.html) — five stats, starting range and starting spread; assets, experience and advancement.
 
 
+## Starting assets (approved 2027-01-02)
+
+- Every survivor starts with **3 assets**: (1) sex (Man or Woman), (2) occupation or hobby, (3) other. This replaces the earlier 0-starting-assets rule.
+- Every asset card is adapted from an existing **Ironsworn: Starforged** asset, keeping its three abilities in order. Ability 1 is unlocked; abilities 2 and 3 cost 2 XP each. Starforged momentum is replaced with "+1 on your next roll"; legacy-track ticks are dropped.
+- The sex asset card is the only difference between men and women; the earlier +1 Iron / +1 Heart bonus and once-per-mission re-rolls were dropped (2027-01-02).
+
+### MAN (adapted from Starforged Brawler)
+1. When you make a melee move to disarm, trip, shove, grapple or stun a foe, add +1 to your Iron roll. On a hit, take +1 on your next roll.
+2. Once per mission, when you make a melee attack in close quarters, choose one before rolling. Aggressive: a weak hit counts as a strong hit. Defensive: a miss counts as a weak hit.
+3. When you open a fight already adjacent to a foe, a hit also costs them 1 AP on their next turn. On a strong hit with a match, they are stunned and you take +2 on your next roll.
+
+### WOMAN (adapted from Starforged Empath)
+1. When you read the intent or emotions of a nearby person, roll Heart. Strong hit: learn something useful about them, take +2 on your next roll, and add +1 when dealing with them this scene. Weak hit: take +1 on your next roll. Miss: you uncover a troubling motive and something goes wrong (Pay the Price).
+2. As above, and on a hit you may also nudge their attitude, such as making a hostile person hesitate for a turn.
+3. When you calm someone's distress by connecting with them, roll Heart. On a hit, take +1 on your next roll; if they are an ally, they lose 20 stress.
+
 ## Starting gear
 
-- **Starting gear (approved 2027-01-01):** survivors, including founders, start with no gear; all gear is found during play. Starting assets stay at 0, with 1 free asset earned in early missions.
+- **Starting gear (approved 2027-01-01):** survivors, including founders, start with no gear; all gear is found during play. Starting assets: see Starting assets (3 assets).
 
-## Sex differences (approved 2027-01-01)
+## Sex differences (revised 2027-01-02)
 
-- **Men:** +1 Iron (may go above the 3 starting range; stat cap 5). Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
-- **Women:** +1 Heart on top of the starting spread. This can raise Heart above 3, the same way a background bonus can; the stat cap remains 5. Once per mission, re-roll the action die (d6) on a **Heart** or **Wits** action roll.
-- The five Ironsworn stats and the 3/2/2/1/1 spread are the same for everyone; backgrounds and the spread still drive individual differences. **CHANGE — player request; re-rolls keep the small 1–3 stat scale intact.**
+- Men and women differ only through their starting sex asset card (Man = Brawler, Woman = Empath; see Starting assets). The earlier stat bonuses and re-rolls are dropped.
 
 ## Decisions (2027-01-01)
 
@@ -250,11 +264,12 @@
 18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
 19. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
 20. Men get +1 HP, +1 Mobility and a once-per-mission d6 re-roll on Iron or Edge; women get +1 Heart and a once-per-mission d6 re-roll on Heart or Wits.
-21. Survivors, including founders, start with no gear and 0 assets; gear is found during play and 1 free asset is earned in early missions.
+21. Survivors, including founders, start with no gear and 0 assets (assets superseded 2027-01-02: now 3); gear is found during play and 1 free asset is earned in early missions.
 22. Drop Will entirely: remove it from derived stats, the Heart +5 Will bonus, and anything else referencing Will. Keep the stress system exactly as it is.
 23. Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.
 25. Men's bonus changes from +1 HP and +1 Mobility to +1 Iron (may exceed the 3 starting range; cap 5), matching women's +1 Heart. Both re-roll rules stay unchanged.
 24. Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules.
+26. (2027-01-02) Survivors start with 3 assets (sex, occupation/hobby, other), all adapted from existing Starforged assets; Man = Brawler, Woman = Empath; the earlier sex stat bonuses and re-rolls are dropped, so the cards are the only difference.
 
 ## Approved details (2027-01-01)
 
@@ -277,7 +292,7 @@
 - All details below are **APPROVED 2027-01-01**. They are **CHANGE — adapts Ironsworn assets and slow progression to the existing soldier classes**, except asset costs, which retain **Ironsworn** values.
 - **Sample assets and gear:** use the seven-asset sample in the Assets section; Field Medicine needs a med kit, Carpentry a toolbox, Hunter a rifle, and Brawler a melee weapon, while Scavenger, Infiltrator and Dog need no gear.
 - **Missing gear:** keep the asset and its unlocked abilities, but disable its abilities until the survivor carries the required gear.
-- **Starting and initial assets:** survivors start with 0 assets; during the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission, after which assets are bought with XP.
+- **Starting and initial assets (superseded 2027-01-02: now 3 starting assets):** survivors start with 0 assets; during the initial missions, each can acquire 1 free asset by finding a trainer or learning during a mission, after which assets are bought with XP.
 - **XP costs:** spend 3 XP to acquire an asset with its first ability, and 2 XP to unlock each of its two remaining abilities, as in Ironsworn.
 - **XP sources (superseded 2027-01-01 by goal XP):** each returning survivor earns 1 XP for a completed mission, or 2 XP for a major campaign mission; no XP comes from kills or individual support actions, and a failed extraction gives 0 XP.
 - **Ranks:** keep the six ranks and their existing rewards, switching to cumulative lifetime XP thresholds of 0 / first completed mission / 3 / 6 / 9 / 12; spending XP on assets does not reduce rank progress, and the existing XP awards are replaced.
