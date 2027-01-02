@@ -1191,7 +1191,7 @@
     "slots": [
       "sex",
       "occupation_or_hobby",
-      "other"
+      "open"
     ],
     "source_rule": "adapted from existing Ironsworn: Starforged assets; momentum -> +1 on next roll; legacy ticks dropped",
     "upgrade_cost_xp": 2,
@@ -1239,6 +1239,11 @@
           "Check supplies: roll Wits; on a hit +1 next roll."
         ]
       }
+    },
+    "slot_rules": {
+      "sex": "automatic from male/female choice (Man or Woman card)",
+      "occupation_or_hobby": "card for the chosen trade or hobby",
+      "open": "player picks any asset"
     }
   }
 }

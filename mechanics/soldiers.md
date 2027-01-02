@@ -220,6 +220,7 @@
 ## Starting assets (approved 2027-01-02)
 
 - Every survivor starts with **3 assets**: (1) sex (Man or Woman), (2) occupation or hobby, (3) other. This replaces the earlier 0-starting-assets rule.
+- **Slot rules (decided 2027-01-02):** (1) picking male or female gives the Man or Woman card automatically; (2) the chosen trade or hobby gives its card; (3) the third slot is open, and the player picks any asset.
 - Every asset card is adapted from an existing **Ironsworn: Starforged** asset, keeping its three abilities in order. Ability 1 is unlocked; abilities 2 and 3 cost 2 XP each. Starforged momentum is replaced with "+1 on your next roll"; legacy-track ticks are dropped.
 - The sex asset card is the only difference between men and women; the earlier +1 Iron / +1 Heart bonus and once-per-mission re-rolls were dropped (2027-01-02).
 
@@ -284,7 +285,7 @@
 23. Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.
 25. Men's bonus changes from +1 HP and +1 Mobility to +1 Iron (may exceed the 3 starting range; cap 5), matching women's +1 Heart. Both re-roll rules stay unchanged.
 24. Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules.
-26. (2027-01-02) Survivors start with 3 assets (sex, occupation/hobby, other), all adapted from existing Starforged assets; Man = Brawler, Woman = Empath; the earlier sex stat bonuses and re-rolls are dropped, so the cards are the only difference.
+26. (2027-01-02) Survivors start with 3 assets (sex, automatic; trade/hobby; third open, player's choice), all adapted from existing Starforged assets; Man = Brawler, Woman = Empath; the earlier sex stat bonuses and re-rolls are dropped, so the cards are the only difference.
 
 ## Approved details (2027-01-01)
 
