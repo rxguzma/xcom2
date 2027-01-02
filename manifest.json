@@ -188,15 +188,20 @@
         "path": "assets/interiors/lib/workbench.94904c6f.glb",
         "bytes": 10768,
         "sha256": "94904c6ff367e48fa60d443ea785c3dcab27bf73cc9f61026c53d327c6720e6c"
+      },
+      "sedan": {
+        "path": "assets/interiors/lib/sedan.a6c8f0ad.glb",
+        "bytes": 169680,
+        "sha256": "a6c8f0ad86b0da12d8d1d737956960b30dbb1abe0e7f054eef5f08581ffa61cc"
       }
     },
     "scenes": [
       {
         "id": "aurora_ranch",
         "name": "Aurora \u00b7 Kitchen, Living & Garage",
-        "path": "assets/interiors/aurora_ranch.8efb6007.json",
-        "bytes": 7655,
-        "sha256": "8efb6007a323ef4ab2dddfbe0f78b22d98d1a84c3431ff0562f7f88da7183627",
+        "path": "assets/interiors/aurora_ranch.3837a17c.json",
+        "bytes": 7329,
+        "sha256": "3837a17c645b5d8f98d748d539f63bb3446456453f6eda423a49dde02f624394",
         "tiles": [
           9,
           14
