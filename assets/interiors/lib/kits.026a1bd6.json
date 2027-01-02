@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "setting": "post-EMP recently abandoned suburban house (dead intact electronics, restrained disorder, muted greige palette)",
+  "tileMeters": 1.5,
+  "rules": {
+    "minPathWidthTiles": 1.0,
+    "doorClearanceM": 0.85,
+    "stairClearanceM": 0.3,
+    "wallInsetM": 0.08
+  },
+  "kits": {
+    "kitchen": {
+      "description": "L-shaped counter run along two solid walls with fridge, stove, sink, dead countertop appliances, center island (half cover) and stools (1 overturned looted variant).",
+      "cover": {
+        "full": [
+          "k_kitchen_fridge"
+        ],
+        "half": [
+          "k_kitchen_cabinet",
+          "k_kitchen_cabinet_drawer",
+          "k_kitchen_sink",
+          "k_kitchen_stove",
+          "k_kitchen_bar"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_kitchen_cabinet_corner",
+          "anchor": "corner_sw",
+          "inset": [
+            0.42,
+            0.42
+          ],
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet_drawer",
+          "anchor": "wall_west",
+          "alongFromSouth": 1.16,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half",
+          "tag": "counter_micro"
+        },
+        {
+          "id": "k_kitchen_stove",
+          "anchor": "wall_west",
+          "alongFromSouth": 1.94,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet",
+          "anchor": "wall_west",
+          "alongFromSouth": 2.72,
+          "inset": 0.4,
+          "facing": "east",
+          "cover": "half",
+          "tag": "counter_coffee"
+        },
+        {
+          "id": "k_kitchen_fridge",
+          "anchor": "wall_west",
+          "alongFromSouth": 3.6,
+          "inset": 0.44,
+          "facing": "east",
+          "cover": "full"
+        },
+        {
+          "id": "k_kitchen_microwave",
+          "anchor": "surface_of",
+          "target": "counter_micro",
+          "y": 0.9,
+          "facing": "east"
+        },
+        {
+          "id": "k_kitchen_coffee",
+          "anchor": "surface_of",
+          "target": "counter_coffee",
+          "y": 0.9,
+          "facing": "east"
+        },
+        {
+          "id": "k_kitchen_cabinet",
+          "anchor": "wall_south",
+          "alongFromWest": 1.16,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_sink",
+          "anchor": "wall_south",
+          "alongFromWest": 1.94,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_cabinet_drawer",
+          "anchor": "wall_south",
+          "alongFromWest": 2.72,
+          "inset": 0.4,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_trashcan",
+          "anchor": "wall_south",
+          "alongFromWest": 3.35,
+          "inset": 0.32,
+          "facing": "north"
+        },
+        {
+          "id": "k_kitchen_bar",
+          "anchor": "room_rel",
+          "rx": 2.4,
+          "rz": 2.05,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_kitchen_bar",
+          "anchor": "room_rel",
+          "rx": 3.35,
+          "rz": 2.05,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 2.35,
+          "rz": 1.48,
+          "facing": "south"
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 3.05,
+          "rz": 1.42,
+          "facing": "south",
+          "yawJitter": 0.28
+        },
+        {
+          "id": "k_stool_bar",
+          "anchor": "room_rel",
+          "rx": 3.72,
+          "rz": 1.38,
+          "facing": "south",
+          "looted": "overturned",
+          "y": 0.22,
+          "rotOffset": [
+            1.5708,
+            0.45,
+            0.0
+          ]
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "wall_west",
+          "alongFromSouth": 4.28,
+          "inset": 0.95,
+          "facing": "east",
+          "yawJitter": 0.35,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "living": {
+      "description": "Open living/dining combo: seating cluster facing fireplace/TV (half cover), bookcase against solid wall (full cover), dining set in south zone with 1 overturned chair.",
+      "cover": {
+        "full": [
+          "k_bookcase"
+        ],
+        "half": [
+          "sofa",
+          "coffee_table",
+          "armchair",
+          "k_tv_cabinet",
+          "k_dining_table"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_rug_rect",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 2.7,
+          "y": 0.004,
+          "facing": "north"
+        },
+        {
+          "id": "sofa",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 3.8,
+          "facing": "north",
+          "cover": "half"
+        },
+        {
+          "id": "coffee_table",
+          "anchor": "room_rel",
+          "rx": 3.0,
+          "rz": 2.45,
+          "facing": "north",
+          "yawJitter": -0.05,
+          "cover": "half",
+          "tag": "coffee"
+        },
+        {
+          "id": "vase",
+          "anchor": "surface_of",
+          "target": "coffee",
+          "y": 0.42,
+          "dx": 0.25,
+          "dz": -0.08,
+          "facing": "north"
+        },
+        {
+          "id": "armchair",
+          "anchor": "room_rel",
+          "rx": 1.25,
+          "rz": 2.5,
+          "facing": "east",
+          "yawJitter": -0.45,
+          "cover": "half"
+        },
+        {
+          "id": "ottoman",
+          "anchor": "room_rel",
+          "rx": 1.85,
+          "rz": 3.55,
+          "facing": "north",
+          "yawJitter": 0.25
+        },
+        {
+          "id": "side_table",
+          "anchor": "room_rel",
+          "rx": 1.45,
+          "rz": 3.85,
+          "facing": "north",
+          "tag": "living_side"
+        },
+        {
+          "id": "lamp",
+          "anchor": "surface_of",
+          "target": "living_side",
+          "y": 0.54,
+          "facing": "north"
+        },
+        {
+          "id": "k_bookcase",
+          "anchor": "wall_west",
+          "alongFromNorth": 2.95,
+          "inset": 0.28,
+          "facing": "east",
+          "cover": "full"
+        },
+        {
+          "id": "k_tv_cabinet",
+          "anchor": "wall_east",
+          "alongFromNorth": 4.45,
+          "inset": 0.32,
+          "facing": "west",
+          "cover": "half",
+          "tag": "tv_console"
+        },
+        {
+          "id": "k_tv_modern",
+          "anchor": "surface_of",
+          "target": "tv_console",
+          "y": 0.56,
+          "facing": "west"
+        },
+        {
+          "id": "k_dining_table",
+          "anchor": "room_rel",
+          "rx": 2.55,
+          "rz": 5.95,
+          "facing": "north",
+          "cover": "half",
+          "tag": "dining"
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.15,
+          "rz": 5.25,
+          "facing": "south",
+          "yawJitter": 0.12
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.95,
+          "rz": 5.22,
+          "facing": "south",
+          "yawJitter": -0.22
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 2.15,
+          "rz": 6.68,
+          "facing": "north",
+          "yawJitter": 0.18
+        },
+        {
+          "id": "k_dining_chair",
+          "anchor": "room_rel",
+          "rx": 3.05,
+          "rz": 6.78,
+          "facing": "north",
+          "looted": "overturned",
+          "y": 0.21,
+          "rotOffset": [
+            1.5708,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "wall_west",
+          "alongFromNorth": 4.1,
+          "inset": 0.4,
+          "facing": "east",
+          "yawJitter": 0.28,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "foyer": {
+      "description": "Entry foyer + merged hall/laundry alcove: doormat, wall console with lamp, entry bench, coat rack, and stacked washer/dryer in the laundry alcove. All doors, central corridor, and stairs stay completely clear.",
+      "cover": {
+        "full": [
+          "k_washer_dryer"
+        ],
+        "half": [
+          "k_side_table_drawers",
+          "k_bench"
+        ]
+      },
+      "placements": [
+        {
+          "id": "k_doormat",
+          "anchor": "foyer_main",
+          "rx": 2.25,
+          "rz": 2.52,
+          "y": 0.004,
+          "facing": "north"
+        },
+        {
+          "id": "k_side_table_drawers",
+          "anchor": "foyer_main",
+          "rx": 2.72,
+          "rz": 1.35,
+          "facing": "west",
+          "cover": "half",
+          "tag": "foyer_console"
+        },
+        {
+          "id": "lamp",
+          "anchor": "surface_of",
+          "target": "foyer_console",
+          "y": 0.77,
+          "dz": -0.18,
+          "facing": "west"
+        },
+        {
+          "id": "vase",
+          "anchor": "surface_of",
+          "target": "foyer_console",
+          "y": 0.77,
+          "dz": 0.22,
+          "facing": "west"
+        },
+        {
+          "id": "k_coat_rack",
+          "anchor": "foyer_main",
+          "rx": 2.66,
+          "rz": 0.4,
+          "facing": "west"
+        },
+        {
+          "id": "k_bench",
+          "anchor": "foyer_main",
+          "rx": 0.3,
+          "rz": 0.75,
+          "facing": "east",
+          "cover": "half"
+        },
+        {
+          "id": "k_washer_dryer",
+          "anchor": "laundry_alcove",
+          "rx": 0.95,
+          "rz": 0.44,
+          "facing": "south",
+          "cover": "full"
+        },
+        {
+          "id": "cardboard_box",
+          "anchor": "laundry_alcove",
+          "rx": 0.32,
+          "rz": 0.38,
+          "facing": "south",
+          "yawJitter": -0.22,
+          "looted": "scattered_box"
+        }
+      ]
+    },
+    "bedroom": {
+      "status": "planned_3b",
+      "placements": []
+    },
+    "bath": {
+      "status": "planned_3b",
+      "placements": []
+    },
+    "office": {
+      "status": "planned_3b",
+      "placements": []
+    },
+    "garage": {
+      "status": "planned_3c",
+      "placements": []
+    },
+    "outdoor": {
+      "status": "planned_3c",
+      "placements": []
+    },
+    "basement_family": {
+      "status": "planned_3d",
+      "placements": []
+    },
+    "basement_hall": {
+      "status": "planned_3d",
+      "placements": []
+    },
+    "storage": {
+      "status": "planned_3d",
+      "placements": []
+    }
+  }
+}
