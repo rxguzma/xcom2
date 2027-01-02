@@ -1,5 +1,7 @@
 # Vehicles (first-pass draft)
 
+Whole-game overview: [design.md](design.md).
+
 > Status: draft for player review. Only the decisions below are settled. Data: [vehicles.json](vehicles.json). See [soldiers.md](soldiers.md) for survivor rules.
 
 - **Labels:** **XCOM 2** = retained reference value; **CHANGE** = deliberate change or new rule, with a short reason; **UNVERIFIED** = not confirmed; **PROPOSAL** = awaiting player approval.

@@ -1,4 +1,5 @@
 {
+  "design_overview": "design.md",
   "status": "APPROVED 2027-01-01",
   "references_to_existing_rules": {
     "soldiers": "soldiers.json",

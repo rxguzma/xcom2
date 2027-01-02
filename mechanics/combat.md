@@ -1,5 +1,7 @@
 # Tactical combat (first-pass draft)
 
+Whole-game overview: [design.md](design.md).
+
 > Status: combat decisions and details approved 2027-01-01. Data: [combat.json](combat.json).
 
 - **Labels:** **XCOM 2** = retained reference value; **Ironsworn** = Ironsworn reference value; **CHANGE** = deliberate change or new rule, with a short reason; **UNVERIFIED** = not confirmed; **PROPOSAL** = awaiting player approval.

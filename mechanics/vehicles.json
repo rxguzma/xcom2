@@ -1,4 +1,5 @@
 {
+  "design_overview": "design.md",
   "status": "first-pass draft; only decisions are settled",
   "notes": "Labels: XCOM 2 = retained reference value; CHANGE = deliberate change or new rule; UNVERIFIED = not confirmed; PROPOSAL = awaiting player approval.",
   "decisions": {
