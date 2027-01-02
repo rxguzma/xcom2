@@ -11,9 +11,9 @@
       "sha256": "485e3bb4e49a0fb7eb9feae8274a5998d39c5c35005ead7129e9791abb103faf"
     },
     "mechanicRig": {
-      "path": "assets/mechanicRig.279ba3b3.bin",
-      "bytes": 131127,
-      "sha256": "279ba3b3b3cd795ed1a41307a39f375f2e1c3483b85f3568adc4d193dad606d9"
+      "path": "assets/mechanicRig.a0cedb89.bin",
+      "bytes": 131411,
+      "sha256": "a0cedb89c2df726f390271e4436496795043b1ab99c5e4acd7483c92f72302d3"
     },
     "mechanicNrm": {
       "path": "assets/mechanicNrm.37adaa5f.bin",
@@ -31,9 +31,9 @@
       "sha256": "8cc7fd7b9a15e688daccb281d34caf7ed01ec0f74c1b878ac0183f209b47469c"
     },
     "dirtBikeTex": {
-      "path": "assets/dirtBikeTex.7849dc91.bin",
-      "bytes": 1201,
-      "sha256": "7849dc917b87a8d243bbe73555e330623e789ebf3c83641ca2d920a791c38bb9"
+      "path": "assets/dirtBikeTex.fae9f5b6.bin",
+      "bytes": 757,
+      "sha256": "fae9f5b64850826fbf90ca43819f6d291725d67ede3ba6436fe224f2fb0685db"
     },
     "commuterBike": {
       "path": "assets/commuterBike.cd59836e.bin",
@@ -73,9 +73,9 @@
     ]
   ],
   "app": {
-    "path": "app.d26aee54.js",
-    "bytes": 75134,
-    "sha256": "d26aee54143c5b1a14b818cdefbad1f83a4d6f50d772bb10035564bb13eb2b52"
+    "path": "app.f93ab9f3.js",
+    "bytes": 75205,
+    "sha256": "f93ab9f3e2c4045aec2aae881e5e958795f09bb4799a9c6640761eca026b80e3"
   },
   "interiors": {
     "app": {
