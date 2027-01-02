@@ -35,9 +35,9 @@
     "research": "placeholder",
     "campaign_clock": "placeholder"
   },
-  "proposed_needs_player_ok": {
-    "status": "PROPOSAL",
-    "label": "PROPOSAL; CHANGE — adds a daily area map, expiring mission pins and a fortifiable home base",
+  "working_rules": {
+    "status": "FIRST PASS 2027-01-01; player unsure, revisit in playtesting",
+    "label": "CHANGE — adds a daily area map, expiring mission pins and a fortifiable home base",
     "items": [
       "**Time:** the area map advances in whole days; travel, scouting and pin expiry are counted in days.",
       "**Pins:** at most 4 mission pins can be active at once, including at most 1 threat; a new pin waits until one expires or is completed.",

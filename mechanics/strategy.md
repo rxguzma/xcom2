@@ -15,7 +15,7 @@
 
 ## Home base
 
-- There is one home base, which the community fortifies and expands. The starting facilities are proposed below.
+- There is one home base, which the community fortifies and expands. The starting facilities are listed below.
 - The base holds the existing squad supply stockpile described in [soldiers.md](soldiers.md).
 
 ## Mission map
@@ -30,16 +30,16 @@
 
 - Placeholder: resources economy, research and campaign clock are not designed in this slice.
 
-## Proposed, needs player OK
+## Working rules (first pass, 2027-01-01; revisit in playtesting)
 
-- All items below are **PROPOSAL** and are **CHANGE — adds a daily area map, expiring mission pins and a fortifiable home base**.
-- **PROPOSAL:** **Time:** the area map advances in whole days; travel, scouting and pin expiry are counted in days.
-- **PROPOSAL:** **Pins:** at most 4 mission pins can be active at once, including at most 1 threat; a new pin waits until one expires or is completed.
-- **PROPOSAL:** **Expiry:** goal pins last 5 days, scouted pins 4 days, radio pins 3 days, and threat pins 3 days; an expired pin disappears, and an expired goal step can return later without losing earlier goal progress.
-- **PROPOSAL:** **Scouting:** send 1 available survivor for 1 or 2 days; make a Wits action roll, with +1 for 2 days. A strong hit reveals 2 locations, a weak hit reveals 1, and a miss reveals none. The scout is unavailable until they return.
-- **PROPOSAL:** **Radio:** the base needs a hand-crank or battery radio to receive calls. A battery radio uses 1 battery charge per day of listening; a hand-crank radio needs no batteries. Listening reveals at most 1 radio pin per day.
-- **PROPOSAL:** **Threats and travel:** an ignored threat reaches its deadline and then attacks the base; the base defense mission uses the existing tactical rules. Travel to a pin takes 1 day on foot, or 0 days with a usable vehicle if the route is clear; vehicles use their existing fuel or feed rules.
-- **PROPOSAL:** **Starting base:** start with the chosen home, a storage area for the existing supply stockpile, and space for survivors to rest; no other facilities are present at the start.
+- All items below are first-pass working rules and are **CHANGE — adds a daily area map, expiring mission pins and a fortifiable home base**.
+- **Time:** the area map advances in whole days; travel, scouting and pin expiry are counted in days.
+- **Pins:** at most 4 mission pins can be active at once, including at most 1 threat; a new pin waits until one expires or is completed.
+- **Expiry:** goal pins last 5 days, scouted pins 4 days, radio pins 3 days, and threat pins 3 days; an expired pin disappears, and an expired goal step can return later without losing earlier goal progress.
+- **Scouting:** send 1 available survivor for 1 or 2 days; make a Wits action roll, with +1 for 2 days. A strong hit reveals 2 locations, a weak hit reveals 1, and a miss reveals none. The scout is unavailable until they return.
+- **Radio:** the base needs a hand-crank or battery radio to receive calls. A battery radio uses 1 battery charge per day of listening; a hand-crank radio needs no batteries. Listening reveals at most 1 radio pin per day.
+- **Threats and travel:** an ignored threat reaches its deadline and then attacks the base; the base defense mission uses the existing tactical rules. Travel to a pin takes 1 day on foot, or 0 days with a usable vehicle if the route is clear; vehicles use their existing fuel or feed rules.
+- **Starting base:** start with the chosen home, a storage area for the existing supply stockpile, and space for survivors to rest; no other facilities are present at the start.
 
 ## References
 
