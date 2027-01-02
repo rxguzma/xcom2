@@ -239,9 +239,9 @@
       {
         "id": "aurora_house_cp2b",
         "name": "Aurora \u00b7 Whole House (Empty)",
-        "path": "assets/interiors/aurora_house.b6593d0b.json",
-        "bytes": 10590,
-        "sha256": "b6593d0bc55053c169a4193e236ef7274cad61bb469a272ca9ce641c7eae9edc",
+        "path": "assets/interiors/aurora_house.21aeb714.json",
+        "bytes": 10742,
+        "sha256": "21aeb714dffb158d4964fd8ba06c6fba730f95685cf0586005ec70b525094969",
         "tiles": [
           8,
           16
