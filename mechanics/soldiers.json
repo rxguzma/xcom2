@@ -1191,5 +1191,26 @@
       "failed_mission": "no new progress; retain earlier progress and allow retry",
       "death_or_permanently_left_behind": "personal goal ends without XP; shared-goal contributions remain"
     }
+  },
+  "sex_differences": {
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — player request",
+    "male": {
+      "hp": 1,
+      "mobility": 1,
+      "reroll_action_die_per_mission": 1,
+      "reroll_stats": [
+        "iron",
+        "edge"
+      ]
+    },
+    "female": {
+      "will": 5,
+      "reroll_action_die_per_mission": 1,
+      "reroll_stats": [
+        "heart",
+        "wits"
+      ]
+    }
   }
 }

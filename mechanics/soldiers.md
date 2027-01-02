@@ -219,6 +219,13 @@
 - [WotC fatigue analysis](https://vigaroe.com/Analyses/XCOM2/Fatigue) — fatigue durations.
 - [Ironsworn System Reference Document](https://tedtschopp.github.io/Ironsworn-SRD/Ironsworn%20SRD.html) — five stats, starting range and starting spread; assets, experience and advancement.
 
+
+## Sex differences (approved 2027-01-01)
+
+- **Men:** +1 HP and +1 Mobility on top of the rookie baseline. Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
+- **Women:** +5 Will on top of the rookie baseline. Once per mission, re-roll the action die (d6) on a **Heart** or **Wits** action roll.
+- The five Ironsworn stats and the 3/2/2/1/1 spread are the same for everyone; backgrounds and the spread still drive individual differences. **CHANGE — player request; re-rolls keep the small 1–3 stat scale intact.**
+
 ## Decisions (2027-01-01)
 
 1. Class is assigned randomly on first promotion, like XCOM 2; it is not chosen by the player or determined by background.
@@ -241,6 +248,7 @@
 17. Goals and side stories have different levels, and different levels award different amounts of XP.
 18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
 19. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
+20. Men get +1 HP, +1 Mobility and a once-per-mission d6 re-roll on Iron or Edge; women get +5 Will and a once-per-mission d6 re-roll on Heart or Wits.
 
 ## Approved details (2027-01-01)
 
