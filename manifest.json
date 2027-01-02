@@ -59,9 +59,9 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.583904e8.js",
-      "bytes": 18350,
-      "sha256": "583904e8c49d41f1c499d4057e71e3c242b7434d0485297d73b88dfe54e4d483"
+      "path": "interiors-app.d4d1d327.js",
+      "bytes": 19231,
+      "sha256": "d4d1d32732eb350a890f0860335598126e30e47ba8d3458f60a56dfc73e31d47"
     },
     "library": {
       "sofa": {
@@ -200,24 +200,24 @@
         "sha256": "f4e1a5fb2e23569132855edeb9425db82cc46ed16eb79f3b57eddcfc867559ae"
       },
       "arch_door_interior": {
-        "path": "assets/interiors/lib/arch_door_interior.986e6dec.glb",
+        "path": "assets/interiors/lib/arch_door_interior.49d498c0.glb",
         "bytes": 197504,
-        "sha256": "986e6decdf5dfa586f4dda76c4a268d5b7f196150b7430859facc89b5bef531f"
+        "sha256": "49d498c08c50ce012a12529c46bc481cec59e660df7fc7cbf741ca383112ef2a"
       },
       "arch_door_front": {
-        "path": "assets/interiors/lib/arch_door_front.381c545f.glb",
+        "path": "assets/interiors/lib/arch_door_front.4ab4edfd.glb",
         "bytes": 181888,
-        "sha256": "381c545f6f713e7e6767be02ad99b5180c90d5cb1ac6c5226c7ddbeb0420f106"
+        "sha256": "4ab4edfd54f659fa2961c91ecb012d839a4d1c56fd17d490b1a44dae3413a547"
       },
       "arch_door_garage": {
-        "path": "assets/interiors/lib/arch_door_garage.5a2d96a0.glb",
-        "bytes": 189296,
-        "sha256": "5a2d96a0a5fa12174e7368dfd854e256a7bc46ec0757a63d7dd34e94263c3c69"
+        "path": "assets/interiors/lib/arch_door_garage.17e3a558.glb",
+        "bytes": 184380,
+        "sha256": "17e3a55852917401c01150d9e0d27aec9525aab2652b92bef36b38d0ff60770d"
       },
       "arch_door_sliding": {
-        "path": "assets/interiors/lib/arch_door_sliding.ef4e03e9.glb",
+        "path": "assets/interiors/lib/arch_door_sliding.395d55c0.glb",
         "bytes": 216648,
-        "sha256": "ef4e03e9cdc0ea66c19e1737375d982e0999d2e8265e7831ba33c258b0f8ba8a"
+        "sha256": "395d55c0d5ed69b17d3697b7da9aceb84597bbd4037118807b820b591ccd9422"
       },
       "arch_window": {
         "path": "assets/interiors/lib/arch_window.ee259a01.glb",
@@ -228,21 +228,46 @@
         "path": "assets/interiors/lib/arch_stairs.0033402f.glb",
         "bytes": 188552,
         "sha256": "0033402f4fca39be56654f9686018e6c364f5feecb88808305d0a65fd8bf9aa4"
+      },
+      "arch_door_open": {
+        "path": "assets/interiors/lib/arch_door_open.ca30618e.glb",
+        "bytes": 198388,
+        "sha256": "ca30618e229cd9838b6f28a4b844d3de138ff33b04add493b622487315d0719a"
       }
     },
     "scenes": [
       {
-        "id": "aurora_house_cp2",
-        "name": "Aurora · Whole House (Empty)",
-        "path": "assets/interiors/aurora_house.9839e392.json",
-        "bytes": 11363,
-        "sha256": "9839e39203c40ad26306f919ab819925594796930034c36fce5c21a99eb830f2",
+        "id": "aurora_house_cp2b",
+        "name": "Aurora \u00b7 Whole House (Empty)",
+        "path": "assets/interiors/aurora_house.b6593d0b.json",
+        "bytes": 10590,
+        "sha256": "b6593d0bc55053c169a4193e236ef7274cad61bb469a272ca9ce641c7eae9edc",
         "tiles": [
           8,
           16
         ],
         "tileMeters": 1.5
       }
-    ]
+    ],
+    "first": {
+      "path": "assets/interiors/aurora_house_first.f9260161.glb",
+      "bytes": 422068,
+      "sha256": "f926016137700731975f56c632117eb80bf096621c3d7a2b38ffa5e73b818a76"
+    },
+    "basement": {
+      "path": "assets/interiors/aurora_house_basement.a5f49986.glb",
+      "bytes": 262964,
+      "sha256": "a5f49986a79066167dad99950431daaf668ca65818578284a2636887ad556bf0"
+    },
+    "layout": {
+      "path": "assets/interiors/layout_v3.6d08dd28.json",
+      "bytes": 54205,
+      "sha256": "6d08dd28b29e57710fab717425cf33ffbf4ca02e3b710bd79e01731e38cdbf04"
+    },
+    "plan": {
+      "path": "assets/interiors/plan_grid_v3.18db776d.png",
+      "bytes": 324078,
+      "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
+    }
   }
 }
