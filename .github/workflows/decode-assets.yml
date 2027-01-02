@@ -14,7 +14,7 @@ jobs:
       - name: Reassemble and decode assets
         run: |
           set -euo pipefail
-          mkdir -p assets assets/interiors
+          mkdir -p assets assets/interiors assets/interiors/lib
           for f in chunks/*.b64.part000; do
             [ -e "$f" ] || continue
             base=$(basename "$f" .part000)
@@ -24,6 +24,11 @@ jobs:
             [ -e "$f" ] || continue
             base=$(basename "$f" .part000)
             cat chunks/interiors/"$base".part* | base64 -d > "assets/interiors/${base%.b64}"
+          done
+          for f in chunks/interiors/lib/*.b64.part000; do
+            [ -e "$f" ] || continue
+            base=$(basename "$f" .part000)
+            cat chunks/interiors/lib/"$base".part* | base64 -d > "assets/interiors/lib/${base%.b64}"
           done
           python3 - <<'PY'
           import json, hashlib, os, glob
@@ -41,6 +46,8 @@ jobs:
           i_entries = list(interiors.get('scenes') or [])
           if 'app' in interiors:
               i_entries.append(interiors['app'])
+          for v in (interiors.get('library') or {}).values():
+              i_entries.append(v)
           for e in i_entries:
               d = open(e['path'], 'rb').read()
               if len(d) != e['bytes'] or ('sha256' in e and hashlib.sha256(d).hexdigest() != e['sha256']):
@@ -71,4 +78,4 @@ jobs:
           git push
 
 
-# rerun: decode Aurora kitchen v4
+# rerun: decode Aurora living shell and shared prop library
