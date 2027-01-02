@@ -1,0 +1,2293 @@
+{
+  "id": "boulder_16th_unit5_cp4",
+  "name": "Boulder #5 \u00b7 Exterior",
+  "tiles": [
+    5,
+    4
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -3.75,
+    -3.0
+  ],
+  "levels": [
+    {
+      "id": "unit",
+      "name": "Unit",
+      "short": "1F",
+      "elevation": 0.0,
+      "soldier": {
+        "pos": [
+          -5.8,
+          0,
+          2.25
+        ],
+        "rotY": -1.5707963267948966
+      },
+      "tactical": {
+        "pos": [
+          -17.1,
+          35.0,
+          0.0
+        ],
+        "target": [
+          -2.3,
+          0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -17.1,
+        35.0,
+        0.0
+      ],
+      "target": [
+        -2.3,
+        0,
+        0.0
+      ]
+    },
+    "living": {
+      "pos": [
+        0.7,
+        1.75,
+        0.85
+      ],
+      "target": [
+        -1.5,
+        0.55,
+        2.35
+      ]
+    },
+    "bedroom": {
+      "pos": [
+        -0.7,
+        1.75,
+        -0.35
+      ],
+      "target": [
+        -2.7,
+        0.55,
+        -2.0
+      ]
+    },
+    "bath": {
+      "pos": [
+        1.1,
+        1.75,
+        -0.75
+      ],
+      "target": [
+        2.9,
+        0.55,
+        -2.15
+      ]
+    },
+    "entry": {
+      "pos": [
+        -1.9,
+        1.65,
+        0.8
+      ],
+      "target": [
+        -3.65,
+        1.0,
+        2.25
+      ]
+    },
+    "kitchen": {
+      "pos": [
+        -0.8,
+        1.65,
+        1.65
+      ],
+      "target": [
+        2.5,
+        0.85,
+        0.35
+      ]
+    },
+    "street": {
+      "pos": [
+        -13.25,
+        1.85,
+        7.0
+      ],
+      "target": [
+        -6.55,
+        0.35,
+        1.3
+      ]
+    },
+    "parking": {
+      "pos": [
+        4.55,
+        1.65,
+        -5.65
+      ],
+      "target": [
+        8.25,
+        0.8,
+        0.5
+      ]
+    },
+    "front": {
+      "pos": [
+        -8.75,
+        1.65,
+        2.25
+      ],
+      "target": [
+        -3.75,
+        1.0,
+        2.25
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      -5.8,
+      0,
+      2.25
+    ],
+    "rotY": -1.5707963267948966
+  },
+  "shells": [
+    {
+      "id": "house_unit",
+      "level": "unit",
+      "path": "assets/interiors/boulder_16th_unit.d5a7f6f6.glb",
+      "bytes": 168968,
+      "sha256": "d5a7f6f6a258ea3b6a664b6813e1ad238ef3844c375e1908f19a82e41684349f",
+      "tris": 1080,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    }
+  ],
+  "props": [
+    {
+      "id": "arch_door_interior",
+      "level": "unit",
+      "pos": [
+        -3.75,
+        0.0,
+        1.67
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0923,
+        1.0185,
+        1
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "unit",
+      "pos": [
+        -2.03,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "unit",
+      "pos": [
+        0.75,
+        0.0,
+        -2.78
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        -1.5,
+        0.86,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        -3.75,
+        0.86,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        3.0,
+        0.86,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        3.75,
+        0.86,
+        0.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        1.5,
+        0.86,
+        3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "k_washer_dryer",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -0.32,
+        0.0,
+        0.35
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "full",
+      "scale": [
+        0.9211,
+        1.0,
+        0.7756
+      ]
+    },
+    {
+      "id": "k_box_open",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        0.41,
+        0.0,
+        0.25
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9195,
+        1.0,
+        0.989
+      ]
+    },
+    {
+      "id": "k_kitchen_cabinet",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        1.11,
+        0.0,
+        0.33
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9043,
+        1.0,
+        0.7715
+      ]
+    },
+    {
+      "id": "k_kitchen_microwave",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        1.11,
+        0.9,
+        0.333
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_kitchen_stove",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        1.8,
+        0.0,
+        0.33
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.8543,
+        1.0,
+        0.7715
+      ]
+    },
+    {
+      "id": "k_kitchen_sink",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        2.49,
+        0.0,
+        0.33
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.8543,
+        1.0,
+        0.7715
+      ]
+    },
+    {
+      "id": "k_kitchen_fridge",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        3.24,
+        0.0,
+        0.34
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "full",
+      "scale": [
+        0.8791,
+        1.0,
+        0.72
+      ]
+    },
+    {
+      "id": "k_tv_cabinet",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -2.98,
+        0.0,
+        0.26
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.8,
+        1.0,
+        0.812
+      ]
+    },
+    {
+      "id": "k_tv_dead",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -2.98,
+        0.558,
+        0.205
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.793,
+        0.7915,
+        0.7812
+      ]
+    },
+    {
+      "id": "k_rug_rect",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -0.75,
+        0.003,
+        2.14
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0228,
+        1.0,
+        0.6711
+      ]
+    },
+    {
+      "id": "sofa",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -1.2,
+        0.0012,
+        2.56
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.7667,
+        1.0,
+        0.8534
+      ]
+    },
+    {
+      "id": "coffee_table",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        -1.2,
+        0.0015,
+        1.8408
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.7265,
+        1.0001,
+        0.5636
+      ]
+    },
+    {
+      "id": "armchair",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        0.16,
+        -0.0007,
+        2.5801
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9215,
+        1.0,
+        0.7802
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        0.9,
+        0.0,
+        2.57
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "side_table_tall",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        1.53,
+        -0.0,
+        2.48
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        2.3559,
+        1.1707,
+        2.3559
+      ]
+    },
+    {
+      "id": "k_dining_chair",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        2.8785,
+        0.21,
+        2.66
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        1.5708
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_box_open",
+      "level": "unit",
+      "room": "u_living",
+      "pos": [
+        3.35,
+        0.0,
+        2.71
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9579,
+        1.0,
+        0.989
+      ]
+    },
+    {
+      "id": "k_bed_double",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -2.7,
+        0.0,
+        -1.5
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9494,
+        1.0,
+        0.9227
+      ]
+    },
+    {
+      "id": "k_nightstand",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -3.455,
+        0.0,
+        -2.6
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -3.455,
+        0.558,
+        -2.6
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_nightstand",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -3.455,
+        0.0,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_lamp_round",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -3.455,
+        0.558,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "k_wardrobe",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        0.11,
+        0.0,
+        -0.345
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "k_rug_round",
+      "level": "unit",
+      "room": "u_bed",
+      "pos": [
+        -0.55,
+        0.003,
+        -1.5
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "none",
+      "scale": [
+        0.9583,
+        1.0,
+        0.9583
+      ]
+    },
+    {
+      "id": "k_bathtub",
+      "level": "unit",
+      "room": "u_bath",
+      "pos": [
+        2.74,
+        0.0,
+        -0.4
+      ],
+      "rot": [
+        0.0,
+        3.1416,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        1.0,
+        1.0,
+        0.8461
+      ]
+    },
+    {
+      "id": "k_bath_sink",
+      "level": "unit",
+      "room": "u_bath",
+      "pos": [
+        2.08,
+        0.0,
+        -2.67
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        0.9118,
+        1.0,
+        0.92
+      ]
+    },
+    {
+      "id": "k_bath_mirror",
+      "level": "unit",
+      "room": "u_bath",
+      "pos": [
+        2.08,
+        1.3,
+        -2.848
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "none"
+    },
+    {
+      "id": "k_toilet",
+      "level": "unit",
+      "room": "u_bath",
+      "pos": [
+        3.16,
+        0.0,
+        -2.58
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover": "half",
+      "scale": [
+        1.0,
+        1.0,
+        0.9195
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -12.9375,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -12.9375,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -12.9375,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -12.9375,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -12.9375,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -10.3125,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -10.3125,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -10.3125,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -10.3125,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -10.3125,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -7.6875,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -7.6875,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -7.6875,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -7.6875,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -7.6875,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -5.0625,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -5.0625,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -5.0625,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -5.0625,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -5.0625,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.875,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        5.625,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        5.625,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        5.625,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        5.625,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        5.625,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        9.375,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        9.375,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        9.375,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        9.375,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        9.375,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        1.0
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -1.875,
+        -0.12,
+        -6.375
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -1.875,
+        -0.12,
+        -4.125
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        1.875,
+        -0.12,
+        -6.375
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        1.875,
+        -0.12,
+        -4.125
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -1.875,
+        -0.12,
+        4.125
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -1.875,
+        -0.12,
+        6.375
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        1.875,
+        -0.12,
+        4.125
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_grass",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        1.875,
+        -0.12,
+        6.375
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "id": "k_street_curb",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "16th St",
+      "pos": [
+        -11.25,
+        -0.12,
+        -5.0
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.55556,
+        0.88889,
+        0.66667
+      ]
+    },
+    {
+      "id": "k_street_curb",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "16th St",
+      "pos": [
+        -11.25,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.55556,
+        0.88889,
+        0.66667
+      ]
+    },
+    {
+      "id": "k_street_curb",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "16th St",
+      "pos": [
+        -11.25,
+        -0.12,
+        5.0
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.55556,
+        0.88889,
+        0.66667
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "sidewalk",
+      "pos": [
+        -7.5,
+        -0.12,
+        -6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.0
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "sidewalk",
+      "pos": [
+        -7.5,
+        -0.12,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.0
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "sidewalk",
+      "pos": [
+        -7.5,
+        -0.12,
+        0.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.0
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "sidewalk",
+      "pos": [
+        -7.5,
+        -0.12,
+        3.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.0
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "sidewalk",
+      "pos": [
+        -7.5,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.0
+      ]
+    },
+    {
+      "id": "k_sidewalk",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "entry walk",
+      "pos": [
+        -5.295,
+        -0.12,
+        2.25
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.0,
+        1.6,
+        1.03
+      ]
+    },
+    {
+      "id": "k_mailbox",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "front yard",
+      "pos": [
+        -6.2,
+        -0.12,
+        0.75
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        1.31579,
+        1.0,
+        1.16279
+      ]
+    },
+    {
+      "id": "k_driveway",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "rear parking",
+      "pos": [
+        8.25,
+        -0.12,
+        -2.625
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.04167,
+        1.1,
+        1.5
+      ]
+    },
+    {
+      "id": "k_driveway",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "rear parking",
+      "pos": [
+        8.25,
+        -0.12,
+        1.2
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        1.08333,
+        1.1,
+        1.5
+      ]
+    },
+    {
+      "id": "k_driveway",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "rear parking",
+      "pos": [
+        8.25,
+        -0.12,
+        4.575
+      ],
+      "rot": [
+        0,
+        1.5708,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.79167,
+        1.1,
+        1.5
+      ]
+    },
+    {
+      "id": "k_car_sedan",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "rear parking",
+      "pos": [
+        8.2,
+        -0.008,
+        -2.625
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "k_car_suv",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "rear parking",
+      "pos": [
+        8.3,
+        -0.005,
+        1.2
+      ],
+      "rot": [
+        0,
+        -1.4708,
+        0
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "k_fence_wood",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "north fence",
+      "pos": [
+        -4.2,
+        -0.12,
+        -7.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        1.03496,
+        0.7,
+        0.72115
+      ]
+    },
+    {
+      "id": "k_fence_gate",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "north fence",
+      "pos": [
+        -1.05,
+        -0.12,
+        -7.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.41398,
+        0.7,
+        0.98684
+      ],
+      "state": "closed gate; open passages at both ends of fence"
+    },
+    {
+      "id": "k_fence_wood",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "north fence",
+      "pos": [
+        2.25,
+        -0.12,
+        -7.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        1.10396,
+        0.7,
+        0.72115
+      ]
+    },
+    {
+      "id": "k_tree_round",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        2.05,
+        -0.12,
+        -5.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "full",
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "k_tree_oak",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -2.85,
+        -0.12,
+        5.95
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "full",
+      "scale": [
+        0.76,
+        0.76,
+        0.76
+      ]
+    },
+    {
+      "id": "k_tree_pine",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        2.65,
+        -0.12,
+        6.0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "full",
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    {
+      "id": "k_bush",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -4.4,
+        -0.12,
+        -2.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "id": "k_bush",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -4.4,
+        -0.12,
+        -0.55
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ]
+    },
+    {
+      "id": "k_bush",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -2.65,
+        -0.12,
+        -6.35
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    {
+      "id": "k_bush",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        0.0,
+        -0.12,
+        6.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "id": "k_bush",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        10.25,
+        -0.12,
+        -6.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "half",
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "id": "k_ground_dirt",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        -1.4,
+        -0.136,
+        6.55
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.5,
+        0.13333,
+        0.36667
+      ]
+    },
+    {
+      "id": "k_ground_dirt",
+      "level": "unit",
+      "room": "exterior",
+      "zone": "yard",
+      "pos": [
+        4.15,
+        -0.136,
+        -4.05
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "cover": "none",
+      "scale": [
+        0.41667,
+        0.13333,
+        0.5
+      ]
+    }
+  ],
+  "layoutPath": "assets/interiors/boulder_16th_layout.35f66b1e.json",
+  "kitsPath": "assets/interiors/lib/kits.ec93769f.json",
+  "exterior": {
+    "frontStreet": "16th St",
+    "frontSide": "west",
+    "boundsLocalM": [
+      -10.5,
+      -4.5,
+      15.0,
+      10.5
+    ],
+    "note": "Unit represented as the ground-floor corner of a small two-storey 1949 building; adjoining floors and units are omitted."
+  }
+}
