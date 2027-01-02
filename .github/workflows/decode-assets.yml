@@ -78,4 +78,4 @@ jobs:
           git push
 
 
-# rerun: decode Aurora garage shell and garage prop library 2027-01-02
+# rerun: decode revised Aurora garage shell and sedan
