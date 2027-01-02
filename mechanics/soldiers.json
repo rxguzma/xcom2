@@ -1,0 +1,960 @@
+{
+  "status": "first-pass draft; only decisions and approved details are settled",
+  "notes": "Labels: XCOM 2 = retained value; Ironsworn = Ironsworn reference value; CHANGE = deliberate change or new rule, with reason; UNVERIFIED = not confirmed; PROPOSAL = placeholder awaiting player approval. A section label applies to all its numbers unless an entry has its own label.",
+  "scale": {
+    "tile_meters": 1.5,
+    "soldier_meters": 2,
+    "building_storeys": [
+      2,
+      4
+    ],
+    "label": "UNVERIFIED — values supplied in the project brief"
+  },
+  "base_stats": {
+    "hp": {
+      "value": 5,
+      "label": "XCOM 2"
+    },
+    "mobility": {
+      "value": 12,
+      "label": "XCOM 2"
+    },
+    "aim": {
+      "value": 65,
+      "label": "XCOM 2"
+    },
+    "will": {
+      "value": 40,
+      "label": "XCOM 2"
+    },
+    "will_cap": {
+      "value": 100,
+      "label": "XCOM 2"
+    },
+    "defense": {
+      "value": 0,
+      "label": "XCOM 2"
+    },
+    "dodge": {
+      "value": 0,
+      "label": "UNVERIFIED — Soldier config omits Dodge; assumed 0"
+    },
+    "crit_chance": {
+      "value": 0,
+      "label": "XCOM 2"
+    },
+    "sight": {
+      "value": 27,
+      "label": "XCOM 2"
+    },
+    "detection_radius": {
+      "value": 9,
+      "label": "XCOM 2 — soldier detection radius, reused as the base distance at which enemies detect a concealed survivor"
+    },
+    "action_points": {
+      "value": 2,
+      "label": "UNVERIFIED"
+    },
+    "utility_slots": {
+      "value": 1,
+      "label": "XCOM 2"
+    },
+    "backpack_slots": {
+      "value": 3,
+      "label": "XCOM 2"
+    },
+    "replaced_hacking": {
+      "value": 5,
+      "label": "XCOM 2 — reference only; Wits covers searching and lockpicking"
+    },
+    "original_strength": {
+      "value": 0,
+      "label": "XCOM 2 — reference only; Iron covers carrying and forcing doors"
+    }
+  },
+  "character_stats": {
+    "label": "Ironsworn — five stats, starting spread 3, 2, 2, 1, 1, and starting values 1–3; XCOM 2 rookie stats remain underneath",
+    "starting_spread": [
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    "ironsworn_starting_range": {
+      "min": 1,
+      "max": 3
+    },
+    "assignment": {
+      "value": "player arranges the starting spread",
+      "status": "APPROVED"
+    },
+    "effects_status": "APPROVED",
+    "effects_label": "CHANGE — Ironsworn stats add small bonuses to XCOM 2-style stats and survival actions",
+    "entries": {
+      "edge": {
+        "name": "Edge",
+        "covers": [
+          "movement",
+          "firearms"
+        ],
+        "effects": {
+          "firearm_hit_per_point": 3,
+          "mobility_per_2_points": 1,
+          "mobility_rounding": "down"
+        }
+      },
+      "heart": {
+        "name": "Heart",
+        "covers": [
+          "composure",
+          "panic resistance"
+        ],
+        "effects": {
+          "will_per_point": 5
+        }
+      },
+      "iron": {
+        "name": "Iron",
+        "covers": [
+          "melee",
+          "carrying",
+          "forcing doors",
+          "stamina"
+        ],
+        "effects": {
+          "melee_hit_per_point": 3,
+          "melee_damage_bonus_levels": [
+            3,
+            5
+          ],
+          "melee_damage_per_bonus": 1,
+          "stamina": {
+            "base_max": 5,
+            "max_per_point": 1,
+            "dash_cost": 2,
+            "melee_cost": 1,
+            "recovery_per_turn": 1,
+            "exhausted_melee_penalty": -20
+          },
+          "backpack_per_point": 1,
+          "force_door": {
+            "ap": 1,
+            "base_chance": 60,
+            "chance_per_point": 10,
+            "max_chance": 100
+          }
+        }
+      },
+      "shadow": {
+        "name": "Shadow",
+        "covers": [
+          "quiet movement",
+          "concealment"
+        ],
+        "effects": {
+          "noise_reduction_percent_per_point": 10,
+          "detection_reduction_per_point": 1,
+          "dash_noise_radius": 6,
+          "melee_noise_radius": 2,
+          "forced_door_noise_radius": 12
+        }
+      },
+      "wits": {
+        "name": "Wits",
+        "covers": [
+          "spotting",
+          "building",
+          "healing",
+          "searching"
+        ],
+        "effects": {
+          "awareness": {
+            "sight_per_point": 2,
+            "spotting_per_point": 1,
+            "base_spotting_range": 6,
+            "overwatch_base_multiplier": 0.7,
+            "overwatch_multiplier_per_point": 0.04
+          },
+          "building": {
+            "ap": 1,
+            "material_cost": 1,
+            "base_barricade_hp": 3,
+            "barricade_hp_per_point": 1,
+            "craft_save_chance_per_point": 10,
+            "craft_materials_saved": 1
+          },
+          "healing": {
+            "ap": 1,
+            "base_heal": 2,
+            "heal_per_point": 1,
+            "charges_per_use": 1,
+            "no_supply_stabilize_base": 30,
+            "no_supply_stabilize_per_point": 14
+          },
+          "searching": {
+            "ap": 1,
+            "base_chance": 50,
+            "chance_per_point": 10,
+            "min_chance": 5,
+            "max_chance": 95,
+            "easy_difficulty": 0,
+            "locked_difficulty": 20,
+            "safe_difficulty": 40,
+            "failed_noise_radius": 6
+          },
+          "value_labels": {
+            "awareness.overwatch_base_multiplier": "XCOM 2 — reaction-fire multiplier; improvement per point approved"
+          }
+        }
+      }
+    }
+  },
+  "progression": {
+    "label": "CHANGE — shorter civilian progression rewards survival and support as well as kills",
+    "ranks": [
+      {
+        "id": "newcomer",
+        "name": "Newcomer",
+        "xp_required": 0,
+        "hp_gain": 0,
+        "unlock": "—",
+        "class_stat_points": 0,
+        "free_stat_points": 0
+      },
+      {
+        "id": "survivor",
+        "name": "Survivor",
+        "xp_required": 10,
+        "hp_gain": 1,
+        "unlock": "Random class; starting ability",
+        "class_stat_points": 1,
+        "free_stat_points": 0
+      },
+      {
+        "id": "seasoned",
+        "name": "Seasoned",
+        "xp_required": 60,
+        "hp_gain": 0,
+        "unlock": "Ability choice 1",
+        "class_stat_points": 0,
+        "free_stat_points": 0
+      },
+      {
+        "id": "veteran",
+        "name": "Veteran",
+        "xp_required": 130,
+        "hp_gain": 1,
+        "unlock": "—",
+        "class_stat_points": 0,
+        "free_stat_points": 1
+      },
+      {
+        "id": "hardened",
+        "name": "Hardened",
+        "xp_required": 220,
+        "hp_gain": 0,
+        "unlock": "Ability choice 2",
+        "class_stat_points": 0,
+        "free_stat_points": 0
+      },
+      {
+        "id": "pillar",
+        "name": "Pillar",
+        "xp_required": 330,
+        "hp_gain": 1,
+        "unlock": "Ability choice 3",
+        "class_stat_points": 0,
+        "free_stat_points": 1
+      }
+    ],
+    "xp_awards": {
+      "mission_completed": 10,
+      "zombie_kill": 2,
+      "zombie_kill_xp_cap_per_mission": 12,
+      "human_kill": 5,
+      "assist": 1,
+      "heal_or_stabilize": 3,
+      "build_barricade": 3,
+      "successful_search": 2,
+      "rescue_civilian": 6,
+      "support_xp_cap_per_mission": 15
+    },
+    "first_completed_mission_guarantees_first_rank": true,
+    "class_assignment": "random on first promotion, independent of player choice and background",
+    "stat_growth": {
+      "status": "APPROVED",
+      "label": "CHANGE — sparse stat increases preserve the small Ironsworn scale",
+      "max_stat": 5,
+      "free_points": "player chooses any stat below the cap",
+      "capped_class_point": "becomes a free point"
+    }
+  },
+  "classes": {
+    "label": "CHANGE — five civilian classes replace XCOM 2's Ranger, Sharpshooter, Grenadier, Specialist and Psi operative; ability values are new tuning",
+    "stalker": {
+      "name": "Stalker",
+      "ref": "Ranger",
+      "loadout": "Machete or knife; pistol",
+      "primary": "shadow",
+      "start": {
+        "name": "Silent Takedown",
+        "ap": 1,
+        "effect": "+20 hit chance on a melee attack against an unaware enemy; if it kills, the attack makes no noise.",
+        "values": {
+          "hit_bonus": 20,
+          "kill_noise_radius": 0
+        }
+      },
+      "branches": {
+        "Silent": [
+          {
+            "name": "Stay Hidden",
+            "ap": null,
+            "effect": "Enemies' detection distance against this survivor is reduced by 1 additional tile.",
+            "values": {
+              "detection_reduction": 1
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Disappear",
+            "ap": 1,
+            "effect": "Once per mission, re-enter concealment if every enemy is more than 4 tiles away.",
+            "values": {
+              "uses_per_mission": 1,
+              "minimum_enemy_distance_exclusive": 4
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Ghost",
+            "ap": null,
+            "effect": "A silent melee kill refunds 1 AP, once per turn.",
+            "values": {
+              "ap_refund": 1,
+              "uses_per_turn": 1
+            },
+            "rank": "pillar"
+          }
+        ],
+        "Brawler": [
+          {
+            "name": "Heavy Hands",
+            "ap": null,
+            "effect": "+1 melee damage.",
+            "values": {
+              "damage_bonus": 1
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Break Free",
+            "ap": 1,
+            "effect": "Escape a walker grab and deal 3 damage to that walker.",
+            "values": {
+              "damage": 3
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Bladestorm",
+            "ap": null,
+            "effect": "Once per enemy turn, make a free melee attack against the first enemy that moves adjacent; costs no stamina.",
+            "values": {
+              "uses_per_enemy_turn": 1,
+              "extra_stamina_cost": 0
+            },
+            "rank": "pillar"
+          }
+        ]
+      },
+      "primary_status": "APPROVED"
+    },
+    "marksman": {
+      "name": "Marksman",
+      "ref": "Sharpshooter",
+      "loadout": "Hunting rifle; pistol",
+      "primary": "edge",
+      "start": {
+        "name": "Aim Carefully",
+        "ap": null,
+        "effect": "If this survivor has not moved this turn, gain +10 firearm hit chance.",
+        "values": {
+          "hit_bonus": 10
+        }
+      },
+      "branches": {
+        "Hunter": [
+          {
+            "name": "Headshot",
+            "ap": 2,
+            "effect": "Firearm attack at −10 hit chance; deals +3 damage to walkers.",
+            "values": {
+              "hit_modifier": -10,
+              "walker_damage_bonus": 3
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Death from Above",
+            "ap": null,
+            "effect": "Once per turn, a firearm kill against a target on a lower storey refunds 1 AP.",
+            "values": {
+              "ap_refund": 1,
+              "uses_per_turn": 1
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Kill Zone",
+            "ap": 1,
+            "effect": "Once per mission, overwatch that can fire at up to 2 moving enemies; normal ammunition use.",
+            "values": {
+              "max_shots": 2,
+              "uses_per_mission": 1
+            },
+            "rank": "pillar"
+          }
+        ],
+        "Scout": [
+          {
+            "name": "Spotter",
+            "ap": 1,
+            "effect": "Mark 1 visible enemy; allies gain +10 hit chance against it for 1 turn.",
+            "values": {
+              "targets": 1,
+              "hit_bonus": 10,
+              "duration_turns": 1
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Quick Draw",
+            "ap": null,
+            "effect": "Once per mission, a pistol shot does not end the turn.",
+            "values": {
+              "uses_per_mission": 1
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Sentinel",
+            "ap": null,
+            "effect": "Once per mission, overwatch can trigger 1 additional time.",
+            "values": {
+              "extra_shots": 1,
+              "uses_per_mission": 1
+            },
+            "rank": "pillar"
+          }
+        ]
+      },
+      "primary_status": "APPROVED"
+    },
+    "medic": {
+      "name": "Medic",
+      "ref": "Specialist (medical)",
+      "loadout": "Pistol; medical kit",
+      "primary": "heart",
+      "start": {
+        "name": "Field Kit",
+        "ap": null,
+        "effect": "Carry 2 medical charges instead of 1.",
+        "values": {
+          "medical_charges": 2,
+          "default_medical_charges": 1
+        }
+      },
+      "branches": {
+        "Field care": [
+          {
+            "name": "Extra Supplies",
+            "ap": null,
+            "effect": "+1 medical charge per mission.",
+            "values": {
+              "extra_charges": 1
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Get Up",
+            "ap": 1,
+            "effect": "Once per mission, spend 1 medical charge to revive a bleeding-out ally with 2 HP; the ally gets 1 AP on their next turn.",
+            "values": {
+              "uses_per_mission": 1,
+              "charges": 1,
+              "hp": 2,
+              "restored_ap": 1
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Trauma Care",
+            "ap": null,
+            "effect": "Allies healed by this medic subtract 1 day from post-mission wound recovery, minimum 0.",
+            "values": {
+              "recovery_days_reduced": 1,
+              "minimum_days": 0
+            },
+            "rank": "pillar"
+          }
+        ],
+        "Morale": [
+          {
+            "name": "Calm Down",
+            "ap": 1,
+            "effect": "Remove panic from an adjacent ally and reduce their stress by 20. 2 uses per mission.",
+            "values": {
+              "stress_reduction": 20,
+              "uses_per_mission": 2
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Reassuring Presence",
+            "ap": null,
+            "effect": "Allies within 4 tiles have −10 percentage points to panic chance.",
+            "values": {
+              "range": 4,
+              "panic_modifier": -10
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Talk It Through",
+            "ap": null,
+            "effect": "At base, once per day, reduce another survivor's stress by 15.",
+            "values": {
+              "uses_per_day": 1,
+              "targets": 1,
+              "stress_reduction": 15
+            },
+            "rank": "pillar"
+          }
+        ]
+      },
+      "primary_status": "APPROVED"
+    },
+    "survivalist": {
+      "name": "Survivalist",
+      "ref": "Specialist (utility)",
+      "loadout": "Crowbar; shotgun",
+      "primary": "wits",
+      "start": {
+        "name": "Rummage",
+        "ap": null,
+        "effect": "+15 percentage points to search checks.",
+        "values": {
+          "scavenge_bonus": 15
+        }
+      },
+      "branches": {
+        "Scavenger": [
+          {
+            "name": "Keen Eye",
+            "ap": null,
+            "effect": "Reveals unsearched containers within 8 tiles.",
+            "values": {
+              "range": 8
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Deep Pockets",
+            "ap": null,
+            "effect": "+2 backpack slots.",
+            "values": {
+              "backpack_slots": 2
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Lucky Find",
+            "ap": null,
+            "effect": "Successful searches have a 25% chance to yield 1 extra unit of the same supply.",
+            "values": {
+              "chance": 25,
+              "extra_units": 1
+            },
+            "rank": "pillar"
+          }
+        ],
+        "Tinkerer": [
+          {
+            "name": "Noise Lure",
+            "ap": 1,
+            "effect": "Throw a mechanical lure up to 8 tiles; attracts walkers within 12 tiles for 2 turns. 2 uses per mission.",
+            "values": {
+              "throw_range": 8,
+              "noise_radius": 12,
+              "duration_turns": 2,
+              "uses_per_mission": 2
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Reinforced Barricade",
+            "ap": null,
+            "effect": "Barricades built by this survivor gain +3 HP.",
+            "values": {
+              "hp_bonus": 3
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Master Craftsman",
+            "ap": null,
+            "effect": "Crafting at base costs 1 fewer material, minimum 1.",
+            "values": {
+              "material_reduction": 1,
+              "minimum_cost": 1
+            },
+            "rank": "pillar"
+          }
+        ]
+      },
+      "primary_status": "APPROVED"
+    },
+    "protector": {
+      "name": "Protector",
+      "ref": "Grenadier (durability); replaces Psi with morale",
+      "loadout": "Axe; rifle",
+      "primary": "iron",
+      "start": {
+        "name": "Shove",
+        "ap": 1,
+        "effect": "Push 1 adjacent walker or human 1 tile away, freeing any ally grabbed by that target.",
+        "values": {
+          "targets": 1,
+          "push_distance": 1
+        }
+      },
+      "branches": {
+        "Guardian": [
+          {
+            "name": "Tough",
+            "ap": null,
+            "effect": "+1 maximum HP.",
+            "values": {
+              "hp_bonus": 1
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Guard",
+            "ap": null,
+            "effect": "Adjacent allies gain +10 Defense against ranged attacks.",
+            "values": {
+              "defense_bonus": 10
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Unbreakable",
+            "ap": null,
+            "effect": "Once per mission, a hit that would reduce this survivor to 0 HP leaves them at 1 HP.",
+            "values": {
+              "uses_per_mission": 1,
+              "remaining_hp": 1
+            },
+            "rank": "pillar"
+          }
+        ],
+        "Leader": [
+          {
+            "name": "Encourage",
+            "ap": 1,
+            "effect": "1 ally gains +10 hit chance for 1 turn. 2 uses per mission.",
+            "values": {
+              "targets": 1,
+              "hit_bonus": 10,
+              "duration_turns": 1,
+              "uses_per_mission": 2
+            },
+            "rank": "seasoned"
+          },
+          {
+            "name": "Second Wind",
+            "ap": 1,
+            "effect": "1 adjacent ally recovers 3 stamina. 1 use per mission.",
+            "values": {
+              "targets": 1,
+              "stamina": 3,
+              "uses_per_mission": 1
+            },
+            "rank": "hardened"
+          },
+          {
+            "name": "Rally",
+            "ap": 1,
+            "effect": "Once per mission, allies within 6 tiles stop panicking and reduce stress by 20.",
+            "values": {
+              "uses_per_mission": 1,
+              "range": 6,
+              "stress_reduction": 20
+            },
+            "rank": "pillar"
+          }
+        ]
+      },
+      "primary_status": "APPROVED"
+    }
+  },
+  "wounds": {
+    "label": "CHANGE — shorter, predictable recovery keeps a small civilian roster playable",
+    "tiers": [
+      {
+        "id": "minor",
+        "recovery_days": [
+          1,
+          2
+        ],
+        "xcom2_recovery_days": [
+          1,
+          8
+        ],
+        "rule": ">=76 and <100"
+      },
+      {
+        "id": "moderate",
+        "recovery_days": [
+          2,
+          4
+        ],
+        "xcom2_recovery_days": [
+          3,
+          15
+        ],
+        "rule": ">50 and <76"
+      },
+      {
+        "id": "serious",
+        "recovery_days": [
+          4,
+          6
+        ],
+        "xcom2_recovery_days": [
+          5,
+          25
+        ],
+        "rule": ">20 and <=50"
+      },
+      {
+        "id": "critical",
+        "recovery_days": [
+          7,
+          9
+        ],
+        "xcom2_recovery_days": [
+          8,
+          31
+        ],
+        "rule": "<=20"
+      }
+    ],
+    "hp_percent_rounding": "exact percentage; boundaries: 76 or more minor, above 50 moderate, above 20 serious, 20 or less critical",
+    "medicine_treatment": {
+      "medicine_cost": 1,
+      "days_reduced": 2,
+      "uses_per_survivor_per_wound": 1
+    },
+    "undamaged_recovery_days": 0
+  },
+  "stress": {
+    "label": "CHANGE — persistent stress and trauma suit the civilian survival tone",
+    "min": 0,
+    "max": 100,
+    "gains": {
+      "completed_mission": 5,
+      "taking_damage_per_hit": 5,
+      "witness_ally_death": 25,
+      "first_human_kill": 15,
+      "bitten": 20,
+      "witness_former_squadmate_reanimation": 10
+    },
+    "reductions": {
+      "rescue_civilian": 5,
+      "per_rest_day": 10
+    },
+    "panic": {
+      "base_chance": 25,
+      "stress_divisor": 4,
+      "will_divisor": 4,
+      "min_chance": 5,
+      "max_chance": 80,
+      "triggers": [
+        "taking_damage",
+        "witness_ally_death",
+        "bitten",
+        "first_human_kill"
+      ],
+      "duration_turns": 1,
+      "aim_modifier": -35,
+      "outcomes": [
+        "freeze",
+        "flee_to_cover",
+        "fire_at_nearest_visible_enemy"
+      ]
+    },
+    "states": {
+      "stressed": {
+        "min_stress": 50,
+        "aim_modifier": -10
+      },
+      "traumatized": {
+        "min_stress": 80,
+        "can_deploy": false,
+        "redeploy_below": 50
+      }
+    },
+    "lasting_trauma": {
+      "chance_on_witnessed_ally_death": 25,
+      "max_traits": 2,
+      "traits": {
+        "jumpy": {
+          "aim_modifier": -5
+        },
+        "nightmares": {
+          "rest_stress_reduction_penalty": 5
+        },
+        "grief": {
+          "panic_modifier": 10
+        }
+      },
+      "trait_removal_rest_days": 7
+    },
+    "labels": {
+      "panic.duration_turns": "XCOM 2",
+      "panic.aim_modifier": "XCOM 2"
+    }
+  },
+  "infection": {
+    "label": "CHANGE — new Walking Dead infection rules; XCOM 2 has no equivalent",
+    "bite_chance_per_damaging_walker_hit": 25,
+    "infection_chance_per_bite": 100,
+    "bite_protective_clothing_chance_modifier": -10,
+    "minimum_bite_chance": 5,
+    "healing_cures_infection": false,
+    "fatal": true,
+    "cure": null
+  },
+  "death": {
+    "label": "CHANGE — gives civilians a fair chance of rescue while keeping every loss permanent",
+    "permadeath": true,
+    "bleed_out": {
+      "base_chance": 50,
+      "will_baseline": 40,
+      "chance_per_will_point": 0.5,
+      "min_chance": 25,
+      "max_chance": 85,
+      "critical_hit_modifier": -20,
+      "turns": 3,
+      "second_down_in_same_mission": "instant_death",
+      "stabilized_hp": 1,
+      "carrier_mobility_modifier": -4
+    },
+    "reanimation": {
+      "all_human_corpses": true,
+      "includes_bitten_and_unbitten": true,
+      "prevention": "destroy the brain"
+    },
+    "left_behind_on_extraction": "lost permanently, regardless of condition",
+    "gear_on_death": "lost unless recovered before leaving the mission",
+    "labels": {
+      "bleed_out.turns": "XCOM 2 — StrategyWiki describes 3 turns",
+      "bleed_out.stabilized_hp": "XCOM 2 — stabilized soldier remains unconscious with 1 HP"
+    }
+  },
+  "backgrounds": {
+    "starting_bonus": 1,
+    "scope": "+1 to one relevant stat (approved amount)",
+    "mapping_status": "APPROVED"
+  },
+  "decisions": {
+    "date": "2027-01-01",
+    "items": [
+      "Class is assigned randomly on first promotion, like XCOM 2; it is not chosen by the player or determined by background.",
+      "Backgrounds give small starting bonuses (+1 to one relevant stat, translated as approved below).",
+      "Bites are always fatal, with no cure.",
+      "Every dead human reanimates, bitten or not, unless the brain is destroyed.",
+      "Permadeath always applies; squadmates left behind on extraction are lost permanently.",
+      "The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them."
+    ]
+  },
+  "approved_details": {
+    "status": "APPROVED 2027-01-01",
+    "backgrounds": {
+      "label": "CHANGE — distinguishes civilians without changing the rookie baseline",
+      "bonus": 1,
+      "rule": "+1 to one relevant stat per background",
+      "translation": "see approved_details"
+    },
+    "infection_timeline": {
+      "label": "CHANGE — new infection timing; XCOM 2 has no equivalent",
+      "days_until_death": 3,
+      "stages": [
+        {
+          "day": 0,
+          "aim_modifier": 0,
+          "mobility_modifier": 0,
+          "effect": "No symptoms"
+        },
+        {
+          "day": 1,
+          "aim_modifier": -10,
+          "mobility_modifier": -2,
+          "effect": "Fever"
+        },
+        {
+          "day": 2,
+          "aim_modifier": -20,
+          "mobility_modifier": -4,
+          "effect": "Severe fever"
+        },
+        {
+          "day": 3,
+          "effect": "Dies, skipping bleed-out"
+        }
+      ],
+      "additional_bites_reset_timer": false
+    },
+    "reanimation": {
+      "label": "CHANGE — new reanimation timing and action; XCOM 2 has no equivalent",
+      "delay_zombie_turns": 2,
+      "finish_corpse_ap": 1,
+      "finish_corpse_noise_radius": 0,
+      "prevention_available_at_base": true
+    }
+  },
+  "approved_details": {
+    "status": "APPROVED 2027-01-01",
+    "label": "CHANGE — needed to translate the character sheet to the five Ironsworn stats",
+    "items": [
+      "**Derived-stat bonuses:** each point of Edge gives +3 firearm hit chance, and every 2 Edge gives +1 Mobility; each Iron gives +3 melee hit chance; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.",
+      "**Other action effects:** retain the earlier draft's per-point survival-action values, applying each full stat to the actions it covers; these are listed in the character sheet section.",
+      "**Stat assignment:** the player arranges 3, 2, 2, 1, 1 across the five stats, as in Ironsworn, rather than assigning them randomly.",
+      "**Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.",
+      "**Background bonus:** add the approved +1 after arranging the starting stats, even if this raises a stat above 3: Nurse +1 Wits, Mechanic +1 Wits, High-school coach +1 Iron, Delivery driver +1 Edge.",
+      "**Progression:** the player chooses +1 to any stat at Veteran and at Pillar; other promotions give no free stat points. Stats are capped at 5, and a class increase above that cap becomes a free point."
+    ],
+    "backgrounds": {
+      "timing": "after arranging starting stats",
+      "may_exceed_starting_range": true,
+      "bonuses": {
+        "nurse": {
+          "wits": 1
+        },
+        "mechanic": {
+          "wits": 1
+        },
+        "high_school_coach": {
+          "iron": 1
+        },
+        "delivery_driver": {
+          "edge": 1
+        }
+      }
+    }
+  }
+}
