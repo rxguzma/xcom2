@@ -21,7 +21,7 @@
     },
     "aim": {
       "value": 65,
-      "label": "XCOM 2"
+      "label": "XCOM 2; reference only; superseded by Ironsworn action rolls"
     },
     "will": {
       "value": 40,
@@ -33,15 +33,15 @@
     },
     "defense": {
       "value": 0,
-      "label": "XCOM 2"
+      "label": "XCOM 2; reference only; superseded by Ironsworn action rolls"
     },
     "dodge": {
       "value": 0,
-      "label": "UNVERIFIED — Soldier config omits Dodge; assumed 0"
+      "label": "UNVERIFIED — Soldier config omits Dodge; assumed 0; reference only; superseded by Ironsworn action rolls"
     },
     "crit_chance": {
       "value": 0,
-      "label": "XCOM 2"
+      "label": "XCOM 2; reference only; superseded by Ironsworn action rolls"
     },
     "sight": {
       "value": 27,
@@ -99,9 +99,9 @@
           "firearms"
         ],
         "effects": {
-          "firearm_hit_per_point": 3,
           "mobility_per_2_points": 1,
-          "mobility_rounding": "down"
+          "mobility_rounding": "down",
+          "action_roll": "Use Edge directly for firearm action rolls."
         }
       },
       "heart": {
@@ -123,7 +123,6 @@
           "stamina"
         ],
         "effects": {
-          "melee_hit_per_point": 3,
           "melee_damage_bonus_levels": [
             3,
             5
@@ -135,15 +134,14 @@
             "dash_cost": 2,
             "melee_cost": 1,
             "recovery_per_turn": 1,
-            "exhausted_melee_penalty": -20
+            "exhausted_melee_penalty": -2
           },
           "backpack_per_point": 1,
           "force_door": {
             "ap": 1,
-            "base_chance": 60,
-            "chance_per_point": 10,
-            "max_chance": 100
-          }
+            "roll": "iron"
+          },
+          "action_roll": "Use Iron directly for melee action rolls."
         }
       },
       "shadow": {
@@ -173,41 +171,47 @@
             "sight_per_point": 2,
             "spotting_per_point": 1,
             "base_spotting_range": 6,
-            "overwatch_base_multiplier": 0.7,
-            "overwatch_multiplier_per_point": 0.04
+            "no_overwatch_penalty_at_wits": 3
           },
           "building": {
             "ap": 1,
             "material_cost": 1,
             "base_barricade_hp": 3,
             "barricade_hp_per_point": 1,
-            "craft_save_chance_per_point": 10,
-            "craft_materials_saved": 1
+            "craft_materials_saved": 1,
+            "craft_save": {
+              "roll": "wits",
+              "success": "strong hit only"
+            }
           },
           "healing": {
             "ap": 1,
             "base_heal": 2,
             "heal_per_point": 1,
             "charges_per_use": 1,
-            "no_supply_stabilize_base": 30,
-            "no_supply_stabilize_per_point": 14
+            "no_supply_stabilize": {
+              "roll": "wits",
+              "add": -1
+            }
           },
           "searching": {
             "ap": 1,
-            "base_chance": 50,
-            "chance_per_point": 10,
-            "min_chance": 5,
-            "max_chance": 95,
-            "easy_difficulty": 0,
-            "locked_difficulty": 20,
-            "safe_difficulty": 40,
-            "failed_noise_radius": 6
+            "failed_noise_radius": 6,
+            "roll": "wits",
+            "easy_add": 0,
+            "locked_add": -1,
+            "safe_add": -2
           },
-          "value_labels": {
-            "awareness.overwatch_base_multiplier": "XCOM 2 — reaction-fire multiplier; improvement per point approved"
-          }
+          "value_labels": {}
         }
       }
+    },
+    "exhausted_melee_penalty": -2,
+    "non_attack_rolls": {
+      "strong_hit": "success",
+      "weak_hit": "success unless stated otherwise",
+      "miss": "failure",
+      "reference": "combat.json"
     }
   },
   "progression": {
@@ -303,10 +307,9 @@
       "start": {
         "name": "Silent Takedown",
         "ap": 1,
-        "effect": "+20 hit chance on a melee attack against an unaware enemy; if it kills, the attack makes no noise.",
+        "effect": "+2 to a melee action roll against an unaware enemy; if it kills, the attack makes no noise.",
         "values": {
-          "hit_bonus": 20,
-          "kill_noise_radius": 0
+          "action_roll_add": 2
         }
       },
       "branches": {
@@ -382,9 +385,9 @@
       "start": {
         "name": "Aim Carefully",
         "ap": null,
-        "effect": "If this survivor has not moved this turn, gain +10 firearm hit chance.",
+        "effect": "If this survivor has not moved this turn, gain +1 to firearm action rolls.",
         "values": {
-          "hit_bonus": 10
+          "action_roll_add": 1
         }
       },
       "branches": {
@@ -392,9 +395,9 @@
           {
             "name": "Headshot",
             "ap": 2,
-            "effect": "Firearm attack at −10 hit chance; deals +3 damage to walkers.",
+            "effect": "Firearm action roll at −1; deals +3 damage to walkers.",
             "values": {
-              "hit_modifier": -10,
+              "action_roll_add": -1,
               "walker_damage_bonus": 3
             },
             "rank": "seasoned"
@@ -424,10 +427,10 @@
           {
             "name": "Spotter",
             "ap": 1,
-            "effect": "Mark 1 visible enemy; allies gain +10 hit chance against it for 1 turn.",
+            "effect": "Mark 1 visible enemy; allies gain +1 to attack action rolls against it for 1 turn.",
             "values": {
               "targets": 1,
-              "hit_bonus": 10,
+              "action_roll_add": 1,
               "duration_turns": 1
             },
             "rank": "seasoned"
@@ -517,10 +520,10 @@
           {
             "name": "Reassuring Presence",
             "ap": null,
-            "effect": "Allies within 4 tiles have −10 percentage points to panic chance.",
+            "effect": "Allies within 4 tiles gain +1 to Heart action rolls to resist panic.",
             "values": {
               "range": 4,
-              "panic_modifier": -10
+              "panic_roll_add": 1
             },
             "rank": "hardened"
           },
@@ -547,9 +550,9 @@
       "start": {
         "name": "Rummage",
         "ap": null,
-        "effect": "+15 percentage points to search checks.",
+        "effect": "+1 to search action rolls.",
         "values": {
-          "scavenge_bonus": 15
+          "search_roll_add": 1
         }
       },
       "branches": {
@@ -575,9 +578,9 @@
           {
             "name": "Lucky Find",
             "ap": null,
-            "effect": "Successful searches have a 25% chance to yield 1 extra unit of the same supply.",
+            "effect": "A strong hit on a search yields 1 extra unit of the same supply.",
             "values": {
-              "chance": 25,
+              "trigger": "strong hit",
               "extra_units": 1
             },
             "rank": "pillar"
@@ -647,9 +650,9 @@
           {
             "name": "Guard",
             "ap": null,
-            "effect": "Adjacent allies gain +10 Defense against ranged attacks.",
+            "effect": "Adjacent allies gain +1 to defense action rolls against ranged attacks.",
             "values": {
-              "defense_bonus": 10
+              "defense_roll_add": 1
             },
             "rank": "hardened"
           },
@@ -668,10 +671,10 @@
           {
             "name": "Encourage",
             "ap": 1,
-            "effect": "1 ally gains +10 hit chance for 1 turn. 2 uses per mission.",
+            "effect": "1 ally gains +1 to attack action rolls for 1 turn. 2 uses per mission.",
             "values": {
               "targets": 1,
-              "hit_bonus": 10,
+              "action_roll_add": 1,
               "duration_turns": 1,
               "uses_per_mission": 2
             },
@@ -781,11 +784,6 @@
       "per_rest_day": 10
     },
     "panic": {
-      "base_chance": 25,
-      "stress_divisor": 4,
-      "will_divisor": 4,
-      "min_chance": 5,
-      "max_chance": 80,
       "triggers": [
         "taking_damage",
         "witness_ally_death",
@@ -793,17 +791,22 @@
         "first_human_kill"
       ],
       "duration_turns": 1,
-      "aim_modifier": -35,
       "outcomes": [
         "freeze",
         "flee_to_cover",
         "fire_at_nearest_visible_enemy"
-      ]
+      ],
+      "roll": "heart",
+      "stress_threshold": 50,
+      "stress_add": -1,
+      "success": "resist panic on strong hit or weak hit",
+      "miss": "panic",
+      "attack_roll_add": -2
     },
     "states": {
       "stressed": {
         "min_stress": 50,
-        "aim_modifier": -10
+        "attack_roll_add": -1
       },
       "traumatized": {
         "min_stress": 80,
@@ -812,50 +815,56 @@
       }
     },
     "lasting_trauma": {
-      "chance_on_witnessed_ally_death": 25,
       "max_traits": 2,
       "traits": {
         "jumpy": {
-          "aim_modifier": -5
+          "attack_roll_add": -1
         },
         "nightmares": {
           "rest_stress_reduction_penalty": 5
         },
         "grief": {
-          "panic_modifier": 10
+          "panic_roll_add": -1
         }
       },
-      "trait_removal_rest_days": 7
+      "trait_removal_rest_days": 7,
+      "on_witnessed_ally_death": {
+        "roll": "heart",
+        "gain_trauma_on": "miss"
+      }
     },
     "labels": {
-      "panic.duration_turns": "XCOM 2",
-      "panic.aim_modifier": "XCOM 2"
+      "panic.duration_turns": "XCOM 2"
     }
   },
   "infection": {
     "label": "CHANGE — new Walking Dead infection rules; XCOM 2 has no equivalent",
-    "bite_chance_per_damaging_walker_hit": 25,
     "infection_chance_per_bite": 100,
-    "bite_protective_clothing_chance_modifier": -10,
-    "minimum_bite_chance": 5,
     "healing_cures_infection": false,
     "fatal": true,
-    "cure": null
+    "cure": null,
+    "bite_check": {
+      "roll": "iron",
+      "bite_on": "miss",
+      "bite_protective_clothing_add": 1
+    },
+    "fever_attack_roll_add": {
+      "1": -1,
+      "2": -2
+    }
   },
   "death": {
     "label": "CHANGE — gives civilians a fair chance of rescue while keeping every loss permanent",
     "permadeath": true,
     "bleed_out": {
-      "base_chance": 50,
-      "will_baseline": 40,
-      "chance_per_will_point": 0.5,
-      "min_chance": 25,
-      "max_chance": 85,
-      "critical_hit_modifier": -20,
       "turns": 3,
       "second_down_in_same_mission": "instant_death",
       "stabilized_hp": 1,
-      "carrier_mobility_modifier": -4
+      "carrier_mobility_modifier": -4,
+      "roll": "heart",
+      "critical_hit_add": -1,
+      "strong_or_weak_hit": "bleed out",
+      "miss": "immediate death"
     },
     "reanimation": {
       "all_human_corpses": true,
@@ -894,14 +903,15 @@
       "Each character starts with a personal goal, such as a parent retrieving their child or an adult stuck at an office getting home first.",
       "After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.",
       "These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.",
-      "Goals and side stories have different levels, and different levels award different amounts of XP."
+      "Goals and side stories have different levels, and different levels award different amounts of XP.",
+      "Converted to Ironsworn action rolls per combat decision (2027-01-01)"
     ]
   },
   "approved_details": {
     "status": "APPROVED 2027-01-01",
     "label": "CHANGE — needed to translate the character sheet to the five Ironsworn stats",
     "items": [
-      "**Derived-stat bonuses:** each point of Edge gives +3 firearm hit chance, and every 2 Edge gives +1 Mobility; each Iron gives +3 melee hit chance; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.",
+      "**Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.",
       "**Other action effects:** retain the earlier draft's per-point survival-action values, applying each full stat to the actions it covers; these are listed in the character sheet section.",
       "**Stat assignment:** the player arranges 3, 2, 2, 1, 1 across the five stats, as in Ironsworn, rather than assigning them randomly.",
       "**Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.",
@@ -1008,7 +1018,7 @@
         "type": "Combat talent",
         "required_gear": "Melee weapon",
         "abilities": [
-          "Bonus to melee hit chance",
+          "+1 to melee action rolls",
           "Push an adjacent enemy",
           "Free melee attack against an approaching enemy"
         ]

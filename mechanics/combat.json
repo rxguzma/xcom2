@@ -1,5 +1,5 @@
 {
-  "status": "first-pass draft; XCOM 2 baseline plus proposals awaiting player approval",
+  "status": "APPROVED 2027-01-01",
   "references_to_existing_rules": {
     "soldiers": "soldiers.json",
     "vehicles": "vehicles.json"
@@ -61,14 +61,14 @@
     ],
     "flanking": "An attacker outside the angle protected by cover flanks the target."
   },
-  "proposed_needs_player_ok": {
-    "status": "PROPOSAL",
-    "label": "PROPOSAL; CHANGE — adapts Ironsworn action rolls and adds scarcity, noise, walkers and hostile survivors",
+  "approved_needs_player_ok": {
+    "status": "APPROVED 2027-01-01",
+    "label": "APPROVED 2027-01-01; CHANGE — adapts Ironsworn action rolls and adds scarcity, noise, walkers and hostile survivors",
     "items": [
       "**Attack stats and outcomes:** guns use Edge, melee uses Iron, and a concealed attack against an unaware target may use Shadow instead; a strong hit deals normal weapon damage, a weak hit deals 1 damage (graze) and breaks concealment, and a miss deals no damage. Matched challenge dice turn a strong hit into a critical hit adding the weapon's critical damage; apply armor after determining damage.",
       "**Modifiers:** add −1 for half cover, −2 for full cover, +1 when flanking, and +1 for height advantage; overwatch gives −1, or −2 against a dashing target. Range: shotguns +1 at 1–4 tiles and −2 beyond 10; rifles and pistols −1 beyond 15; hunting rifles −1 at 1–4 and +1 beyond 15; melee ignores cover and range modifiers.",
       "**Enemy attacks:** the targeted survivor rolls Edge when an enemy or walker attacks, with +1 for half cover and +2 for full cover against the attacker; a strong hit avoids the attack, a weak hit takes half damage rounded up, and a miss takes full damage. Human enemies use the same defense roll with a default Edge of 2. An initial walker grab deals no damage; the defender's weak hit or miss allows the grab.",
-      "**Soldier update:** propose updating soldiers.md and soldiers.json because Edge +3 gun Aim and Iron +3 melee Aim are superseded; remove those Aim bonuses, use Edge and Iron directly in action rolls, and replace Wits' overwatch multiplier with removing the normal overwatch penalty at Wits 3 or higher. Review other soldier abilities that grant Aim, hit-chance or critical-chance bonuses before applying that update.",
+      "**Soldier update:** soldiers.md and soldiers.json now use Edge and Iron directly in action rolls, replacing Edge +3 gun Aim and Iron +3 melee Aim. At Wits 3+, there is no overwatch penalty. Other soldier checks have been converted to Ironsworn action rolls.",
       "**Ammo and melee:** every firearm shot consumes 1 shot from the survivor's carried ammunition (1 ammo pack = 4 shots); reloading for 1 AP transfers carried shots into the weapon, and an adjacent melee attack costs 1 AP, ignores cover and deals 3 damage plus Iron bonuses.",
       "**Noise and hordes:** unsuppressed pistol shots have radius 15, rifles 27 and shotguns 30; suppressed shots have radius 8; reuse the soldier draft's dash 6, melee 2 and forced-door 12, plus other existing soldier and vehicle noise values. Suppressed and melee attacks preserve concealment unless an enemy hears the noise or detects the attacker. Hordes: if any noise of radius 20 or more occurs during a player turn, warn the player and bring 3 walkers from the nearest map edge at the end of the following player turn, heading toward that noise; limit hordes to 1 per 3 turns and 2 per mission.",
       "**Walkers and brain kills:** walkers have 4 HP, move 6 tiles per zombie turn and attack any nearby living human; they first pursue the nearest human they see, otherwise path to the most recent noise they heard, and if neither applies they wander up to 2 tiles. Grabs and swarms: a walker adjacent to a survivor attempts a grab, resolved by the enemy-attack rule; a weak hit or miss by a defending survivor means the walker grabs and holds that survivor; on its next turn it deals 1 damage to the held survivor, using the existing bite chance. The survivor or an adjacent ally can break the grab for 1 AP; multiple walkers surround the same target from free adjacent tiles. Brain kills: a killing critical hit, Marksman Headshot or Stalker Silent Takedown destroys the brain; any other lethal hit leaves a corpse that reanimates using the existing soldier rule unless an adjacent survivor destroys its brain.",
@@ -95,9 +95,9 @@
         "suppressed_firearm": 8
       },
       "labels": {
-        "unsuppressed_pistol": "XCOM 2 sound-range value, proposed for adoption",
-        "unsuppressed_rifle": "XCOM 2 sound-range value, proposed for adoption",
-        "unsuppressed_shotgun": "XCOM 2 sound-range value, proposed for adoption"
+        "unsuppressed_pistol": "XCOM 2 sound-range value, adopted",
+        "unsuppressed_rifle": "XCOM 2 sound-range value, adopted",
+        "unsuppressed_shotgun": "XCOM 2 sound-range value, adopted"
       },
       "reuse_existing": [
         "soldiers.json dash, melee, forced-door, failed-search and corpse-finishing noise",
@@ -242,14 +242,14 @@
       }
     },
     "soldier_update": {
-      "status": "PROPOSAL",
+      "status": "APPROVED 2027-01-01",
       "superseded": [
         "Edge +3 firearm Aim per point",
         "Iron +3 melee Aim per point"
       ],
       "replacement": "Use Edge and Iron directly in action rolls.",
       "wits_overwatch": "At Wits 3 or higher, remove the normal overwatch penalty.",
-      "other_bonuses": "Review soldier abilities granting Aim, hit-chance or critical-chance bonuses before updating soldier files."
+      "other_bonuses": "Other soldier checks converted to Ironsworn action rolls."
     }
   },
   "references": [
@@ -261,7 +261,8 @@
   "decisions": {
     "date": "2027-01-01",
     "items": [
-      "Movement follows XCOM 2, including AP, tiles, cover positioning and overwatch triggers; attack resolution uses Ironsworn action rolls instead of XCOM hit percentages."
+      "Movement follows XCOM 2, including AP, tiles, cover positioning and overwatch triggers; attack resolution uses Ironsworn action rolls instead of XCOM hit percentages.",
+      "Approved all eight combat proposals; see Approved details (2027-01-01)."
     ]
   },
   "attack_resolution": {

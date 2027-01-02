@@ -15,12 +15,12 @@
 |---|---:|---|
 | HP | 5 | XCOM 2 |
 | Mobility | 12 | XCOM 2 |
-| Aim | 65 | XCOM 2 |
+| Aim | 65 | XCOM 2 — reference only; superseded by Ironsworn action rolls |
 | Will | 40 | XCOM 2 |
 | Will cap | 100 | XCOM 2 |
-| Defense | 0 | XCOM 2 |
-| Dodge | 0 | UNVERIFIED — Soldier config omits Dodge; assumed 0 |
-| Crit chance | 0 | XCOM 2 |
+| Defense | 0 | XCOM 2 — reference only; superseded by Ironsworn action rolls |
+| Dodge | 0 | UNVERIFIED — Soldier config omits Dodge; assumed 0; reference only |
+| Crit chance | 0 | XCOM 2 — reference only; critical hits use matching challenge dice |
 | Sight radius | 27 | XCOM 2 |
 | Detection radius | 9 | XCOM 2 — soldier detection radius, reused as the base distance at which enemies detect a concealed survivor |
 | Action points | 2 | UNVERIFIED |
@@ -29,28 +29,29 @@
 | Original Hacking (removed) | 5 | XCOM 2 — reference only; Wits covers searching and lockpicking |
 | Original Strength | 0 | XCOM 2 — reference only; Iron covers carrying and forcing doors |
 
-- The character sheet shows the five character stats and the underlying HP, Aim, Mobility, Will, Defense and Dodge. Defense reduces enemy accuracy; Dodge turns some hits into grazes.
+- The character sheet shows the five character stats and the underlying HP, Mobility and Will. The base Aim, Defense, Dodge and critical-chance values above are retained only as XCOM 2 references; attacks and checks use Ironsworn action rolls as described in [combat.md](combat.md).
 
 ## Character sheet stats
 
 - The character sheet uses the five Ironsworn stats: **Edge, Heart, Iron, Shadow and Wits**. Starting spread: **3, 2, 2, 1, 1** (**Ironsworn**). In Ironsworn, each stat has a value from **1 to 3** (**Ironsworn**).
-- The XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath; character stats add small bonuses to them.
+- The XCOM 2 rookie stats remain underneath as the baseline and reference; character stats feed Ironsworn action rolls directly and add small bonuses to Mobility and Will.
 - Exact bonuses and the effects below are **APPROVED 2027-01-01**; see **Approved details**. Ironsworn bonuses in this game are **CHANGE — Ironsworn adds stats directly to dice rolls; here they modify XCOM 2-style stats and actions.**
 
 | Stat | Covers | Effect of each point |
 |---|---|---|
-| **Edge** | Movement and firearms | +3 firearm hit chance; +1 Mobility per 2 Edge, rounded down. |
+| **Edge** | Movement and firearms | Uses Edge directly for firearm action rolls; +1 Mobility per 2 Edge, rounded down. |
 | **Heart** | Composure and resisting panic | +5 Will, up to the Will cap of 100. |
-| **Iron** | Melee combat, carrying, forcing doors and stamina | +3 melee hit chance; +1 melee damage at Iron 3 and 5. Maximum stamina = 5 + Iron. +1 backpack slot per Iron. Force a locked door for 1 AP: 60% + 10% per Iron, capped at 100%. |
+| **Iron** | Melee combat, carrying, forcing doors and stamina | Uses Iron directly for melee action rolls; +1 melee damage at Iron 3 and 5. Maximum stamina = 5 + Iron. +1 backpack slot per Iron. Force a locked door for 1 AP with an Iron action roll. |
 | **Shadow** | Quiet movement and concealment | Reduces dash, melee and forced-door noise by 10%, and reduces enemy detection distance against this concealed survivor by 1 tile. Does not quiet firearms. |
-| **Wits** | Spotting, building, healing and searching | +2 sight tiles and +1 hidden-enemy spotting tile, from a base spotting range of 6. Overwatch hit-chance multiplier = 0.70 + 0.04 per Wits. Searching, building and healing use Wits as described below. |
+| **Wits** | Spotting, building, healing and searching | +2 sight tiles and +1 hidden-enemy spotting tile, from a base spotting range of 6. At Wits 3+, no overwatch penalty. Searching, building and healing use Wits as described below. |
 
 - **Survival effects:** values below retain the earlier draft's action rules, using the mapped character stat in place of a separate skill.
-- Searching a container or picking a mechanical lock costs 1 AP. Success = 50% + 10% per Wits − container difficulty, clamped to 5–95%. Difficulty: 0 for an ordinary cupboard, 20 for a locked cabinet, 40 for a safe. A failed search makes noise heard within 6 tiles.
-- Barricading a door or window costs 1 AP and 1 material. Barricade HP = 3 + Wits. At base, each point of Wits gives a 10% chance to save 1 material when crafting.
-- An adjacent heal or stabilize costs 1 AP and 1 medical charge. Heal = 2 HP + Wits. Without a charge, attempt to stabilize with 30% + 14% per Wits. XCOM 2's basic medikit heals **4 HP** with **1 charge** (**XCOM 2**).
-- Dash costs 2 stamina; melee attack costs 1. Recover 1 stamina at the start of each turn. If a survivor lacks stamina for a dash, they cannot dash; if they lack stamina for melee, they may still attack at −20 hit chance. Normal moves cost no stamina. Stamina resets each mission.
-- Normal walking is quiet. Provisional dash, melee and forced-door noise radii are 6, 2 and 12 tiles before Shadow; reconcile these when combat is drafted. The base overwatch multiplier **0.70 is XCOM 2**.
+- Non-attack action rolls use the same dice as [combat.md](combat.md): a strong hit or weak hit succeeds, and a miss fails, unless stated otherwise.
+- Searching a container or picking a mechanical lock costs 1 AP and uses a Wits action roll. Modifier: 0 for an ordinary cupboard, −1 for a locked cabinet, −2 for a safe. A failed search makes noise heard within 6 tiles.
+- Barricading a door or window costs 1 AP and 1 material. Barricade HP = 3 + Wits. At base, roll a Wits action roll when crafting; a strong hit saves 1 material.
+- An adjacent heal or stabilize costs 1 AP and 1 medical charge. Heal = 2 HP + Wits. Without a charge, attempt to stabilize with a Wits action roll at −1. XCOM 2's basic medikit heals **4 HP** with **1 charge** (**XCOM 2**).
+- Dash costs 2 stamina; melee attack costs 1. Recover 1 stamina at the start of each turn. If a survivor lacks stamina for a dash, they cannot dash; if they lack stamina for melee, they may still attack at −2 to the action roll. Normal moves cost no stamina. Stamina resets each mission.
+- Normal walking is quiet. Provisional dash, melee and forced-door noise radii are 6, 2 and 12 tiles before Shadow; reconcile these when combat is drafted. 
 
 ## Ranks, XP and progression
 
@@ -69,7 +70,7 @@
 
 - After a newcomer's first completed mission (success or safe extraction), they become a Survivor regardless of XP. Their class is assigned randomly on first promotion, as in XCOM 2; it is neither chosen by the player nor determined by background.
 - on first promotion, the assigned class gives +1 to its primary stat. At Veteran and Pillar, the player gives +1 to any stat. Maximum stat value: 5; if a class increase would exceed this, that point becomes free.
-- XCOM 2 reference: a Ranger gains +1 HP on most promotions and +1 to +3 Aim per promotion; Will increases globally by 4 plus a random component configured as 9, capped at 100. Here every class goes from 5 to 8 HP; Aim and Will otherwise increase through the five character stats.
+- XCOM 2 reference: a Ranger gains +1 HP on most promotions and +1 to +3 Aim per promotion; Will increases globally by 4 plus a random component configured as 9, capped at 100. Here every class goes from 5 to 8 HP; attacks use the five character stats directly, and Will increases through Heart.
 
 - XP (**APPROVED 2027-01-01**): XP comes only from completing goals (Minor 1, Major 2, Critical 3); see Approved details: goals. Kills, individual support actions and plain missions give no XP.
 - Ranks use cumulative lifetime XP. The same earned XP can be spent on assets; spending it does not reduce rank progress.
@@ -83,7 +84,7 @@
 ### Stalker
 
 - **Reference:** Ranger. **Loadout:** Machete or knife; pistol. **Primary stat:** Shadow.
-- **Starting ability — Silent Takedown (1 AP):** +20 hit chance on a melee attack against an unaware enemy; if it kills, the attack makes no noise.
+- **Starting ability — Silent Takedown (1 AP):** +2 to a melee action roll against an unaware enemy; if it kills, the attack makes no noise.
 
 | Rank | Silent | Brawler |
 |---|---|---|
@@ -94,11 +95,11 @@
 ### Marksman
 
 - **Reference:** Sharpshooter. **Loadout:** Hunting rifle; pistol. **Primary stat:** Edge.
-- **Starting ability — Aim Carefully (passive):** If this survivor has not moved this turn, gain +10 firearm hit chance.
+- **Starting ability — Aim Carefully (passive):** If this survivor has not moved this turn, gain +1 to firearm action rolls.
 
 | Rank | Hunter | Scout |
 |---|---|---|
-| Seasoned | **Headshot** (2 AP): Firearm attack at −10 hit chance; deals +3 damage to walkers. | **Spotter** (1 AP): Mark 1 visible enemy; allies gain +10 hit chance against it for 1 turn. |
+| Seasoned | **Headshot** (2 AP): Firearm action roll at −1; deals +3 damage to walkers. | **Spotter** (1 AP): Mark 1 visible enemy; allies gain +1 to attack action rolls against it for 1 turn. |
 | Hardened | **Death from Above** (passive): Once per turn, a firearm kill against a target on a lower storey refunds 1 AP. | **Quick Draw** (passive): Once per mission, a pistol shot does not end the turn. |
 | Pillar | **Kill Zone** (1 AP): Once per mission, overwatch that can fire at up to 2 moving enemies; normal ammunition use. | **Sentinel** (passive): Once per mission, overwatch can trigger 1 additional time. |
 
@@ -110,19 +111,19 @@
 | Rank | Field care | Morale |
 |---|---|---|
 | Seasoned | **Extra Supplies** (passive): +1 medical charge per mission. | **Calm Down** (1 AP): Remove panic from an adjacent ally and reduce their stress by 20. 2 uses per mission. |
-| Hardened | **Get Up** (1 AP): Once per mission, spend 1 medical charge to revive a bleeding-out ally with 2 HP; the ally gets 1 AP on their next turn. | **Reassuring Presence** (passive): Allies within 4 tiles have −10 percentage points to panic chance. |
+| Hardened | **Get Up** (1 AP): Once per mission, spend 1 medical charge to revive a bleeding-out ally with 2 HP; the ally gets 1 AP on their next turn. | **Reassuring Presence** (passive): Allies within 4 tiles gain +1 to Heart action rolls to resist panic. |
 | Pillar | **Trauma Care** (passive): Allies healed by this medic subtract 1 day from post-mission wound recovery, minimum 0. | **Talk It Through** (passive): At base, once per day, reduce another survivor's stress by 15. |
 
 ### Survivalist
 
 - **Reference:** Specialist (utility). **Loadout:** Crowbar; shotgun. **Primary stat:** Wits.
-- **Starting ability — Rummage (passive):** +15 percentage points to search checks.
+- **Starting ability — Rummage (passive):** +1 to search action rolls.
 
 | Rank | Scavenger | Tinkerer |
 |---|---|---|
 | Seasoned | **Keen Eye** (passive): Reveals unsearched containers within 8 tiles. | **Noise Lure** (1 AP): Throw a mechanical lure up to 8 tiles; attracts walkers within 12 tiles for 2 turns. 2 uses per mission. |
 | Hardened | **Deep Pockets** (passive): +2 backpack slots. | **Reinforced Barricade** (passive): Barricades built by this survivor gain +3 HP. |
-| Pillar | **Lucky Find** (passive): Successful searches have a 25% chance to yield 1 extra unit of the same supply. | **Master Craftsman** (passive): Crafting at base costs 1 fewer material, minimum 1. |
+| Pillar | **Lucky Find** (passive): A strong hit on a search yields 1 extra unit of the same supply. | **Master Craftsman** (passive): Crafting at base costs 1 fewer material, minimum 1. |
 
 ### Protector
 
@@ -131,8 +132,8 @@
 
 | Rank | Guardian | Leader |
 |---|---|---|
-| Seasoned | **Tough** (passive): +1 maximum HP. | **Encourage** (1 AP): 1 ally gains +10 hit chance for 1 turn. 2 uses per mission. |
-| Hardened | **Guard** (passive): Adjacent allies gain +10 Defense against ranged attacks. | **Second Wind** (1 AP): 1 adjacent ally recovers 3 stamina. 1 use per mission. |
+| Seasoned | **Tough** (passive): +1 maximum HP. | **Encourage** (1 AP): 1 ally gains +1 to attack action rolls for 1 turn. 2 uses per mission. |
+| Hardened | **Guard** (passive): Adjacent allies gain +1 to defense action rolls against ranged attacks. | **Second Wind** (1 AP): 1 adjacent ally recovers 3 stamina. 1 use per mission. |
 | Pillar | **Unbreakable** (passive): Once per mission, a hit that would reduce this survivor to 0 HP leaves them at 1 HP. | **Rally** (1 AP): Once per mission, allies within 6 tiles stop panicking and reduce stress by 20. |
 
 ## Assets
@@ -155,7 +156,7 @@
 | Carpentry | Path | Toolbox | Build a reinforced barricade → Repair a barricade → Build a barricade using fewer materials |
 | Scavenger | Path | None | Bonus to search checks → Spot nearby unsearched containers → Chance to find extra supplies |
 | Hunter | Combat talent | Rifle | Bonus to aimed rifle shots → Mark a visible enemy for allies → Improved rifle overwatch |
-| Brawler | Combat talent | Melee weapon | Bonus to melee hit chance → Push an adjacent enemy → Free melee attack against an approaching enemy |
+| Brawler | Combat talent | Melee weapon | +1 to melee action rolls → Push an adjacent enemy → Free melee attack against an approaching enemy |
 | Infiltrator | Path | None | Reduce movement noise → Remain harder to detect → Re-enter concealment after leaving enemy sight |
 | Dog | Companion | None | Warn of nearby hidden walkers → Locate nearby supplies → Distract an enemy |
 
@@ -188,21 +189,21 @@
 - Persistent **stress** runs from 0 to 100, separate from per-mission stamina.
 - XCOM 2 reference: on Veteran, a badly wounded soldier can become Shaken with a 25% chance and recovers after 2 missions. WotC instead drains Will, making soldiers Tired or Shaken; a third-party analysis gives 8–12 and 14–20 recovery days (**UNVERIFIED** against config).
 - Stress gains: +5 per completed mission, +5 per damaging hit, +25 for witnessing an ally's death, +15 for the survivor's first human kill, +20 when bitten, +10 for seeing a former squadmate reanimate. Reductions: −5 per rescued civilian and −10 per day resting at base.
-- Panic check after taking damage, witnessing an ally's death, being bitten, or killing a human for the first time: **25 + stress/4 − Will/4**, clamped to 5–80%.
-- **Exception:** panic duration of **1 turn** and panicked Aim modifier of **−35** are retained from **XCOM 2**. A panicking survivor randomly freezes, flees toward cover, or fires at the nearest visible enemy. Panicked gunfire still attracts walkers.
-- At 50+ stress: −10 Aim. At 80+: traumatized and unable to deploy until stress falls below 50.
-- Witnessing an ally's death has a 25% chance to add a random lasting trauma, maximum 2: **Jumpy** (−5 Aim), **Nightmares** (5 less stress removed per rest day), or **Grief** (+10 percentage points to panic chance). One trauma trait clears after 7 consecutive rest days at base.
+- Panic check after taking damage, witnessing an ally's death, being bitten, or killing a human for the first time: **Heart action roll**, with **−1 at 50+ stress**. A strong hit or weak hit resists panic; a miss causes panic.
+- **Exception:** panic duration of **1 turn** is retained from **XCOM 2**. Panicking survivors take **−2 to attack action rolls**. A panicking survivor randomly freezes, flees toward cover, or fires at the nearest visible enemy. Panicked gunfire still attracts walkers.
+- At 50+ stress: −1 to attack action rolls. At 80+: traumatized and unable to deploy until stress falls below 50.
+- After witnessing an ally's death, make a Heart action roll; a miss adds a random lasting trauma, maximum 2: **Jumpy** (−1 to attack action rolls), **Nightmares** (5 less stress removed per rest day), or **Grief** (−1 to panic action rolls). One trauma trait clears after 7 consecutive rest days at base.
 
 ## Bites and infection
 
 - **All numbers below, unless noted:** CHANGE — new Walking Dead infection rules; XCOM 2 has no equivalent
-- Each damaging walker hit has a **25%** chance to be a bite; every bite infects. Bite-resistant clothing reduces bite chance by 10 percentage points, minimum 5%.
+- After each damaging walker hit, make an **Iron action roll**; a miss means the hit was a bite, and every bite infects. Bite-resistant clothing gives **+1** to this roll.
 - Every bite is fatal. There is no cure, and healing does not cure infection. See **Approved details** for the timeline.
 
 ## Bleed-out, death and reanimation
 
 - **All numbers below, unless noted:** CHANGE — gives civilians a fair chance of rescue while keeping every loss permanent
-- On reaching 0 HP, chance to bleed out instead of dying = **50 + (Will − 40) × 0.5**, clamped to 25–85%; critical hits apply −20 percentage points. Otherwise the survivor dies immediately.
+- On reaching 0 HP, make a **Heart action roll**, with **−1** if the attack was a critical hit. A strong hit or weak hit means the survivor bleeds out; a miss means the survivor dies immediately.
 - **Exceptions:** a bleeding-out survivor dies after **3 turns**, and a stabilized survivor remains unconscious at **1 HP**, as in **XCOM 2**. The XCOM 2 config value is BLEEDINGOUT_TURNS=4; that this counter corresponds to 3 playable turns is **UNVERIFIED**.
 - XCOM Wiki describes the XCOM 2 bleed-out chance as 1% per point of Will above 50. The config also contains BLEEDOUT_BASE=50; the full original formula is **UNVERIFIED**.
 - Stabilize before the timer expires, or revive with the Medic's Get Up ability. Carrying a downed ally reduces the carrier's Mobility by 4. A survivor who goes down a second time in the same mission dies immediately.
@@ -238,17 +239,18 @@
 15. After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.
 16. These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.
 17. Goals and side stories have different levels, and different levels award different amounts of XP.
+18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
 
 ## Approved details (2027-01-01)
 
 - **Background bonuses:** +1 to one relevant stat per background, previously +1 to one relevant skill. The translation to the five stats is listed under **Approved details**. **CHANGE — distinguishes civilians while keeping the rookie baseline underneath.**
-- **Bite timeline:** death after 3 campaign days, consistent with the story's few days of fever. Day 0: no symptoms; day 1: −10 Aim and −2 Mobility; day 2: −20 Aim and −4 Mobility; day 3: death, skipping bleed-out. Further bites do not reset the timer. **CHANGE — new infection timing; XCOM 2 has no equivalent.**
+- **Bite timeline:** death after 3 campaign days, consistent with the story's few days of fever. Day 0: no symptoms; day 1: −1 to attack action rolls and −2 Mobility; day 2: −2 to attack action rolls and −4 Mobility; day 3: death, skipping bleed-out. Further bites do not reset the timer. **CHANGE — new infection timing; XCOM 2 has no equivalent.**
 - **Reanimation timing and prevention:** rise after 2 zombie turns. An adjacent survivor can destroy a corpse's brain for 1 AP, making no noise (0 radius); the same prevention is available at base. **CHANGE — new reanimation timing and action; XCOM 2 has no equivalent.**
 
 ## Approved details (2027-01-01)
 
 - All details below are **CHANGE — needed to translate the character sheet to the five Ironsworn stats**.
-- **Derived-stat bonuses:** each point of Edge gives +3 firearm hit chance, and every 2 Edge gives +1 Mobility; each Iron gives +3 melee hit chance; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.
+- **Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.
 - **Other action effects:** retain the earlier draft's per-point survival-action values, applying each full stat to the actions it covers; these are listed in the character sheet section.
 - **Stat assignment:** the player arranges 3, 2, 2, 1, 1 across the five stats, as in Ironsworn, rather than assigning them randomly.
 - **Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.
