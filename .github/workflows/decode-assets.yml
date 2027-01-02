@@ -67,8 +67,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Decode Female Mechanic Sit rig"
+          git commit -m "Decode Female Mechanic corrected Sit rig"
           git push
 
 
-# rerun: decode Aurora kitchen v3
+# rerun: decode Female Mechanic corrected Sit rig
