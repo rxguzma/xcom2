@@ -1,0 +1,170 @@
+{
+  "status": "first-pass draft; only decisions are settled",
+  "notes": "Labels: XCOM 2 = retained reference value; CHANGE = deliberate change or new rule; UNVERIFIED = not confirmed; PROPOSAL = awaiting player approval.",
+  "decisions": {
+    "date": "2027-01-01",
+    "items": [
+      "Usable vehicles are rare pre-electronics cars and trucks, old motorcycles, bicycles, horses, and carts or wagons pulled by hand or animals.",
+      "Dead modern cars killed by the EMP are cover and loot only.",
+      "Vehicles use the same rules on the campaign map, for travel and hauling, and on mission maps."
+    ]
+  },
+  "reference": {
+    "tile_meters": {
+      "value": 1.5,
+      "label": "UNVERIFIED — project scale; same as soldiers.md"
+    },
+    "half_cover_defense": {
+      "value": 20,
+      "label": "XCOM 2"
+    },
+    "full_cover_defense": {
+      "value": 40,
+      "label": "XCOM 2"
+    },
+    "xcom2_cars": {
+      "can_catch_fire_and_explode": true,
+      "label": "XCOM 2",
+      "full_cover_verified": false,
+      "full_cover_label": "UNVERIFIED"
+    }
+  },
+  "proposed_needs_player_ok": {
+    "status": "PROPOSAL",
+    "label": "PROPOSAL; CHANGE — adds scarce transport, noise and scavenging to travel and missions",
+    "items": [
+      "**Movement and capacity:** use the proposed vehicle table for travel and hauling on both layers; boarding or leaving costs 1 AP, and the driver or rider spends their own AP to move the vehicle, its passengers and its cargo.",
+      "**Noise and supplies:** engines are loud (noise radius 24–26 tiles), while bicycles, horses and carts are quiet (2–4); Wits searches scavenge fuel and horse feed, engines use 1 fuel per 100 tiles traveled, horses use 1 feed per campaign day, and a vehicle without its required supply cannot move.",
+      "**Damage and cover:** use the proposed vehicle HP and cover values; cars, trucks and animal-drawn wagons give full cover (+40 Defense), motorcycles, horses and hand carts give half cover (+20 Defense), and bicycles give none. At 0 HP, a vehicle is disabled, and occupants step onto adjacent free tiles.",
+      "**Zombies:** cars and trucks can run over walkers, dealing 4 damage to each and taking 1 damage per walker; they stop before a group if moving forward would hit 3 walkers in one move, and other vehicles must stop or go around any walker.",
+      "**Dead modern cars:** give full cover (+40 Defense), have 12 HP and can be searched for 1 AP using Wits to scavenge supplies, including fuel; if destroyed while still containing fuel, they explode for 4 damage within 1 tile and make noise heard within 27 tiles, while an emptied car leaves cover destroyed without exploding.",
+      "**Finding and repairing:** rare usable vehicles are found in garages or barns through Wits searches; some are found disabled and can be repaired for 1 AP and 2 scavenged materials with a Wits check (50% + 10% per Wits, capped at 95%), restoring 6 HP. Dead modern cars cannot be repaired into usable vehicles."
+    ],
+    "vehicles": {
+      "old_car": {
+        "name": "Old car",
+        "tiles_per_ap": 20,
+        "seats_including_driver": 4,
+        "cargo_slots": 6,
+        "noise_radius": 24,
+        "hp": 12,
+        "cover": "full",
+        "consumable": "fuel"
+      },
+      "old_truck": {
+        "name": "Old truck",
+        "tiles_per_ap": 18,
+        "seats_including_driver": 3,
+        "cargo_slots": 12,
+        "noise_radius": 26,
+        "hp": 16,
+        "cover": "full",
+        "consumable": "fuel"
+      },
+      "old_motorcycle": {
+        "name": "Old motorcycle",
+        "tiles_per_ap": 22,
+        "seats_including_driver": 2,
+        "cargo_slots": 1,
+        "noise_radius": 24,
+        "hp": 6,
+        "cover": "half",
+        "consumable": "fuel"
+      },
+      "bicycle": {
+        "name": "Bicycle",
+        "tiles_per_ap": 16,
+        "seats_including_driver": 1,
+        "cargo_slots": 1,
+        "noise_radius": 2,
+        "hp": 4,
+        "cover": "none",
+        "consumable": null
+      },
+      "horse": {
+        "name": "Horse",
+        "tiles_per_ap": 18,
+        "seats_including_driver": 1,
+        "cargo_slots": 3,
+        "noise_radius": 3,
+        "hp": 8,
+        "cover": "half",
+        "consumable": "horse feed"
+      },
+      "hand_cart": {
+        "name": "Hand cart",
+        "tiles_per_ap": 10,
+        "seats_including_driver": 0,
+        "cargo_slots": 6,
+        "noise_radius": 3,
+        "hp": 5,
+        "cover": "half",
+        "consumable": null
+      },
+      "animal_wagon": {
+        "name": "Animal-drawn wagon",
+        "tiles_per_ap": 14,
+        "seats_including_driver": 2,
+        "cargo_slots": 10,
+        "noise_radius": 4,
+        "hp": 10,
+        "cover": "full",
+        "consumable": null
+      }
+    },
+    "boarding_ap": 1,
+    "leaving_ap": 1,
+    "movement": "Driver or rider spends their own AP to move the vehicle, passengers and cargo.",
+    "supplies": {
+      "search_stat": "wits",
+      "fuel_tiles_per_unit": 100,
+      "horse_feed_per_day": 1,
+      "without_required_supply": "cannot move"
+    },
+    "disabled_at_zero_hp": "Occupants step onto adjacent free tiles.",
+    "zombies": {
+      "vehicles_that_can_run_over": [
+        "old_car",
+        "old_truck"
+      ],
+      "damage_per_walker": 4,
+      "vehicle_damage_per_walker": 1,
+      "stop_if_would_hit_walkers_in_one_move": 3,
+      "other_vehicles": "stop or go around"
+    },
+    "dead_modern_cars": {
+      "cover": "full",
+      "cover_defense": 40,
+      "hp": 12,
+      "search_ap": 1,
+      "search_stat": "wits",
+      "loot_includes_fuel": true,
+      "repairable": false,
+      "explosion": {
+        "requires_fuel": true,
+        "damage": 4,
+        "radius_tiles": 1,
+        "noise_radius": 27
+      }
+    },
+    "finding_and_repair": {
+      "locations": [
+        "garages",
+        "barns"
+      ],
+      "search_stat": "wits",
+      "repair_stat": "wits",
+      "repair_ap": 1,
+      "repair_materials": 2,
+      "repair_base_chance": 50,
+      "repair_chance_per_wits": 10,
+      "repair_max_chance": 95,
+      "repair_hp_restored": 6
+    }
+  },
+  "references": [
+    "https://xcom.fandom.com/wiki/Cover_(XCOM_2)",
+    "https://gaming.stackexchange.com/questions/255050/how-do-i-predict-when-a-car-will-blow-up",
+    "https://gaming.stackexchange.com/questions/261027/what-kinds-of-explosive-environment-objects-are-there-and-what-are-their-attribu"
+  ]
+}
