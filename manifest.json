@@ -473,12 +473,97 @@
         "path": "assets/interiors/lib/k_lounge_chair.6b74d654.glb",
         "bytes": 9820,
         "sha256": "6b74d654169f6ad602a5f06735275ebb3f8b28d8f2540a2c589cda63fe9a42f5"
+      },
+      "k_fence_wood": {
+        "path": "assets/interiors/lib/k_fence_wood.946ba5a9.glb",
+        "bytes": 7040,
+        "sha256": "946ba5a968e7ac06e7fa9df888fd7b8ed67e268a7cbbeb9e8e60700271993999"
+      },
+      "k_fence_gate": {
+        "path": "assets/interiors/lib/k_fence_gate.2e391016.glb",
+        "bytes": 28384,
+        "sha256": "2e39101641ddfa8f7193538e1edd62d48507edff32839d06e46c565c19b32a66"
+      },
+      "k_tree_round": {
+        "path": "assets/interiors/lib/k_tree_round.1598ff28.glb",
+        "bytes": 8992,
+        "sha256": "1598ff28c4d7acd2d10889ad49c4ef5347512ddc5a5578d9c10c0ae313368eed"
+      },
+      "k_tree_oak": {
+        "path": "assets/interiors/lib/k_tree_oak.47b06e39.glb",
+        "bytes": 13692,
+        "sha256": "47b06e39d5799ecaf752fcaeb1c3033c376997cc2666314fe6d38c566ff171ea"
+      },
+      "k_tree_pine": {
+        "path": "assets/interiors/lib/k_tree_pine.46ec5506.glb",
+        "bytes": 16044,
+        "sha256": "46ec5506bbd926cb1ac06fcee9de9f12846c53bdf0756f0767ac63fc3df609e6"
+      },
+      "k_bush": {
+        "path": "assets/interiors/lib/k_bush.088bc4ee.glb",
+        "bytes": 3948,
+        "sha256": "088bc4eeb1da2c18c04519c34aab5a888187e7efe8de111ad16fe9f7e4ea9b1f"
+      },
+      "k_ground_grass": {
+        "path": "assets/interiors/lib/k_ground_grass.827ca3f5.glb",
+        "bytes": 1256,
+        "sha256": "827ca3f5bcb92f35b2eb49a3e699cbdcff20078fc8052a3f5b8dadc32499de10"
+      },
+      "k_ground_dirt": {
+        "path": "assets/interiors/lib/k_ground_dirt.00178ee8.glb",
+        "bytes": 7160,
+        "sha256": "00178ee8ab3304065248f480374da0d607ebe7f0abf277e696c9232a30a0eab2"
+      },
+      "k_driveway": {
+        "path": "assets/interiors/lib/k_driveway.8d3cc3e2.glb",
+        "bytes": 5028,
+        "sha256": "8d3cc3e2d74700ca705b23d71fc1d863fc362e29bf2911b8596af7aa1f864743"
+      },
+      "k_sidewalk": {
+        "path": "assets/interiors/lib/k_sidewalk.d470817c.glb",
+        "bytes": 5000,
+        "sha256": "d470817ce52137fcaa365e72b653ca72dc57cf17a266ca900617ebf19c715cf2"
+      },
+      "k_street_curb": {
+        "path": "assets/interiors/lib/k_street_curb.ab3271d3.glb",
+        "bytes": 6716,
+        "sha256": "ab3271d3106012bd8aa465f2b87ca5c68bda3d93dcd3cd8346548fe2ecbfd67a"
+      },
+      "k_mailbox": {
+        "path": "assets/interiors/lib/k_mailbox.7770ceb8.glb",
+        "bytes": 261560,
+        "sha256": "7770ceb84077d2aa6124663a42c91481dc23cc71ccee9da210cdc21eff10f51d"
+      },
+      "k_car_sedan": {
+        "path": "assets/interiors/lib/k_car_sedan.7b3d8c03.glb",
+        "bytes": 351940,
+        "sha256": "7b3d8c0385803d8a572e02962ffd39780bd95062c66ff5cc25ca922f28302254"
+      },
+      "k_car_suv": {
+        "path": "assets/interiors/lib/k_car_suv.fc2d7dad.glb",
+        "bytes": 341020,
+        "sha256": "fc2d7dad967fec1d2e72beebc1d1bb07d8d357fbd9f9622dfdc3102d51a3db47"
+      },
+      "k_grill": {
+        "path": "assets/interiors/lib/k_grill.fea0e2a9.glb",
+        "bytes": 368996,
+        "sha256": "fea0e2a956dbf117a3a50011d70d1eeadfed17985ead5b750e6018266a84094f"
+      },
+      "k_tv_dead": {
+        "path": "assets/interiors/lib/k_tv_dead.36f01917.glb",
+        "bytes": 6228,
+        "sha256": "36f01917da0a4212d88caeaa43779bed5b564f1c288e4f37f2a538f8d8b49e6b"
+      },
+      "k_monitor_dead": {
+        "path": "assets/interiors/lib/k_monitor_dead.801aa436.glb",
+        "bytes": 6232,
+        "sha256": "801aa436ab4c96ca2eaa1fc711a8ef1e7493f11d8c4230fce5abe0edcdf9afc0"
       }
     },
     "scenes": [
       {
         "id": "aurora_house_cp3b",
-        "name": "Aurora · Whole House (3b)",
+        "name": "Aurora \u00b7 Whole House (3b)",
         "path": "assets/interiors/aurora_house.9e5bbef3.json",
         "bytes": 30770,
         "sha256": "9e5bbef3286d99df3ef10c1fda272623cfac35b64f255278d506e9ef4f4b8592",
@@ -510,9 +595,9 @@
       "sha256": "18db776ddfeb6402bfdc01e5b8f94c87510e967a57203e3d1f76c33ffabac1ac"
     },
     "kits": {
-      "path": "assets/interiors/lib/kits.fa294633.json",
-      "bytes": 25813,
-      "sha256": "fa2946339d2b0bf6e8e29ca7e816018e9265d88bb792a4cb15ea320a00d6ffe7"
+      "path": "assets/interiors/lib/kits.ac3ed7c8.json",
+      "bytes": 45089,
+      "sha256": "ac3ed7c8fe86643d2673e5e38c795f0a70a13b6f5c3b7b3d5b7c1bdef0ad94b0"
     }
   }
 }
