@@ -11,6 +11,9 @@
 1. Movement follows XCOM 2, including AP, tiles, cover positioning and overwatch triggers; attack resolution uses Ironsworn action rolls instead of XCOM hit percentages.
 2. Approved all eight combat proposals; see Approved details (2027-01-01).
 3. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
+4. Drop Will entirely: remove it from derived stats, the Heart +5 Will bonus, and anything else referencing Will. Keep the stress system exactly as it is.
+5. Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.
+6. Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules.
 
 ## Attack resolution
 
@@ -55,7 +58,7 @@
 
 ## Existing survivor and world rules
 
-- Apply the soldier files for derived stats, stamina, healing, panic, bites and infection, bleed-out, permadeath, and reanimation. Every survivor is permanently lost on death or when left behind; every dead human reanimates unless the brain is destroyed.
+- Apply the soldier files for derived stats, healing, panic, bites and infection, bleed-out, permadeath, and reanimation. Every survivor is permanently lost on death or when left behind; every dead human reanimates unless the brain is destroyed.
 - Use existing noise values for searching, doors and movement from [soldiers.md](soldiers.md), and for engines and explosions from [vehicles.md](vehicles.md). Dead modern cars provide the cover and loot defined in the vehicle files.
 
 ## Approved details (2027-01-01)

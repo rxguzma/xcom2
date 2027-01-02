@@ -16,8 +16,6 @@
 | HP | 5 | XCOM 2 |
 | Mobility | 12 | XCOM 2 |
 | Aim | 65 | XCOM 2 — reference only; superseded by Ironsworn action rolls |
-| Will | 40 | XCOM 2 |
-| Will cap | 100 | XCOM 2 |
 | Defense | 0 | XCOM 2 — reference only; superseded by Ironsworn action rolls |
 | Dodge | 0 | UNVERIFIED — Soldier config omits Dodge; assumed 0; reference only |
 | Crit chance | 0 | XCOM 2 — reference only; critical hits use matching challenge dice |
@@ -29,19 +27,19 @@
 | Original Hacking (removed) | 5 | XCOM 2 — reference only; Wits covers searching and lockpicking |
 | Original Strength | 0 | XCOM 2 — reference only; Iron covers carrying and forcing doors |
 
-- The character sheet shows the five character stats and the underlying HP, Mobility and Will. The base Aim, Defense, Dodge and critical-chance values above are retained only as XCOM 2 references; attacks and checks use Ironsworn action rolls as described in [combat.md](combat.md).
+- The character sheet shows the five character stats and the underlying HP and Mobility. The base Aim, Defense, Dodge and critical-chance values above are retained only as XCOM 2 references; attacks and checks use Ironsworn action rolls as described in [combat.md](combat.md).
 
 ## Character sheet stats
 
 - The character sheet uses the five Ironsworn stats: **Edge, Heart, Iron, Shadow and Wits**. Starting spread: **3, 2, 2, 1, 1** (**Ironsworn**). In Ironsworn, each stat has a value from **1 to 3** (**Ironsworn**).
-- The XCOM 2 rookie stats remain underneath as the baseline and reference; character stats feed Ironsworn action rolls directly and add small bonuses to Mobility and Will.
+- The XCOM 2 rookie stats remain underneath as the baseline and reference; character stats feed Ironsworn action rolls directly and add small bonuses to Mobility.
 - Exact bonuses and the effects below are **APPROVED 2027-01-01**; see **Approved details**. Ironsworn bonuses in this game are **CHANGE — Ironsworn adds stats directly to dice rolls; here they modify XCOM 2-style stats and actions.**
 
 | Stat | Covers | Effect of each point |
 |---|---|---|
 | **Edge** | Movement and firearms | Uses Edge directly for firearm action rolls; +1 Mobility per 2 Edge, rounded down. |
-| **Heart** | Composure and resisting panic | +5 Will, up to the Will cap of 100. |
-| **Iron** | Melee combat, carrying, forcing doors and stamina | Uses Iron directly for melee action rolls; +1 melee damage at Iron 3 and 5. Maximum stamina = 5 + Iron. +1 backpack slot per Iron. Force a locked door for 1 AP with an Iron action roll. |
+| **Heart** | Composure and resisting panic | Used directly for Heart action rolls. |
+| **Iron** | Melee combat, carrying and forcing doors | Uses Iron directly for melee action rolls; +1 melee damage at Iron 3 and 5. +1 backpack slot per Iron. Force a locked door for 1 AP with an Iron action roll. |
 | **Shadow** | Quiet movement and concealment | Reduces dash, melee and forced-door noise by 10%, and reduces enemy detection distance against this concealed survivor by 1 tile. Does not quiet firearms. |
 | **Wits** | Spotting, building, healing and searching | +2 sight tiles and +1 hidden-enemy spotting tile, from a base spotting range of 6. At Wits 3+, no overwatch penalty. Searching, building and healing use Wits as described below. |
 
@@ -50,7 +48,7 @@
 - Searching a container or picking a mechanical lock costs 1 AP and uses a Wits action roll. Modifier: 0 for an ordinary cupboard, −1 for a locked cabinet, −2 for a safe. A failed search makes noise heard within 6 tiles.
 - Barricading a door or window costs 1 AP and 1 material. Barricade HP = 3 + Wits. At base, roll a Wits action roll when crafting; a strong hit saves 1 material.
 - An adjacent heal or stabilize costs 1 AP and 1 medical charge. Heal = 2 HP + Wits. Without a charge, attempt to stabilize with a Wits action roll at −1. XCOM 2's basic medikit heals **4 HP** with **1 charge** (**XCOM 2**).
-- Dash costs 2 stamina; melee attack costs 1. Recover 1 stamina at the start of each turn. If a survivor lacks stamina for a dash, they cannot dash; if they lack stamina for melee, they may still attack at −2 to the action roll. Normal moves cost no stamina. Stamina resets each mission.
+- Only action points limit dashing and melee.
 - Normal walking is quiet. Provisional dash, melee and forced-door noise radii are 6, 2 and 12 tiles before Shadow; reconcile these when combat is drafted. 
 
 ## Ranks, XP and progression
@@ -70,7 +68,7 @@
 
 - After a newcomer's first completed mission (success or safe extraction), they become a Survivor regardless of XP. Their class is assigned randomly on first promotion, as in XCOM 2; it is neither chosen by the player nor determined by background.
 - on first promotion, the assigned class gives +1 to its primary stat. At Veteran and Pillar, the player gives +1 to any stat. Maximum stat value: 5; if a class increase would exceed this, that point becomes free.
-- XCOM 2 reference: a Ranger gains +1 HP on most promotions and +1 to +3 Aim per promotion; Will increases globally by 4 plus a random component configured as 9, capped at 100. Here every class goes from 5 to 8 HP; attacks use the five character stats directly, and Will increases through Heart.
+- XCOM 2 reference: a Ranger gains +1 HP on most promotions and +1 to +3 Aim per promotion; Here every class goes from 5 to 8 HP; attacks use the five character stats directly.
 
 - XP (**APPROVED 2027-01-01**): XP comes only from completing goals (Minor 1, Major 2, Critical 3); see Approved details: goals. Kills, individual support actions and plain missions give no XP.
 - Ranks use cumulative lifetime XP. The same earned XP can be spent on assets; spending it does not reduce rank progress.
@@ -90,7 +88,7 @@
 |---|---|---|
 | Seasoned | **Stay Hidden** (passive): Enemies' detection distance against this survivor is reduced by 1 additional tile. | **Heavy Hands** (passive): +1 melee damage. |
 | Hardened | **Disappear** (1 AP): Once per mission, re-enter concealment if every enemy is more than 4 tiles away. | **Break Free** (1 AP): Escape a walker grab and deal 3 damage to that walker. |
-| Pillar | **Ghost** (passive): A silent melee kill refunds 1 AP, once per turn. | **Bladestorm** (passive): Once per enemy turn, make a free melee attack against the first enemy that moves adjacent; costs no stamina. |
+| Pillar | **Ghost** (passive): A silent melee kill refunds 1 AP, once per turn. | **Bladestorm** (passive): Once per enemy turn, make a free melee attack against the first enemy that moves adjacent; costs no AP. |
 
 ### Marksman
 
@@ -133,7 +131,7 @@
 | Rank | Guardian | Leader |
 |---|---|---|
 | Seasoned | **Tough** (passive): +1 maximum HP. | **Encourage** (1 AP): 1 ally gains +1 to attack action rolls for 1 turn. 2 uses per mission. |
-| Hardened | **Guard** (passive): Adjacent allies gain +1 to defense action rolls against ranged attacks. | **Second Wind** (1 AP): 1 adjacent ally recovers 3 stamina. 1 use per mission. |
+| Hardened | **Guard** (passive): Adjacent allies gain +1 to defense action rolls against ranged attacks. | **Second Wind** (1 AP): 1 adjacent ally gains 1 AP. 1 use per mission. |
 | Pillar | **Unbreakable** (passive): Once per mission, a hit that would reduce this survivor to 0 HP leaves them at 1 HP. | **Rally** (1 AP): Once per mission, allies within 6 tiles stop panicking and reduce stress by 20. |
 
 ## Assets
@@ -183,11 +181,11 @@
 
 - Undamaged survivors need 0 days. Spend 1 medicine at base to shorten a wound by 2 days, once per wound. XCOM 2 day ranges are the first table on StrategyWiki; that page also lists a second, different table.
 
-## Will, stress and trauma
+## Stress and trauma
 
 - **All numbers below, unless noted:** CHANGE — persistent stress and trauma suit the civilian survival tone
-- Persistent **stress** runs from 0 to 100, separate from per-mission stamina.
-- XCOM 2 reference: on Veteran, a badly wounded soldier can become Shaken with a 25% chance and recovers after 2 missions. WotC instead drains Will, making soldiers Tired or Shaken; a third-party analysis gives 8–12 and 14–20 recovery days (**UNVERIFIED** against config).
+- Persistent **stress** runs from 0 to 100.
+- XCOM 2 reference: on Veteran, a badly wounded soldier can become Shaken with a 25% chance and recovers after 2 missions. WotC instead makes soldiers Tired or Shaken; a third-party analysis gives 8–12 and 14–20 recovery days (**UNVERIFIED** against config).
 - Stress gains: +5 per completed mission, +5 per damaging hit, +25 for witnessing an ally's death, +15 for the survivor's first human kill, +20 when bitten, +10 for seeing a former squadmate reanimate. Reductions: −5 per rescued civilian and −10 per day resting at base.
 - Panic check after taking damage, witnessing an ally's death, being bitten, or killing a human for the first time: **Heart action roll**, with **−1 at 50+ stress**. A strong hit or weak hit resists panic; a miss causes panic.
 - **Exception:** panic duration of **1 turn** is retained from **XCOM 2**. Panicking survivors take **−2 to attack action rolls**. A panicking survivor randomly freezes, flees toward cover, or fires at the nearest visible enemy. Panicked gunfire still attracts walkers.
@@ -205,7 +203,6 @@
 - **All numbers below, unless noted:** CHANGE — gives civilians a fair chance of rescue while keeping every loss permanent
 - On reaching 0 HP, make a **Heart action roll**, with **−1** if the attack was a critical hit. A strong hit or weak hit means the survivor bleeds out; a miss means the survivor dies immediately.
 - **Exceptions:** a bleeding-out survivor dies after **3 turns**, and a stabilized survivor remains unconscious at **1 HP**, as in **XCOM 2**. The XCOM 2 config value is BLEEDINGOUT_TURNS=4; that this counter corresponds to 3 playable turns is **UNVERIFIED**.
-- XCOM Wiki describes the XCOM 2 bleed-out chance as 1% per point of Will above 50. The config also contains BLEEDOUT_BASE=50; the full original formula is **UNVERIFIED**.
 - Stabilize before the timer expires, or revive with the Medic's Get Up ability. Carrying a downed ally reduces the carrier's Mobility by 4. A survivor who goes down a second time in the same mission dies immediately.
 - **Permadeath:** always applies; dead survivors never return. Every squadmate left behind on extraction is lost permanently. The squad can recover a dead member's gear by looting the body; otherwise it is lost.
 - **Reanimation:** every dead human reanimates, whether bitten or not, unless the brain is destroyed. Destroying the brain prevents reanimation. See **Approved details** for timing and the action used.
@@ -227,7 +224,7 @@
 ## Sex differences (approved 2027-01-01)
 
 - **Men:** +1 HP and +1 Mobility on top of the rookie baseline. Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
-- **Women:** +5 Will on top of the rookie baseline. Once per mission, re-roll the action die (d6) on a **Heart** or **Wits** action roll.
+- **Women:** +1 Heart on top of the starting spread. This can raise Heart above 3, the same way a background bonus can; the stat cap remains 5. Once per mission, re-roll the action die (d6) on a **Heart** or **Wits** action roll.
 - The five Ironsworn stats and the 3/2/2/1/1 spread are the same for everyone; backgrounds and the spread still drive individual differences. **CHANGE — player request; re-rolls keep the small 1–3 stat scale intact.**
 
 ## Decisions (2027-01-01)
@@ -237,7 +234,7 @@
 3. Bites are always fatal, with no cure.
 4. Every dead human reanimates, bitten or not, unless the brain is destroyed.
 5. Permadeath always applies; squadmates left behind on extraction are lost permanently.
-6. The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them.
+6. The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and forcing doors; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Defense and Dodge remain underneath as the baseline and reference.
 7. Characters can acquire Ironsworn-style assets during the initial missions; assets are like path, companion or combat talent cards, with abilities unlocked over time.
 8. Assets are training, and some require gear to work; for example, medical training requires a med kit.
 9. Keep the five randomly assigned XCOM-style classes (Stalker, Marksman, Medic, Survivalist, Protector); assets add on top of classes.
@@ -252,8 +249,11 @@
 17. Goals and side stories have different levels, and different levels award different amounts of XP.
 18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
 19. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
-20. Men get +1 HP, +1 Mobility and a once-per-mission d6 re-roll on Iron or Edge; women get +5 Will and a once-per-mission d6 re-roll on Heart or Wits.
+20. Men get +1 HP, +1 Mobility and a once-per-mission d6 re-roll on Iron or Edge; women get +1 Heart and a once-per-mission d6 re-roll on Heart or Wits.
 21. Survivors, including founders, start with no gear and 0 assets; gear is found during play and 1 free asset is earned in early missions.
+22. Drop Will entirely: remove it from derived stats, the Heart +5 Will bonus, and anything else referencing Will. Keep the stress system exactly as it is.
+23. Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.
+24. Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules.
 
 ## Approved details (2027-01-01)
 
@@ -264,7 +264,7 @@
 ## Approved details (2027-01-01)
 
 - All details below are **CHANGE — needed to translate the character sheet to the five Ironsworn stats**.
-- **Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.
+- **Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; Heart is used directly for Heart action rolls. HP, Defense and Dodge get no direct stat bonus.
 - **Other action effects:** retain the earlier draft's per-point survival-action values, applying each full stat to the actions it covers; these are listed in the character sheet section.
 - **Stat assignment:** the player arranges 3, 2, 2, 1, 1 across the five stats, as in Ironsworn, rather than assigning them randomly.
 - **Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.

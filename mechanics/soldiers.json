@@ -23,14 +23,6 @@
       "value": 65,
       "label": "XCOM 2; reference only; superseded by Ironsworn action rolls"
     },
-    "will": {
-      "value": 40,
-      "label": "XCOM 2"
-    },
-    "will_cap": {
-      "value": 100,
-      "label": "XCOM 2"
-    },
     "defense": {
       "value": 0,
       "label": "XCOM 2; reference only; superseded by Ironsworn action rolls"
@@ -111,7 +103,7 @@
           "panic resistance"
         ],
         "effects": {
-          "will_per_point": 5
+          "action_roll": "Used directly for Heart action rolls."
         }
       },
       "iron": {
@@ -119,8 +111,7 @@
         "covers": [
           "melee",
           "carrying",
-          "forcing doors",
-          "stamina"
+          "forcing doors"
         ],
         "effects": {
           "melee_damage_bonus_levels": [
@@ -128,14 +119,6 @@
             5
           ],
           "melee_damage_per_bonus": 1,
-          "stamina": {
-            "base_max": 5,
-            "max_per_point": 1,
-            "dash_cost": 2,
-            "melee_cost": 1,
-            "recovery_per_turn": 1,
-            "exhausted_melee_penalty": -2
-          },
           "backpack_per_point": 1,
           "force_door": {
             "ap": 1,
@@ -206,7 +189,6 @@
         }
       }
     },
-    "exhausted_melee_penalty": -2,
     "non_attack_rolls": {
       "strong_hit": "success",
       "weak_hit": "success unless stated otherwise",
@@ -366,10 +348,9 @@
           {
             "name": "Bladestorm",
             "ap": null,
-            "effect": "Once per enemy turn, make a free melee attack against the first enemy that moves adjacent; costs no stamina.",
+            "effect": "Once per enemy turn, make a free melee attack against the first enemy that moves adjacent; costs no AP.",
             "values": {
-              "uses_per_enemy_turn": 1,
-              "extra_stamina_cost": 0
+              "uses_per_enemy_turn": 1
             },
             "rank": "pillar"
           }
@@ -683,11 +664,11 @@
           {
             "name": "Second Wind",
             "ap": 1,
-            "effect": "1 adjacent ally recovers 3 stamina. 1 use per mission.",
+            "effect": "1 adjacent ally gains 1 AP. 1 use per mission.",
             "values": {
               "targets": 1,
-              "stamina": 3,
-              "uses_per_mission": 1
+              "uses_per_mission": 1,
+              "ap_granted": 1
             },
             "rank": "hardened"
           },
@@ -887,7 +868,7 @@
       "Bites are always fatal, with no cure.",
       "Every dead human reanimates, bitten or not, unless the brain is destroyed.",
       "Permadeath always applies; squadmates left behind on extraction are lost permanently.",
-      "The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and stamina; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Will, Defense and Dodge remain underneath, and stats add small bonuses to them.",
+      "The character sheet uses the five Ironsworn stats — Edge, Heart, Iron, Shadow and Wits — with starting spread 3, 2, 2, 1, 1. Edge covers movement and firearms; Iron covers melee, carrying and forcing doors; Shadow covers concealment; Wits covers spotting, building, healing and searching; Heart covers composure. XCOM 2 rookie HP, Aim, Mobility, Defense and Dodge remain underneath as the baseline and reference.",
       "Characters can acquire Ironsworn-style assets during the initial missions; assets are like path, companion or combat talent cards, with abilities unlocked over time.",
       "Assets are training, and some require gear to work; for example, medical training requires a med kit.",
       "Keep the five randomly assigned XCOM-style classes (Stalker, Marksman, Medic, Survivalist, Protector); assets add on top of classes.",
@@ -901,14 +882,17 @@
       "These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.",
       "Goals and side stories have different levels, and different levels award different amounts of XP.",
       "Converted to Ironsworn action rolls per combat decision (2027-01-01)",
-      "A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite."
+      "A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.",
+      "Drop Will entirely: remove it from derived stats, the Heart +5 Will bonus, and anything else referencing Will. Keep the stress system exactly as it is.",
+      "Women's bonus changes from +5 Will to +1 Heart. Heart may go above the 3 starting range from this, the same as the background bonus; the stat cap remains 5. Men's +1 HP, +1 Mobility and both re-roll rules stay unchanged.",
+      "Drop Stamina entirely: only action points limit dashing and melee. Remove stamina pools, costs, recovery, and fatigue-from-stamina rules."
     ]
   },
   "approved_details": {
     "status": "APPROVED 2027-01-01",
     "label": "CHANGE — needed to translate the character sheet to the five Ironsworn stats",
     "items": [
-      "**Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; each Heart gives +5 Will. HP, Defense and Dodge get no direct stat bonus.",
+      "**Derived-stat bonuses:** Edge is used directly for firearm action rolls, and every 2 Edge gives +1 Mobility; Iron is used directly for melee action rolls; Heart is used directly for Heart action rolls. HP, Defense and Dodge get no direct stat bonus.",
       "**Other action effects:** retain the earlier draft's per-point survival-action values, applying each full stat to the actions it covers; these are listed in the character sheet section.",
       "**Stat assignment:** the player arranges 3, 2, 2, 1, 1 across the five stats, as in Ironsworn, rather than assigning them randomly.",
       "**Class boosts:** each class gives +1 to one stat on first promotion: Stalker Shadow, Marksman Edge, Medic Heart, Survivalist Wits, Protector Iron.",
@@ -1205,12 +1189,14 @@
       ]
     },
     "female": {
-      "will": 5,
       "reroll_action_die_per_mission": 1,
       "reroll_stats": [
         "heart",
         "wits"
-      ]
+      ],
+      "heart": 1,
+      "heart_may_exceed_starting_range": true,
+      "stat_cap": 5
     }
   },
   "starting_gear": {
