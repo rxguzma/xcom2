@@ -73,9 +73,9 @@
     ]
   ],
   "app": {
-    "path": "app.f93ab9f3.js",
-    "bytes": 75205,
-    "sha256": "f93ab9f3e2c4045aec2aae881e5e958795f09bb4799a9c6640761eca026b80e3"
+    "path": "app.ddd1a56e.js",
+    "bytes": 75859,
+    "sha256": "ddd1a56e15df0744309711fc27dffe72ab03a93bbf69a7c2e7e1a1afadac8852"
   },
   "interiors": {
     "app": {
