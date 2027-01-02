@@ -1,4 +1,5 @@
 {
+  "design_overview": "design.md",
   "status": "first-pass draft; only decisions and approved details are settled",
   "notes": "Labels: XCOM 2 = retained value; Ironsworn = Ironsworn reference value; CHANGE = deliberate change or new rule, with reason; UNVERIFIED = not confirmed; PROPOSAL = placeholder awaiting player approval. A section label applies to all its numbers unless an entry has its own label.",
   "scale": {

@@ -1,5 +1,7 @@
 # Soldiers (first-pass draft)
 
+Whole-game overview: [design.md](design.md).
+
 > Status: draft for player review. Only the decisions and approved details listed at the end are settled. Data: [soldiers.json](soldiers.json).
 
 - The squad consists of ordinary civilians, as in [story/campaign.md](../story/campaign.md): nurse, mechanic, coach, delivery driver and neighbors.

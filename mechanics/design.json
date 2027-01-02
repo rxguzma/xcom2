@@ -1,0 +1,132 @@
+{
+  "status": "PROPOSED",
+  "overview": "design.md",
+  "mission": {
+    "max_squad_size": 4
+  },
+  "resources": {
+    "types": [
+      "food",
+      "ammo",
+      "medicine",
+      "materials",
+      "fuel"
+    ],
+    "search_yield": {
+      "food": 3,
+      "ammo_packs": 1,
+      "medicine": 1,
+      "materials": 1,
+      "fuel": 1
+    },
+    "starting_base_stockpile": {
+      "food": 12,
+      "materials": 4
+    }
+  },
+  "upkeep": {
+    "food_per_survivor_per_day": 1,
+    "unfed_stress": 10
+  },
+  "crafting": {
+    "jobs_per_available_survivor_per_day": 1,
+    "strong_hit_material_savings": 1,
+    "miss": "day lost; materials returned",
+    "recipes": {
+      "melee_weapon": {
+        "materials": 2
+      },
+      "ammo_pack": {
+        "materials": 3
+      },
+      "medicine": {
+        "materials": 2,
+        "requires": "med kit"
+      },
+      "med_kit": {
+        "materials": 3
+      },
+      "gearhead_gadget": {
+        "materials": 2,
+        "days": 1
+      }
+    },
+    "base_projects": {
+      "garden": {
+        "materials": 6,
+        "food_per_day": 3
+      },
+      "perimeter": {
+        "materials": 4,
+        "base_defense_barricades": 4
+      },
+      "workshop": {
+        "materials": 4,
+        "crafting_material_savings": 1,
+        "minimum_cost": 1
+      }
+    },
+    "trade": {
+      "give": 2,
+      "receive": 1
+    }
+  },
+  "campaign": {
+    "length_days": 28,
+    "threat_every_days": 5,
+    "acts": [
+      {
+        "name": "Holding the Street",
+        "start_day": 1,
+        "end_day": 7,
+        "starting_walkers": 6,
+        "human_mission_chance": 0,
+        "humans": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Other Survivors",
+        "start_day": 8,
+        "end_day": 18,
+        "starting_walkers": 9,
+        "human_mission_chance": 0.5,
+        "humans": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Getting Out",
+        "start_day": 19,
+        "end_day": 28,
+        "starting_walkers": 12,
+        "human_mission_chance": 0.75,
+        "humans": [
+          3,
+          4
+        ],
+        "garden_food_per_day": 2
+      }
+    ]
+  },
+  "recruiting": {
+    "roster_cap": 8,
+    "rescue_every_days": 4,
+    "rescue_when_below": 4,
+    "recruit_ap": 1
+  },
+  "ending": {
+    "escape_available_day": 19,
+    "escape_cost": {
+      "food_per_survivor": 1,
+      "materials": 6,
+      "medicine": 2
+    },
+    "loss": [
+      "no survivors remain",
+      "end of day 28 without escaping"
+    ]
+  }
+}
