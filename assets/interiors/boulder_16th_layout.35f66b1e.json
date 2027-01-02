@@ -1,0 +1,678 @@
+{
+  "id": "boulder_16th_unit5",
+  "name": "961 16th St #5, Boulder \u00b7 Unit",
+  "schemaVersion": 2,
+  "checkpoint": "1",
+  "tiles": [
+    5,
+    4
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -3.75,
+    -3.0
+  ],
+  "coordinates": {
+    "description": "Tile [x,y]: x increases right and y increases down on the plan. World position = [gridOrigin[0]+x*1.5, level elevation, gridOrigin[1]+y*1.5].",
+    "edge": "axis x: edge runs along x at y=at; axis y: edge runs along y at x=at. start and width are in tiles."
+  },
+  "northDegreesClockwiseFromPlanUp": null,
+  "levels": [
+    {
+      "id": "unit",
+      "name": "Unit (one level)",
+      "elevation": 0,
+      "enclosedBounds": {
+        "x": 0,
+        "y": 0,
+        "w": 5,
+        "h": 4,
+        "widthMeters": 7.5,
+        "depthMeters": 6.0,
+        "occupiedTiles": 20,
+        "areaM2": 45.0
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 5,
+        "h": 4,
+        "widthMeters": 7.5,
+        "depthMeters": 6.0,
+        "occupiedTiles": 20,
+        "areaM2": 45.0
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "u_bed",
+      "name": "Bedroom",
+      "level": "unit",
+      "type": "bedroom",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 3,
+        "h": 2
+      },
+      "areaTiles": 6,
+      "mergedFrom": [
+        "u_bed_closet"
+      ],
+      "note": "Includes the bedroom closet (photo 09), a 1-tile closet merged in.",
+      "sizeMeters": [
+        4.5,
+        3.0
+      ],
+      "areaM2": 13.5,
+      "sourceDimensions": "derived from listing photos; no floor plan published"
+    },
+    {
+      "id": "u_bath",
+      "name": "Bath (ensuite)",
+      "level": "unit",
+      "type": "bath",
+      "rect": {
+        "x": 3,
+        "y": 0,
+        "w": 2,
+        "h": 2
+      },
+      "areaTiles": 4,
+      "sizeMeters": [
+        3.0,
+        3.0
+      ],
+      "areaM2": 9.0,
+      "sourceDimensions": "derived from listing photos; no floor plan published"
+    },
+    {
+      "id": "u_living",
+      "name": "Living/Kitchen/Dining",
+      "level": "unit",
+      "type": "living",
+      "rect": {
+        "x": 0,
+        "y": 2,
+        "w": 5,
+        "h": 2
+      },
+      "areaTiles": 10,
+      "mergedFrom": [
+        "u_laundry"
+      ],
+      "note": "Open living, kitchen and eat-in dining. Includes the laundry closet with stacked washer/dryer (photos 05-07), merged in.",
+      "sizeMeters": [
+        7.5,
+        3.0
+      ],
+      "areaM2": 22.5,
+      "sourceDimensions": "derived from listing photos; no floor plan published"
+    }
+  ],
+  "walls": [
+    {
+      "id": "unit_wall_001",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bed"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_002",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bed"
+      ],
+      "cover": "full",
+      "opening": "w_bed_1"
+    },
+    {
+      "id": "unit_wall_003",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bed"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_004",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_005",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bath"
+      ],
+      "cover": "full",
+      "opening": "w_bath"
+    },
+    {
+      "id": "unit_wall_006",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 0,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bed",
+        "u_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_007",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 1,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bed",
+        "u_living"
+      ],
+      "cover": "full",
+      "opening": "bedroom_door"
+    },
+    {
+      "id": "unit_wall_008",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 2,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bed",
+        "u_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_009",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 3,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bath",
+        "u_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_010",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bath",
+        "u_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_011",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_012",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_013",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_014",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "w_living_end"
+    },
+    {
+      "id": "unit_wall_015",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_016",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bed"
+      ],
+      "cover": "full",
+      "opening": "w_bed_2"
+    },
+    {
+      "id": "unit_wall_017",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_bed"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_018",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_019",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "u_living"
+      ],
+      "cover": "full",
+      "opening": "entry_door"
+    },
+    {
+      "id": "unit_wall_020",
+      "level": "unit",
+      "axis": "y",
+      "at": 3,
+      "start": 0,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bed",
+        "u_bath"
+      ],
+      "cover": "full",
+      "opening": "bath_door"
+    },
+    {
+      "id": "unit_wall_021",
+      "level": "unit",
+      "axis": "y",
+      "at": 3,
+      "start": 1,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "u_bed",
+        "u_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_022",
+      "level": "unit",
+      "axis": "y",
+      "at": 5,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_bath",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_023",
+      "level": "unit",
+      "axis": "y",
+      "at": 5,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_bath",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "unit_wall_024",
+      "level": "unit",
+      "axis": "y",
+      "at": 5,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "w_living_side"
+    },
+    {
+      "id": "unit_wall_025",
+      "level": "unit",
+      "axis": "y",
+      "at": 5,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "u_living",
+        "outside"
+      ],
+      "cover": "full"
+    }
+  ],
+  "doors": [
+    {
+      "id": "entry_door",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_living"
+      ],
+      "source": "photos 04, 06 (entry door on living-room side wall)",
+      "type": "front",
+      "name": "Unit entry door",
+      "state": "closed"
+    },
+    {
+      "id": "bedroom_door",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 1,
+      "width": 1,
+      "connects": [
+        "u_living",
+        "u_bed"
+      ],
+      "source": "photos 02, 06 (interior door on the back wall beside the laundry closet)",
+      "type": "interior",
+      "name": "Living to bedroom",
+      "state": "open"
+    },
+    {
+      "id": "bath_door",
+      "level": "unit",
+      "axis": "y",
+      "at": 3,
+      "start": 0,
+      "width": 1,
+      "connects": [
+        "u_bed",
+        "u_bath"
+      ],
+      "source": "photo 08 (ensuite door on the bedroom wall)",
+      "type": "interior",
+      "name": "Bedroom to ensuite bath",
+      "state": "open"
+    }
+  ],
+  "windows": [
+    {
+      "id": "w_bed_1",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 1,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_bed"
+      ],
+      "source": "photo 08"
+    },
+    {
+      "id": "w_bed_2",
+      "level": "unit",
+      "axis": "y",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_bed"
+      ],
+      "source": "photo 08 (second bedroom window on the adjacent wall)"
+    },
+    {
+      "id": "w_bath",
+      "level": "unit",
+      "axis": "x",
+      "at": 0,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_bath"
+      ],
+      "source": "photo 11"
+    },
+    {
+      "id": "w_living_side",
+      "level": "unit",
+      "axis": "y",
+      "at": 5,
+      "start": 2,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_living"
+      ],
+      "source": "photos 02, 03 (large living/dining window)"
+    },
+    {
+      "id": "w_living_end",
+      "level": "unit",
+      "axis": "x",
+      "at": 4,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "outside",
+        "u_living"
+      ],
+      "source": "photos 01, 03 (second living window)"
+    }
+  ],
+  "openings": [
+    {
+      "id": "u_laundry_opening",
+      "level": "unit",
+      "axis": "x",
+      "at": 2,
+      "start": 2,
+      "width": 1,
+      "connects": [
+        "u_living",
+        "u_living"
+      ],
+      "source": "photos 02, 05, 07 (open laundry closet alcove)",
+      "type": "closet_opening",
+      "note": "Laundry closet is merged into Living/Kitchen/Dining; opening kept as a niche marker."
+    }
+  ],
+  "stairs": [],
+  "exteriorSteps": [],
+  "fixtures": [
+    {
+      "id": "kitchen_run",
+      "level": "unit",
+      "room": "u_living",
+      "axis": "x",
+      "at": 2,
+      "start": 3,
+      "width": 2,
+      "note": "Kitchen counter along the wall between kitchen and the bedroom/bath side, inferred from photos 01, 02, 07"
+    },
+    {
+      "id": "peninsula",
+      "level": "unit",
+      "room": "u_living",
+      "axis": "y",
+      "at": 3,
+      "start": 2,
+      "width": 1,
+      "note": "Peninsula between kitchen and dining, photos 01, 02, 06"
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -10,
+        16,
+        14
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      0.75,
+      0,
+      3.75
+    ],
+    "rotY": 0
+  },
+  "shells": [],
+  "props": [],
+  "source": {
+    "address": "961 16th St #5, Boulder, CO 80302",
+    "zpid": 59999076,
+    "floorPlanPhoto": null,
+    "photos": "ref-photos/p01.jpg .. p17.jpg",
+    "listing": "https://www.zillow.com/homedetails/961-16th-St-5-Boulder-CO-80302/59999076_zpid/"
+  },
+  "notes": [
+    "Zillow publishes no floor plan for this listing (floorPlans is null and none of the 17 photos is a plan). The layout is derived from the listing photos and facts.",
+    "Condo unit in a two-storey multi-unit building. The unit itself is one level; the common stair and mail hall (photo 12) are outside the unit and not included.",
+    "No private outdoor space: the patio (photos 13, 14) is shared by the building. Parking is shared off-street behind the building; there is no private garage, so no garage doors.",
+    "Orientation is not known because there is no plan or compass; plan-up is the bedroom/bath side.",
+    "Rooms of 1-2 tiles merged: bedroom closet into Bedroom, laundry closet into Living/Kitchen/Dining.",
+    "Interior doors default open. The unit entry door is closed.",
+    "Footprint 5 x 4 tiles = 45.0 m2 versus listed 464 sq ft (43.1 m2)."
+  ],
+  "doorRules": {
+    "interiorDefault": "open",
+    "alwaysClosed": [],
+    "frontDoor": "closed"
+  },
+  "stairCells": {}
+}

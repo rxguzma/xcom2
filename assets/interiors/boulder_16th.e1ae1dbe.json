@@ -1,0 +1,247 @@
+{
+  "id": "boulder_16th_unit5_cp2",
+  "name": "Boulder \u00b7 961 16th St #5 (Empty)",
+  "tiles": [
+    5,
+    4
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -3.75,
+    -3.0
+  ],
+  "levels": [
+    {
+      "id": "unit",
+      "name": "Unit",
+      "short": "1F",
+      "elevation": 0.0,
+      "soldier": {
+        "pos": [
+          -1.2,
+          0.0,
+          1.8
+        ],
+        "rotY": -0.5
+      },
+      "tactical": {
+        "pos": [
+          -9.0,
+          19.6,
+          13.1
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -9.0,
+        19.6,
+        13.1
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "living": {
+      "pos": [
+        3.3,
+        1.65,
+        2.55
+      ],
+      "target": [
+        -2.0,
+        1.05,
+        -0.4
+      ]
+    },
+    "bedroom": {
+      "pos": [
+        -0.1,
+        1.65,
+        -0.4
+      ],
+      "target": [
+        -2.6,
+        1.0,
+        -2.7
+      ]
+    },
+    "bath": {
+      "pos": [
+        1.35,
+        1.65,
+        -0.35
+      ],
+      "target": [
+        2.9,
+        1.0,
+        -2.7
+      ]
+    },
+    "entry": {
+      "pos": [
+        2.5,
+        1.65,
+        0.35
+      ],
+      "target": [
+        -3.75,
+        1.1,
+        2.25
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      -1.2,
+      0.0,
+      1.8
+    ],
+    "rotY": -0.5
+  },
+  "shells": [
+    {
+      "id": "house_unit",
+      "level": "unit",
+      "path": "assets/interiors/boulder_16th_unit.d5a7f6f6.glb",
+      "bytes": 168968,
+      "sha256": "d5a7f6f6a258ea3b6a664b6813e1ad238ef3844c375e1908f19a82e41684349f",
+      "tris": 1080,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    }
+  ],
+  "props": [
+    {
+      "id": "arch_door_interior",
+      "level": "unit",
+      "pos": [
+        -3.75,
+        0.0,
+        1.67
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0923,
+        1.0185,
+        1
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "unit",
+      "pos": [
+        -2.03,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_open",
+      "level": "unit",
+      "pos": [
+        0.75,
+        0.0,
+        -2.78
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        -1.5,
+        0.86,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        -3.75,
+        0.86,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        3.0,
+        0.86,
+        -3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        3.75,
+        0.86,
+        0.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "unit",
+      "pos": [
+        1.5,
+        0.86,
+        3.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    }
+  ],
+  "layoutPath": "assets/interiors/boulder_16th_layout.35f66b1e.json"
+}
