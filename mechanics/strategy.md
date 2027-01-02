@@ -1,5 +1,7 @@
 # Strategy layer (first-pass draft)
 
+Whole-game overview: [design.md](design.md).
+
 > Status: draft for player review. Only the decisions below are settled. Data: [strategy.json](strategy.json).
 
 - **Labels:** **XCOM 2** = retained reference value; **CHANGE** = deliberate change or new rule, with a short reason; **UNVERIFIED** = not confirmed; **PROPOSAL** = awaiting player approval.
