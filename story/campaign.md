@@ -30,7 +30,7 @@ Paced loosely on early-2020 COVID: a hidden incubation period lets it spread bef
 | Day 30 onward | The campaign. Houses abandoned days ago, still furnished, doors open. |
 
 ## The squad
-Normal people, not soldiers. The campaign starts with one founder, alone, and the squad grows from there: neighbors, coworkers and strangers rescued or met along the way. Each has a civilian life that shapes how they fight (a nurse, a mechanic, a high-school coach, a delivery driver). They learn tactics the hard way.
+Normal people, not soldiers. The campaign starts with one founder, alone, and the squad grows from there. The founder is a different player-made character each campaign, so the story never fixes their name, age or job, and intro lines should work for anyone (with optional flavor lines keyed to their background). Recruits are neighbors, coworkers and strangers rescued or met along the way. Each has a civilian life that shapes how they fight (a nurse, a mechanic, a high-school coach, a delivery driver). They learn tactics the hard way.
 
 ## Campaign arc (rough)
 1. **Intro: The Night the Lights Went Out.** Tutorial mission. The founder is alone in one house the night the last of the local power fails as the dead push in from a nearby jammed highway. Goal: survive till dawn, get out, and find the first other survivor, who becomes the squad's second member.
@@ -48,4 +48,4 @@ Normal people, not soldiers. The campaign starts with one founder, alone, and th
 - **Other survivors:** armed, smart, use cover. Arrive mid-campaign.
 
 ## Open questions for the player
-- Who is the founder (name, age, civilian job)?
+- Is the first recruit (met at the end of the intro) a fixed story character or also random?
