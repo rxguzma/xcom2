@@ -10,6 +10,7 @@
 
 1. Movement follows XCOM 2, including AP, tiles, cover positioning and overwatch triggers; attack resolution uses Ironsworn action rolls instead of XCOM hit percentages.
 2. Approved all eight combat proposals; see Approved details (2027-01-01).
+3. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
 
 ## Attack resolution
 
@@ -62,10 +63,27 @@
 - All items below are **APPROVED 2027-01-01** and are **CHANGE — adapts Ironsworn action rolls and adds scarcity, noise, walkers and hostile survivors**. Rifle, pistol and shotgun unsuppressed noise radii reuse **XCOM 2** weapon sound-range config values; XCOM 2's conventional sword sound range is **8**, reduced here to make melee the quiet option.
 - **Attack stats and outcomes:** guns use Edge, melee uses Iron, and a concealed attack against an unaware target may use Shadow instead; a strong hit deals normal weapon damage, a weak hit deals 1 damage (graze) and breaks concealment, and a miss deals no damage. Matched challenge dice turn a strong hit into a critical hit adding the weapon's critical damage; apply armor after determining damage.
 - **Modifiers:** add −1 for half cover, −2 for full cover, +1 when flanking, and +1 for height advantage; overwatch gives −1, or −2 against a dashing target. Range: shotguns +1 at 1–4 tiles and −2 beyond 10; rifles and pistols −1 beyond 15; hunting rifles −1 at 1–4 and +1 beyond 15; melee ignores cover and range modifiers.
-- **Enemy attacks:** the targeted survivor rolls Edge when an enemy or walker attacks, with +1 for half cover and +2 for full cover against the attacker; a strong hit avoids the attack, a weak hit takes half damage rounded up, and a miss takes full damage. Human enemies use the same defense roll with a default Edge of 2. An initial walker grab deals no damage; the defender's weak hit or miss allows the grab.
+- **Enemy attacks:** the targeted survivor rolls Edge when an enemy or walker attacks, with +1 for half cover and +2 for full cover against the attacker. A strong hit avoids the attack; a weak hit takes half damage rounded up and never causes a bite. A miss against a walker uses the walker Pay the Price table; a miss against a human enemy takes full damage. Human enemies use the same defense roll with a default Edge of 2.
 - **Soldier update:** soldiers.md and soldiers.json now use Edge and Iron directly in action rolls, replacing Edge +3 gun Aim and Iron +3 melee Aim. At Wits 3+, there is no overwatch penalty. Other soldier checks have been converted to Ironsworn action rolls.
 - **Ammo and melee:** every firearm shot consumes 1 shot from the survivor's carried ammunition (1 ammo pack = 4 shots); reloading for 1 AP transfers carried shots into the weapon, and an adjacent melee attack costs 1 AP, ignores cover and deals 3 damage plus Iron bonuses.
 - **Noise and hordes:** unsuppressed pistol shots have radius 15, rifles 27 and shotguns 30; suppressed shots have radius 8; reuse the soldier draft's dash 6, melee 2 and forced-door 12, plus other existing soldier and vehicle noise values. Suppressed and melee attacks preserve concealment unless an enemy hears the noise or detects the attacker. Hordes: if any noise of radius 20 or more occurs during a player turn, warn the player and bring 3 walkers from the nearest map edge at the end of the following player turn, heading toward that noise; limit hordes to 1 per 3 turns and 2 per mission.
-- **Walkers and brain kills:** walkers have 4 HP, move 6 tiles per zombie turn and attack any nearby living human; they first pursue the nearest human they see, otherwise path to the most recent noise they heard, and if neither applies they wander up to 2 tiles. Grabs and swarms: a walker adjacent to a survivor attempts a grab, resolved by the enemy-attack rule; a weak hit or miss by a defending survivor means the walker grabs and holds that survivor; on its next turn it deals 1 damage to the held survivor, using the existing bite chance. The survivor or an adjacent ally can break the grab for 1 AP; multiple walkers surround the same target from free adjacent tiles. Brain kills: a killing critical hit, Marksman Headshot or Stalker Silent Takedown destroys the brain; any other lethal hit leaves a corpse that reanimates using the existing soldier rule unless an adjacent survivor destroys its brain.
+- **Walkers and brain kills:** walkers have 4 HP, move 6 tiles per zombie turn and attack any nearby living human; they first pursue the nearest human they see, otherwise path to the most recent noise they heard, and if neither applies they wander up to 2 tiles. Grabbed survivors cannot move; the survivor or an adjacent ally can break the grab for 1 AP. On its next turn, a walker holding a survivor attacks normally, resolved with the same defense roll. Multiple walkers surround the same target from free adjacent tiles. Brain kills: a killing critical hit, Marksman Headshot or Stalker Silent Takedown destroys the brain; any other lethal hit leaves a corpse that reanimates using the existing soldier rule unless an adjacent survivor destroys its brain.
 - **Human enemies and turn order:** use player → human enemies → walkers each round. Human enemies use the rookie baseline stats and a pistol or rifle, take cover, flank exposed targets, reload when empty, use overwatch when they have no good shot, and investigate heard noise; their gunfire creates the same noise as the player's.
 
+## Walker Pay the Price (approved 2027-01-01)
+
+- When a survivor **misses** the Edge defense roll against a walker attack, roll **d100** and apply the single listed outcome. If the survivor has nothing to drop or lose for that outcome, nothing is lost.
+- Weak hit on defense against a walker: take **1 damage**; never a bite.
+
+| d100 | Outcome |
+|---|---|
+| 01–25 | Take 2 damage. |
+| 26–40 | Drop held weapon on the survivor's current tile. |
+| 41–55 | Knocked prone; spend 1 AP to stand up. |
+| 56–75 | Grabbed by the attacking walker; cannot move until freed. |
+| 76–85 | Lose 1 carried ammo pack; if carrying none, lose 1 carried item. |
+| 86–95 | Gain 10 stress. |
+| 96–100 | Bitten: fatal infection, following the existing timeline in soldiers. |
+
+- Bite range widens by **+10 for each adjacent walker beyond the first**, counting the attacking walker: 1 walker = 96–100 (5%); 2 = 86–100 (15%); 3 = 76–100 (25%), and so on, up to 1–100. The expanding bite range replaces the upper part of the other outcomes.
+- A bite means certain death; use the existing fatal infection timeline in [soldiers.md](soldiers.md).

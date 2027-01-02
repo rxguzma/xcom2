@@ -843,15 +843,11 @@
     "healing_cures_infection": false,
     "fatal": true,
     "cure": null,
-    "bite_check": {
-      "roll": "iron",
-      "bite_on": "miss",
-      "bite_protective_clothing_add": 1
-    },
     "fever_attack_roll_add": {
       "1": -1,
       "2": -2
-    }
+    },
+    "bite_source": "combat.json walker_pay_the_price: bitten outcome only"
   },
   "death": {
     "label": "CHANGE — gives civilians a fair chance of rescue while keeping every loss permanent",
@@ -904,7 +900,8 @@
       "After completing their personal goal, each character supports building the community by completing missions toward a shared community goal, such as a medic obtaining a med kit and extra supplies.",
       "These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.",
       "Goals and side stories have different levels, and different levels award different amounts of XP.",
-      "Converted to Ironsworn action rolls per combat decision (2027-01-01)"
+      "Converted to Ironsworn action rolls per combat decision (2027-01-01)",
+      "A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite."
     ]
   },
   "approved_details": {

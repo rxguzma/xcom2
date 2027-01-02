@@ -197,8 +197,8 @@
 ## Bites and infection
 
 - **All numbers below, unless noted:** CHANGE — new Walking Dead infection rules; XCOM 2 has no equivalent
-- After each damaging walker hit, make an **Iron action roll**; a miss means the hit was a bite, and every bite infects. Bite-resistant clothing gives **+1** to this roll.
-- Every bite is fatal. There is no cure, and healing does not cure infection. See **Approved details** for the timeline.
+- A survivor can only be bitten through the Bitten outcome of the walker Pay the Price table in [combat.md](combat.md), after missing the Edge defense roll against a walker. A weak hit on defense never causes a bite.
+- A bite means certain death. There is no cure, and healing does not cure infection. See **Approved details** for the timeline.
 
 ## Bleed-out, death and reanimation
 
@@ -240,6 +240,7 @@
 16. These are called goals and are played as side stories; they are not called vows and do not use Ironsworn vow terminology.
 17. Goals and side stories have different levels, and different levels award different amounts of XP.
 18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
+19. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
 
 ## Approved details (2027-01-01)
 
