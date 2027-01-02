@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171713">
+<title>Walking XCOM — Create a survivor</title>
+<style>
+  :root { color-scheme:dark; --bg:#171713; --panel:#24231d; --line:#494537; --text:#e4dcc8; --muted:#b1a993; --accent:#d99a4e; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; min-height:100%; background:var(--bg); color:var(--text); }
+  body { font-family:ui-monospace, "Courier New", monospace; line-height:1.35; overflow-wrap:anywhere; }
+  main { width:100%; max-width:560px; margin:0 auto; padding:14px 12px calc(20px + env(safe-area-inset-bottom)); }
+  header { border-bottom:2px solid var(--line); padding-bottom:10px; margin-bottom:12px; }
+  .brand { color:var(--accent); font-size:12px; letter-spacing:2px; text-transform:uppercase; }
+  h1 { font-size:24px; margin:3px 0 0; }
+  h2 { font-size:15px; margin:0 0 10px; color:var(--accent); }
+  h3 { font-size:14px; margin:0 0 5px; }
+  p { margin:0; }
+  .layout { display:grid; gap:12px; }
+  .column { display:grid; gap:12px; align-content:start; min-width:0; }
+  section { min-width:0; background:var(--panel); border:1px solid var(--line); padding:12px; border-radius:3px; }
+  [hidden] { display:none !important; }
+  button, input { font:inherit; color:inherit; }
+  button { min-height:44px; min-width:0; background:var(--bg); border:1px solid var(--line); border-radius:3px; padding:7px 8px; cursor:pointer; touch-action:manipulation; font-size:13px; overflow-wrap:normal; }
+  button.selected { border-color:var(--accent); background:#3c3020; box-shadow:inset 0 0 0 1px var(--accent); }
+  button:disabled { opacity:.35; cursor:default; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#1b1710; font-weight:bold; width:100%; min-height:48px; font-size:15px; }
+  :focus-visible { outline:3px solid #f1d7a8; outline-offset:2px; }
+  label { display:block; font-weight:bold; font-size:14px; margin-bottom:6px; }
+  input { width:100%; min-height:46px; padding:10px; background:var(--bg); border:1px solid var(--line); border-radius:3px; font-size:16px; margin-bottom:10px; }
+  .grid { display:grid; gap:6px; }
+  .two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .muted, small { color:var(--muted); font-size:12px; }
+  button small { display:block; overflow-wrap:anywhere; }
+  button.selected small { color:var(--text); }
+  svg { display:block; fill:none; stroke:currentColor; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
+  .sex { display:flex; align-items:center; justify-content:center; gap:10px; min-height:54px; font-size:16px; font-weight:bold; }
+  .sex svg { width:25px; height:42px; color:#c9bfa7; flex:none; }
+  .sex.selected svg { color:var(--accent); }
+  .asset { margin-top:10px; background:var(--bg); border:1px solid var(--line); border-top:3px solid var(--accent); padding:10px; }
+  .asset ol { margin:7px 0 0; padding-left:20px; font-size:13px; }
+  .asset li + li { margin-top:6px; }
+  .tag { display:block; font-size:11px; color:var(--accent); }
+  .pool { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin:10px 0; }
+  .token { min-height:46px; font-size:22px; font-weight:bold; padding:3px; }
+  .token.selected { background:var(--accent); color:#1b1710; }
+  .token:disabled { font-size:0; border-style:dashed; }
+  .stats { display:grid; gap:5px; }
+  .stat { width:100%; display:flex; justify-content:space-between; align-items:center; text-align:left; padding:5px 9px; gap:8px; min-height:48px; }
+  .stat strong { display:block; font-size:15px; }
+  .bonus { margin-left:auto; color:var(--accent); font-size:12px; text-align:right; }
+  .value { min-width:36px; height:35px; display:grid; place-items:center; background:var(--panel); border:1px solid var(--line); font-size:20px; font-weight:bold; flex:none; }
+  .derived { display:flex; justify-content:space-between; gap:8px; align-items:center; margin-top:10px; font-size:13px; }
+  .derived strong { color:var(--accent); font-size:18px; }
+  .toolbar { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:10px; }
+  .sub { margin:14px 0 8px; }
+  #backgrounds { margin-top:12px; }
+  #summary { margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin:8px 0; }
+  th, td { padding:5px 3px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { color:var(--muted); font-weight:normal; }
+  #summary h3 { font-size:21px; }
+  #summary .line { margin:6px 0; font-size:13px; }
+  .stat-summary { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; margin:10px 0; text-align:center; }
+  .stat-summary div { background:var(--bg); border:1px solid var(--line); padding:5px 1px; font-size:11px; }
+  .stat-summary strong { display:block; color:var(--accent); font-size:19px; }
+  #feedback { margin-top:10px; color:var(--accent); font-size:13px; }
+  #confirmed { margin-top:12px; }
+  #confirmed > strong { color:var(--accent); }
+  textarea { display:block; width:100%; min-height:240px; margin-top:10px; padding:8px; background:var(--bg); color:var(--text); border:1px solid var(--line); font:12px/1.4 ui-monospace,"Courier New",monospace; resize:vertical; }
+  #exportActions { margin-top:8px; }
+  @media (min-width:561px) { main { border-left:1px solid var(--line); border-right:1px solid var(--line); } }
+  @media (min-width:900px) { main { max-width:1040px; padding:20px; } .layout { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Walking XCOM · Test build</div>
+    <h1>Create a survivor</h1>
+  </header>
+  <div class="layout">
+    <div class="column">
+      <section aria-labelledby="h1">
+        <h2 id="h1">Asset 1 — Sex</h2>
+        <label for="name">Name</label>
+        <input id="name" type="text" maxlength="60" autocomplete="off" placeholder="Survivor name" required>
+        <div class="grid two" id="sexes" role="group" aria-label="Male or female"></div>
+        <div id="sexCard"></div>
+      </section>
+      <section aria-labelledby="h2">
+        <h2 id="h2">Asset 2 — Trade or hobby</h2>
+        <div class="grid three" id="trades" role="group" aria-label="Trade or hobby"></div>
+        <div id="tradeCard"></div>
+      </section>
+      <section aria-labelledby="h3">
+        <h2 id="h3">Asset 3 — Open choice</h2>
+        <div class="grid two" id="open" role="group" aria-label="Open asset choice"></div>
+        <div id="openCard"></div>
+      </section>
+    </div>
+    <div class="column">
+      <section aria-labelledby="hstats">
+        <h2 id="hstats">Stats</h2>
+        <label>Background</label>
+        <div class="grid two" id="backgrounds" role="group" aria-label="Background"></div>
+        <p class="muted">Assign 3, 2, 2, 1, 1. Maximum stat: 5. The background +1 is added after assigning stats and can raise a stat above 3.</p>
+        <div class="pool" id="pool" role="group" aria-label="Available stat values"></div>
+        <p class="muted" id="statHint" aria-live="polite" style="margin-bottom:8px"></p>
+        <div class="stats" id="stats"></div>
+        <div class="toolbar">
+          <div><div style="font-size:13px">Mobility <strong id="mobility" style="color:var(--accent);font-size:19px"></strong></div>
+          <div class="muted" id="mobilityNote">Base 12; +1 per 2 Edge, rounded down.</div></div>
+          <button type="button" data-action="clear" id="clear">Clear stats</button>
+        </div>
+      </section>
+      <section aria-labelledby="hclass">
+        <h2 id="hclass">Class</h2>
+        <p><strong id="className"></strong></p>
+        <p class="muted">Class is assigned randomly on first promotion. It is neither chosen by the player nor determined by background.</p>
+      </section>
+      <section id="review" aria-labelledby="hsummary">
+        <h2 id="hsummary">Survivor summary</h2>
+        <div id="summary"></div>
+        <p class="line" id="gear" style="margin-bottom:12px;font-size:13px">No starting gear; all gear is found during play.</p>
+        <button type="button" class="primary" id="confirm">Confirm survivor</button>
+        <div id="feedback" role="status" aria-live="polite"></div>
+        <div id="confirmed" hidden>
+          <strong id="confirmedTitle"></strong>
+          <textarea id="json" readonly aria-label="Confirmed survivor JSON" spellcheck="false"></textarea>
+          <div class="grid two" id="exportActions">
+            <button type="button" id="copy">Copy JSON</button>
+            <button type="button" id="download">Download JSON</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<script>
+(() => {
+  "use strict";
+  const ARRAY = [3, 2, 2, 1, 1];
+  const STATS = {
+    Edge:"Movement and firearms",
+    Heart:"Composure and resisting panic",
+    Iron:"Melee combat, carrying and forcing doors",
+    Shadow:"Quiet movement and concealment",
+    Wits:"Spotting, building, healing and searching"
+  };
+  const NAMES = Object.keys(STATS);
+  const CARDS = {
+  "Man": {
+    "description": "Adapted from Starforged Brawler",
+    "source": "Starforged Brawler",
+    "trade": "",
+    "abilities": [
+      "When you make a melee move to disarm, trip, shove, grapple or stun a foe, add +1 to your Iron roll. On a hit, take +1 on your next roll.",
+      "Once per mission, when you make a melee attack in close quarters, choose one before rolling. Aggressive: a weak hit counts as a strong hit. Defensive: a miss counts as a weak hit.",
+      "When you open a fight already adjacent to a foe, a hit also costs them 1 AP on their next turn. On a strong hit with a match, they are stunned and you take +2 on your next roll."
+    ]
+  },
+  "Woman": {
+    "description": "Adapted from Starforged Empath",
+    "source": "Starforged Empath",
+    "trade": "",
+    "abilities": [
+      "When you read the intent or emotions of a nearby person, roll Heart. Strong hit: learn something useful about them, take +2 on your next roll, and add +1 when dealing with them this scene. Weak hit: take +1 on your next roll. Miss: you uncover a troubling motive and something goes wrong (Pay the Price).",
+      "As above, and on a hit you may also nudge their attitude, such as making a hostile person hesitate for a turn.",
+      "When you calm someone's distress by connecting with them, roll Heart. On a hit, take +1 on your next roll; if they are an ally, they lose 20 stress."
+    ]
+  },
+  "Gearhead": {
+    "description": "Occupation/hobby: mechanic; adapted from Starforged Gearhead",
+    "source": "Starforged Gearhead",
+    "trade": "mechanic",
+    "abilities": [
+      "When you craft, repair, repurpose or modify gear or a vehicle, add +1; on a hit, take +1 on your next roll.",
+      "When you study or take apart a machine to learn about it, re-roll any dice. On a match, you find a hidden use or danger.",
+      "With a couple of hours at base, roll Wits to rig a one-off device. On a hit it is ready; the first time you or an ally use it, the roll is an automatic strong hit."
+    ]
+  },
+  "Healer": {
+    "description": "Occupation: nurse or doctor; adapted from Starforged Healer",
+    "source": "Starforged Healer",
+    "trade": "nurse or doctor",
+    "abilities": [
+      "When you give medical care, add +1. If treating someone else, on a hit take +1 on your next roll or remove 10 stress from them.",
+      "When you examine wounds or a body, add +1; on a hit, take +1 on your next roll.",
+      "Once per day at base, spend 1 medicine and roll only your action die: on 1–4 everyone hurt heals 1 HP; on 5–6 they heal 2."
+    ]
+  },
+  "Scavenger": {
+    "description": "Occupation/hobby; adapted from Starforged Scavenger",
+    "source": "Starforged Scavenger",
+    "trade": "",
+    "abilities": [
+      "When you search a wreck, ruin or abandoned house, add +1; on a hit, take +1 on your next roll. On a strong hit with a match, you find something rare.",
+      "When you cobble together a makeshift tool or weapon, add +1 to rolls using it. If you roll a 1 on the action die with it, it breaks.",
+      "When you check your supplies, roll Wits; on a hit, take +1 on your next roll."
+    ]
+  }
+};
+  const TRADES = ["Gearhead", "Healer", "Scavenger"];
+  const BACKGROUNDS = {"Nurse":"Wits","Mechanic":"Wits","High-school coach":"Iron","Delivery driver":"Edge"};
+  const CLASSES = ["Stalker","Marksman","Medic","Survivalist","Protector"];
+  const $ = id => document.getElementById(id);
+  const state = {
+    name:"", sex:null, trade:null, open:null, background:null,
+    assigned:Object.fromEntries(NAMES.map(n => [n,null])),
+    className:CLASSES[Math.floor(Math.random() * CLASSES.length)]
+  };
+  let selected = null, confirmed = null;
+
+  function esc(v) {
+    return String(v).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  }
+  function figure(sex) {
+    const details = sex === "Woman"
+      ? '<path d="M28 21 Q27 9 40 9 Q59 8 59 20 Q66 22 62 36 Q59 30 53 28"/><path d="M40 64 L27 88 H53 Z"/>'
+      : '<path d="M28 20 L28 12 L40 8 L52 12 L52 20"/><path d="M25 54 L40 40 L55 54"/>';
+    const arms = sex === "Man" ? "M17 66 L26 53 L40 43 L54 53 L63 66" : "M20 65 L40 45 L60 65";
+    return '<svg viewBox="0 0 80 136" aria-hidden="true"><circle cx="40" cy="23" r="13"/><path d="M40 36 V88 M40 88 L24 128 M40 88 L56 128"/><path d="' + arms + '"/>' + details + '</svg>';
+  }
+  function button(action, value, content, active, cls="") {
+    return '<button type="button" class="' + cls + (active ? ' selected' : '') + '" data-action="' + action + '" data-value="' + esc(value) + '" aria-pressed="' + !!active + '">' + content + '</button>';
+  }
+  function card(key, empty) {
+    if (!key) return '<p class="muted" style="margin-top:10px">' + esc(empty) + '</p>';
+    const c = CARDS[key];
+    return '<article class="asset"><h3>' + esc(key) + '</h3><p class="muted">' + esc(c.description) + '</p><ol>' +
+      c.abilities.map((a,i) => '<li><span class="tag">' + (i === 0 ? "Unlocked" : "Upgrade: 2 XP") + '</span>' + esc(a) + '</li>').join("") +
+      '</ol></article>';
+  }
+  function base(n) {
+    const i = state.assigned[n];
+    return i === null ? null : ARRAY[i];
+  }
+  function build() {
+    const stats = {};
+    for (const n of NAMES) {
+      const b = base(n);
+      const bonus = state.background && BACKGROUNDS[state.background] === n ? 1 : 0;
+      stats[n] = {base:b, backgroundBonus:bonus, final:b === null ? null : Math.min(5,b+bonus)};
+    }
+    const edge = stats.Edge.final;
+    return {
+      version:2,
+      name:state.name.trim(),
+      sex:state.sex === "Man" ? "Male" : state.sex === "Woman" ? "Female" : null,
+      background:state.background,
+      assets:[state.sex,state.trade,state.open].map((key,i) => ({
+        slot:["sex","occupation_or_hobby","open"][i],
+        name:key,
+        source:key ? CARDS[key].source : null,
+        abilities:key ? CARDS[key].abilities.map((text,j) => ({text,unlocked:j===0})) : []
+      })),
+      stats,
+      hp:5,
+      mobility:edge === null ? null : 12 + Math.floor(edge/2),
+      class:state.className,
+      classAssigned:"first promotion",
+      gear:[]
+    };
+  }
+  function missing() {
+    const m = [];
+    if (!state.name.trim()) m.push("name");
+    if (!state.sex) m.push("male or female");
+    if (!state.trade) m.push("trade or hobby");
+    if (!state.open) m.push("open asset");
+    if (!state.background) m.push("background");
+    if (NAMES.some(n => state.assigned[n] === null)) m.push("stats");
+    return m;
+  }
+  function value(v) { return v === null || v === "" ? "—" : esc(v); }
+
+  function renderSummary() {
+    const c = build();
+    $("summary").innerHTML =
+      '<h3>' + (c.name ? esc(c.name) : "Unnamed survivor") + '</h3>' +
+      '<p class="line">' + value(c.sex) + ' · Background: ' + value(c.background) + '</p>' +
+      c.assets.map((a,i) => '<p class="line">Asset ' + (i+1) + ': <strong>' + value(a.name) + '</strong></p>').join("") +
+      '<div class="stat-summary">' + NAMES.map(n => '<div>' + n + '<strong>' + value(c.stats[n].final) + '</strong></div>').join("") + '</div>' +
+      '<p class="line">HP ' + c.hp + ' · Mobility ' + value(c.mobility) + ' · Class: ' + esc(c.class) + '</p>';
+  }
+  function render() {
+    const focused = document.activeElement;
+    const focusKey = focused && focused.dataset && focused.dataset.action
+      ? [focused.dataset.action,focused.dataset.value] : null;
+    $("sexes").innerHTML = [["Man","Male"],["Woman","Female"]].map(([key,label]) =>
+      button("sex",key,figure(key)+"<span>"+label+"</span>",state.sex===key,"sex")).join("");
+    $("sexCard").innerHTML = card(state.sex,"Choose male or female to receive the first asset.");
+    $("trades").innerHTML = TRADES.map(key =>
+      button("trade",key,esc(key)+(CARDS[key].trade ? "<small>"+esc(CARDS[key].trade)+"</small>" : ""),state.trade===key)).join("");
+    $("tradeCard").innerHTML = card(state.trade,"Choose a trade or hobby to receive the second asset.");
+    $("open").innerHTML = TRADES.filter(key => key !== state.trade).map(key =>
+      button("open",key,esc(key),state.open===key)).join("");
+    $("openCard").innerHTML = card(state.open,"Choose any available asset other than your second asset.");
+    $("backgrounds").innerHTML = Object.entries(BACKGROUNDS).map(([key,stat]) =>
+      button("background",key,esc(key)+"<small>+1 "+stat+"</small>",state.background===key)).join("");
+
+    const used = new Set(Object.values(state.assigned).filter(v => v !== null));
+    $("pool").innerHTML = ARRAY.map((v,i) =>
+      '<button type="button" class="token'+(selected?.type==="pool" && selected.id===i ? " selected" : "")+
+      '" data-action="pool" data-value="'+i+'" aria-label="Value '+v+(used.has(i) ? ", assigned" : "")+
+      '" aria-pressed="'+(selected?.type==="pool" && selected.id===i)+'"'+(used.has(i) ? " disabled" : "")+'>'+v+'</button>').join("");
+    const c = build();
+    $("stats").innerHTML = NAMES.map(n => {
+      const s = c.stats[n];
+      return button("stat",n,'<span><strong>'+n+'</strong><small>'+esc(STATS[n])+'</small></span>'+
+        '<span class="bonus">'+(s.backgroundBonus ? (s.base === null ? "+1 background" : s.base+" + 1 background") : "")+'</span>'+
+        '<span class="value">'+value(s.final)+'</span>',selected?.type==="stat" && selected.id===n,"stat");
+    }).join("");
+    $("statHint").textContent =
+      selected?.type==="pool" ? "Selected "+ARRAY[selected.id]+". Tap a stat to assign or replace its value." :
+      selected?.type==="stat" ? selected.id+" selected. Tap another stat to swap, or tap an available value." :
+      used.size===5 ? "All values assigned. Tap two stats to swap them." :
+      "Tap a value, then a stat. Tap two stats to swap them.";
+    $("mobility").textContent = c.mobility === null ? "—" : c.mobility;
+    $("className").textContent = state.className;
+    renderSummary();
+    if (focusKey) {
+      const el = Array.from(document.querySelectorAll("[data-action]")).find(e =>
+        e.dataset.action===focusKey[0] && e.dataset.value===focusKey[1]);
+      if (el && !el.disabled) el.focus({preventScroll:true});
+    }
+  }
+  function changed() {
+    confirmed = null;
+    $("confirmed").hidden = true;
+    $("json").value = "";
+    $("feedback").textContent = "";
+  }
+  $("name").addEventListener("input",e => {
+    state.name = e.target.value;
+    changed();
+    renderSummary();
+  });
+  document.addEventListener("click",e => {
+    const b = e.target.closest("[data-action]");
+    if (!b || b.disabled) return;
+    const action=b.dataset.action, v=b.dataset.value;
+    changed();
+    if (action==="sex" || action==="open" || action==="background") state[action]=v;
+    if (action==="trade") {
+      state.trade=v;
+      if (state.open===v) {
+        state.open=null;
+        $("feedback").textContent="Your second and third assets cannot be the same. Choose another asset 3.";
+      }
+    }
+    if (action==="pool") {
+      const i=Number(v);
+      if (selected?.type==="stat") {
+        state.assigned[selected.id]=i;
+        selected=null;
+      } else if (selected?.type==="pool" && selected.id===i) selected=null;
+      else selected={type:"pool",id:i};
+    }
+    if (action==="stat") {
+      if (selected?.type==="pool") {
+        state.assigned[v]=selected.id;
+        selected=null;
+      } else if (selected?.type==="stat") {
+        if (selected.id!==v) {
+          const previous=state.assigned[selected.id];
+          state.assigned[selected.id]=state.assigned[v];
+          state.assigned[v]=previous;
+        }
+        selected=null;
+      } else selected={type:"stat",id:v};
+    }
+    if (action==="clear") {
+      for (const n of NAMES) state.assigned[n]=null;
+      selected=null;
+    }
+    const message=$("feedback").textContent;
+    render();
+    if (message) $("feedback").textContent=message;
+  });
+
+  $("confirm").addEventListener("click",() => {
+    const m=missing();
+    if (m.length) {
+      $("feedback").textContent="Still needed: "+m.join(", ")+".";
+      return;
+    }
+    confirmed=build();
+    $("confirmedTitle").textContent="Confirmed: "+confirmed.name;
+    $("json").value=JSON.stringify(confirmed,null,2);
+    $("confirmed").hidden=false;
+    $("feedback").textContent="";
+    $("confirmed").scrollIntoView({behavior:"smooth",block:"nearest"});
+  });
+  $("copy").addEventListener("click",async () => {
+    if (!confirmed) return;
+    const text=$("json").value;
+    try {
+      if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
+      else {
+        $("json").focus();
+        $("json").select();
+        if (!document.execCommand("copy")) throw new Error("copy failed");
+      }
+      $("feedback").textContent="JSON copied.";
+    } catch {
+      $("json").focus();
+      $("json").select();
+      $("feedback").textContent="Select and copy the JSON above.";
+    }
+  });
+  $("download").addEventListener("click",() => {
+    if (!confirmed) return;
+    const url=URL.createObjectURL(new Blob([JSON.stringify(confirmed,null,2)],{type:"application/json"}));
+    const a=document.createElement("a");
+    a.href=url;
+    a.download=(confirmed.name.replace(/[^\w-]+/g,"-") || "survivor")+".json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
