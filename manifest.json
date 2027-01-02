@@ -59,9 +59,9 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.65f685a6.js",
-      "bytes": 16170,
-      "sha256": "65f685a6f928f3647dd336d31ad773198155a725e389852fb17f66d2b186c3cd"
+      "path": "interiors-app.583904e8.js",
+      "bytes": 18350,
+      "sha256": "583904e8c49d41f1c499d4057e71e3c242b7434d0485297d73b88dfe54e4d483"
     },
     "library": {
       "sofa": {
@@ -198,18 +198,48 @@
         "path": "assets/interiors/lib/garage_shelf.f4e1a5fb.glb",
         "bytes": 227816,
         "sha256": "f4e1a5fb2e23569132855edeb9425db82cc46ed16eb79f3b57eddcfc867559ae"
+      },
+      "arch_door_interior": {
+        "path": "assets/interiors/lib/arch_door_interior.986e6dec.glb",
+        "bytes": 197504,
+        "sha256": "986e6decdf5dfa586f4dda76c4a268d5b7f196150b7430859facc89b5bef531f"
+      },
+      "arch_door_front": {
+        "path": "assets/interiors/lib/arch_door_front.381c545f.glb",
+        "bytes": 181888,
+        "sha256": "381c545f6f713e7e6767be02ad99b5180c90d5cb1ac6c5226c7ddbeb0420f106"
+      },
+      "arch_door_garage": {
+        "path": "assets/interiors/lib/arch_door_garage.5a2d96a0.glb",
+        "bytes": 189296,
+        "sha256": "5a2d96a0a5fa12174e7368dfd854e256a7bc46ec0757a63d7dd34e94263c3c69"
+      },
+      "arch_door_sliding": {
+        "path": "assets/interiors/lib/arch_door_sliding.ef4e03e9.glb",
+        "bytes": 216648,
+        "sha256": "ef4e03e9cdc0ea66c19e1737375d982e0999d2e8265e7831ba33c258b0f8ba8a"
+      },
+      "arch_window": {
+        "path": "assets/interiors/lib/arch_window.ee259a01.glb",
+        "bytes": 168012,
+        "sha256": "ee259a0162b2a332437ff31e6d9b47a30e1d2500f25dcc42996078c9c1e107f9"
+      },
+      "arch_stairs": {
+        "path": "assets/interiors/lib/arch_stairs.0033402f.glb",
+        "bytes": 188552,
+        "sha256": "0033402f4fca39be56654f9686018e6c364f5feecb88808305d0a65fd8bf9aa4"
       }
     },
     "scenes": [
       {
-        "id": "aurora_ranch",
-        "name": "Aurora \u00b7 Kitchen, Living & Garage",
-        "path": "assets/interiors/aurora_ranch.9024b4c0.json",
-        "bytes": 7565,
-        "sha256": "9024b4c060b260795e48808c4729732455305714b7821979ecfb3300610b078c",
+        "id": "aurora_house_cp2",
+        "name": "Aurora · Whole House (Empty)",
+        "path": "assets/interiors/aurora_house.9839e392.json",
+        "bytes": 11363,
+        "sha256": "9839e39203c40ad26306f919ab819925594796930034c36fce5c21a99eb830f2",
         "tiles": [
-          9,
-          14
+          8,
+          16
         ],
         "tileMeters": 1.5
       }

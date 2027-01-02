@@ -1,0 +1,806 @@
+{
+  "id": "aurora_house_cp2",
+  "name": "Aurora \u00b7 Whole House (Empty)",
+  "tiles": [
+    8,
+    16
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -6.0,
+    -12.0
+  ],
+  "levels": [
+    {
+      "id": "first",
+      "name": "1st Floor",
+      "short": "1F",
+      "elevation": 0.0,
+      "soldier": {
+        "pos": [
+          -0.75,
+          0.0,
+          3.0
+        ],
+        "rotY": -0.5
+      },
+      "tactical": {
+        "pos": [
+          -18.0,
+          32.0,
+          23.0
+        ],
+        "target": [
+          0.2,
+          0.0,
+          -0.3
+        ]
+      }
+    },
+    {
+      "id": "basement",
+      "name": "Basement",
+      "short": "B",
+      "elevation": -3.0,
+      "soldier": {
+        "pos": [
+          -1.8,
+          -3.0,
+          -3.0
+        ],
+        "rotY": 0.4
+      },
+      "tactical": {
+        "pos": [
+          -17.0,
+          28.0,
+          22.0
+        ],
+        "target": [
+          0.5,
+          -3.0,
+          0.5
+        ]
+      }
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -18.0,
+        32.0,
+        23.0
+      ],
+      "target": [
+        0.2,
+        0.0,
+        -0.3
+      ]
+    },
+    "tactical_basement": {
+      "pos": [
+        -17.0,
+        28.0,
+        22.0
+      ],
+      "target": [
+        0.5,
+        -3.0,
+        0.5
+      ]
+    },
+    "foyer": {
+      "pos": [
+        -0.75,
+        1.65,
+        5.4
+      ],
+      "target": [
+        -0.75,
+        1.25,
+        0.0
+      ]
+    },
+    "living_kitchen": {
+      "pos": [
+        -4.6,
+        1.65,
+        -10.2
+      ],
+      "target": [
+        -1.4,
+        1.25,
+        -2.0
+      ]
+    },
+    "garage": {
+      "pos": [
+        0.8,
+        1.65,
+        2.6
+      ],
+      "target": [
+        3.4,
+        1.25,
+        8.8
+      ]
+    },
+    "stair": {
+      "pos": [
+        0.75,
+        1.65,
+        1.3
+      ],
+      "target": [
+        0.75,
+        -0.8,
+        -3.2
+      ]
+    },
+    "basement_family": {
+      "pos": [
+        -3.6,
+        -1.35,
+        -0.8
+      ],
+      "target": [
+        0.75,
+        -1.6,
+        -3.5
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      -0.75,
+      0.0,
+      3.0
+    ],
+    "rotY": -0.5
+  },
+  "shells": [
+    {
+      "id": "house_first",
+      "level": "first",
+      "path": "assets/interiors/aurora_house_first.8fa062f3.glb",
+      "bytes": 465472,
+      "sha256": "8fa062f314088c915b30331fc87e314200db79e94e01186b61fbcc12930ac4c6",
+      "tris": 3480,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    },
+    {
+      "id": "house_basement",
+      "level": "basement",
+      "path": "assets/interiors/aurora_house_basement.20ed3d81.glb",
+      "bytes": 289132,
+      "sha256": "20ed3d810891e248734629fb5b887cb972a9f5a27b745fe60928e4ce370a4e2f",
+      "tris": 2004,
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rotY": 0
+    }
+  ],
+  "props": [
+    {
+      "id": "arch_door_front",
+      "level": "first",
+      "pos": [
+        -1.33,
+        0.0,
+        6.0
+      ],
+      "rot": [
+        0,
+        1.08,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_garage",
+      "level": "first",
+      "pos": [
+        3.0,
+        0.0,
+        9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        1.72,
+        0.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_sliding",
+      "level": "first",
+      "pos": [
+        0.0,
+        0.0,
+        -9.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        0.0,
+        0.0,
+        -5.78
+      ],
+      "rot": [
+        0,
+        -2.8208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        1.5,
+        0.0,
+        -5.78
+      ],
+      "rot": [
+        0,
+        -0.3208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        1.5,
+        0.0,
+        -8.78
+      ],
+      "rot": [
+        0,
+        -0.3208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        3.22,
+        0.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        0.22,
+        0.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        1.72,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        3.0,
+        0.0,
+        0.22
+      ],
+      "rot": [
+        0,
+        -2.8208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        -1.5,
+        0.0,
+        1.72
+      ],
+      "rot": [
+        0,
+        -2.8208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        -3.0,
+        0.0,
+        4.72
+      ],
+      "rot": [
+        0,
+        -2.8208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "first",
+      "pos": [
+        -2.78,
+        0.0,
+        6.0
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        -1.28,
+        -3.0,
+        -6.0
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        0.0,
+        -3.0,
+        -7.28
+      ],
+      "rot": [
+        0,
+        -0.3208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        1.72,
+        -3.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_sliding",
+      "level": "basement",
+      "pos": [
+        3.75,
+        -3.0,
+        -4.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        3.0,
+        -3.0,
+        -2.78
+      ],
+      "rot": [
+        0,
+        -0.3208,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        1.72,
+        -3.0,
+        0.0
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        -2.56,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        -1.28,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        -0.44,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        4.4216,
+        0
+      ]
+    },
+    {
+      "id": "arch_door_interior",
+      "level": "basement",
+      "pos": [
+        0.22,
+        -3.0,
+        1.5
+      ],
+      "rot": [
+        0,
+        1.25,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -5.25,
+        0.86,
+        -12.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -0.75,
+        0.86,
+        -12.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -11.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -6.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        2.25,
+        0.86,
+        -9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        5.25,
+        0.86,
+        -9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        6.0,
+        0.86,
+        0.75
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -6.0,
+        0.86,
+        5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "first",
+      "pos": [
+        -3.75,
+        0.86,
+        9.0
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -2.25,
+        -1.56,
+        -10.5
+      ],
+      "rot": [
+        0,
+        0.0,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        -8.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        6.0,
+        -1.56,
+        -5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        -2.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_window",
+      "level": "basement",
+      "pos": [
+        -4.5,
+        -1.56,
+        5.25
+      ],
+      "rot": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.687,
+        1.0
+      ]
+    },
+    {
+      "id": "arch_stairs",
+      "level": "both",
+      "pos": [
+        0.75,
+        -3.0,
+        -1.5
+      ],
+      "rot": [
+        0,
+        3.1416,
+        0
+      ]
+    }
+  ]
+}
