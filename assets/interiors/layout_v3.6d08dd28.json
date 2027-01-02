@@ -1,0 +1,2947 @@
+{
+  "id": "aurora_ranch",
+  "name": "Aurora \u00b7 Whole House",
+  "schemaVersion": 2,
+  "checkpoint": "2b",
+  "tiles": [
+    8,
+    16
+  ],
+  "tileMeters": 1.5,
+  "gridOrigin": [
+    -6,
+    -12
+  ],
+  "coordinates": {
+    "description": "Tile [x,y]: x increases right and y increases down on the Zillow plan. World position = [gridOrigin[0]+x*1.5, level elevation, gridOrigin[1]+y*1.5].",
+    "edge": "axis x: edge runs along x at y=at; axis y: edge runs along y at x=at. start and width are in tiles."
+  },
+  "northDegreesClockwiseFromPlanUp": 136.4,
+  "levels": [
+    {
+      "id": "first",
+      "name": "1st Floor",
+      "elevation": 0,
+      "enclosedBounds": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 14,
+        "widthMeters": 12.0,
+        "depthMeters": 21.0,
+        "occupiedTiles": 102,
+        "areaM2": 229.5
+      },
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 16,
+        "widthMeters": 12.0,
+        "depthMeters": 24.0,
+        "occupiedTiles": 114,
+        "areaM2": 256.5
+      }
+    },
+    {
+      "id": "basement",
+      "name": "Basement",
+      "elevation": -3.0,
+      "enclosedBounds": {
+        "x": 1,
+        "y": 1,
+        "w": 7,
+        "h": 15,
+        "widthMeters": 10.5,
+        "depthMeters": 22.5,
+        "occupiedTiles": 76,
+        "areaM2": 171.0
+      },
+      "bounds": {
+        "x": 1,
+        "y": 1,
+        "w": 7,
+        "h": 15,
+        "widthMeters": 10.5,
+        "depthMeters": 22.5,
+        "occupiedTiles": 76,
+        "areaM2": 171.0
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "f_living",
+      "name": "Living/Dining",
+      "level": "first",
+      "type": "living",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 5
+      },
+      "sizeMeters": [
+        6.0,
+        7.5
+      ],
+      "areaTiles": 20,
+      "areaM2": 45.0,
+      "sourceDimensions": "17'10\" x 24'2\""
+    },
+    {
+      "id": "f_kitchen",
+      "name": "Kitchen",
+      "level": "first",
+      "type": "kitchen",
+      "rect": {
+        "x": 0,
+        "y": 5,
+        "w": 4,
+        "h": 3
+      },
+      "sizeMeters": [
+        6.0,
+        4.5
+      ],
+      "areaTiles": 12,
+      "areaM2": 27.0,
+      "sourceDimensions": "17'10\" x 14'3\""
+    },
+    {
+      "id": "f_deck",
+      "name": "Deck",
+      "level": "first",
+      "type": "outdoor",
+      "rect": {
+        "x": 4,
+        "y": 0,
+        "w": 2,
+        "h": 2
+      },
+      "sizeMeters": [
+        3.0,
+        3.0
+      ],
+      "areaTiles": 4,
+      "areaM2": 9.0,
+      "sourceDimensions": "10'9\" x 7'8\""
+    },
+    {
+      "id": "f_bed1",
+      "name": "Bedroom 1",
+      "level": "first",
+      "type": "bedroom",
+      "rect": {
+        "x": 4,
+        "y": 2,
+        "w": 4,
+        "h": 4
+      },
+      "sizeMeters": [
+        6.0,
+        6.0
+      ],
+      "areaTiles": 13,
+      "areaM2": 29.25,
+      "sourceDimensions": "16'2\" x 13'2\"",
+      "rects": [
+        {
+          "x": 4,
+          "y": 2,
+          "w": 1,
+          "h": 2
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "mergedFrom": [
+        "f_wic",
+        "f_suite_hall",
+        "f_store"
+      ],
+      "labelTile": [
+        6.0,
+        3.4
+      ]
+    },
+    {
+      "id": "f_ens",
+      "name": "Ensuite",
+      "level": "first",
+      "type": "bath",
+      "rect": {
+        "x": 5,
+        "y": 5,
+        "w": 3,
+        "h": 2
+      },
+      "sizeMeters": [
+        4.5,
+        3.0
+      ],
+      "areaTiles": 6,
+      "areaM2": 13.5,
+      "sourceDimensions": "16'2\" x 9'7\""
+    },
+    {
+      "id": "f_office",
+      "name": "Office",
+      "level": "first",
+      "type": "office",
+      "rect": {
+        "x": 6,
+        "y": 7,
+        "w": 2,
+        "h": 2
+      },
+      "sizeMeters": [
+        3.0,
+        3.0
+      ],
+      "areaTiles": 4,
+      "areaM2": 9.0,
+      "sourceDimensions": "11'6\" x 13'0\""
+    },
+    {
+      "id": "f_bed3",
+      "name": "Bedroom 3",
+      "level": "first",
+      "type": "bedroom",
+      "rect": {
+        "x": 0,
+        "y": 8,
+        "w": 3,
+        "h": 2
+      },
+      "sizeMeters": [
+        4.5,
+        3.0
+      ],
+      "areaTiles": 6,
+      "areaM2": 13.5,
+      "sourceDimensions": "12'6\" x 10'11\""
+    },
+    {
+      "id": "f_foyer",
+      "name": "Foyer / Hall",
+      "level": "first",
+      "type": "hall",
+      "rect": {
+        "x": 2,
+        "y": 6,
+        "w": 4,
+        "h": 6
+      },
+      "sizeMeters": [
+        6.0,
+        9.0
+      ],
+      "areaTiles": 11,
+      "areaM2": 24.75,
+      "rects": [
+        {
+          "x": 4,
+          "y": 6,
+          "w": 1,
+          "h": 2
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "w": 2,
+          "h": 1
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "w": 1,
+          "h": 2
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "labelTile": [
+        3.2,
+        10.6
+      ],
+      "mergedFrom": [
+        "f_stairs",
+        "f_laundry",
+        "f_hall"
+      ]
+    },
+    {
+      "id": "f_bath",
+      "name": "Bath",
+      "level": "first",
+      "type": "bath",
+      "rect": {
+        "x": 0,
+        "y": 10,
+        "w": 2,
+        "h": 2
+      },
+      "sizeMeters": [
+        3.0,
+        3.0
+      ],
+      "areaTiles": 4,
+      "areaM2": 9.0,
+      "sourceDimensions": "7'11\" x 8'0\""
+    },
+    {
+      "id": "f_garage",
+      "name": "Garage",
+      "level": "first",
+      "type": "garage",
+      "rect": {
+        "x": 4,
+        "y": 9,
+        "w": 4,
+        "h": 5
+      },
+      "sizeMeters": [
+        6.0,
+        7.5
+      ],
+      "areaTiles": 20,
+      "areaM2": 45.0,
+      "sourceDimensions": "20'11\" x 22'8\""
+    },
+    {
+      "id": "f_bed2",
+      "name": "Bedroom 2",
+      "level": "first",
+      "type": "bedroom",
+      "rect": {
+        "x": 0,
+        "y": 12,
+        "w": 3,
+        "h": 2
+      },
+      "sizeMeters": [
+        4.5,
+        3.0
+      ],
+      "areaTiles": 6,
+      "areaM2": 13.5,
+      "sourceDimensions": "12'6\" x 12'1\""
+    },
+    {
+      "id": "f_verandah",
+      "name": "Verandah",
+      "level": "first",
+      "type": "outdoor",
+      "rect": {
+        "x": 0,
+        "y": 12,
+        "w": 4,
+        "h": 4
+      },
+      "sizeMeters": [
+        6.0,
+        6.0
+      ],
+      "areaTiles": 8,
+      "areaM2": 18.0,
+      "rects": [
+        {
+          "x": 3,
+          "y": 12,
+          "w": 1,
+          "h": 2
+        },
+        {
+          "x": 0,
+          "y": 14,
+          "w": 4,
+          "h": 1
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "w": 2,
+          "h": 1
+        }
+      ],
+      "sourceDimensions": "19'4\" x 20'2\"",
+      "labelTile": [
+        2.0,
+        14.57
+      ]
+    },
+    {
+      "id": "b_bed1",
+      "name": "Bedroom 1",
+      "level": "basement",
+      "type": "bedroom",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "w": 4,
+        "h": 4
+      },
+      "sizeMeters": [
+        6.0,
+        6.0
+      ],
+      "areaTiles": 11,
+      "areaM2": 24.75,
+      "sourceDimensions": "17'1\" x 13'0\"",
+      "rects": [
+        {
+          "x": 1,
+          "y": 1,
+          "w": 3,
+          "h": 3
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "w": 1,
+          "h": 2
+        }
+      ],
+      "mergedFrom": [
+        "b_wic"
+      ],
+      "labelTile": [
+        2.5,
+        2.5
+      ]
+    },
+    {
+      "id": "b_bed2",
+      "name": "Bedroom 2",
+      "level": "basement",
+      "type": "bedroom",
+      "rect": {
+        "x": 5,
+        "y": 3,
+        "w": 3,
+        "h": 3
+      },
+      "sizeMeters": [
+        4.5,
+        4.5
+      ],
+      "areaTiles": 8,
+      "areaM2": 18.0,
+      "sourceDimensions": "16'11\" x 11'10\"",
+      "rects": [
+        {
+          "x": 5,
+          "y": 3,
+          "w": 3,
+          "h": 2
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "w": 2,
+          "h": 1
+        }
+      ],
+      "mergedFrom": [
+        "b_bed2_closet"
+      ],
+      "labelTile": [
+        6.5,
+        4.0
+      ]
+    },
+    {
+      "id": "b_family",
+      "name": "Family Room",
+      "level": "basement",
+      "type": "living",
+      "rect": {
+        "x": 1,
+        "y": 4,
+        "w": 4,
+        "h": 5
+      },
+      "sizeMeters": [
+        6.0,
+        7.5
+      ],
+      "areaTiles": 16,
+      "areaM2": 36.0,
+      "rects": [
+        {
+          "x": 1,
+          "y": 4,
+          "w": 3,
+          "h": 5
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "sourceDimensions": "17'10\" x 24'9\"",
+      "labelTile": [
+        2.5,
+        6.4
+      ]
+    },
+    {
+      "id": "b_hall",
+      "name": "Basement Hall",
+      "level": "basement",
+      "type": "hall",
+      "rect": {
+        "x": 4,
+        "y": 5,
+        "w": 2,
+        "h": 4
+      },
+      "sizeMeters": [
+        3.0,
+        6.0
+      ],
+      "areaTiles": 6,
+      "areaM2": 13.5,
+      "rects": [
+        {
+          "x": 4,
+          "y": 6,
+          "w": 1,
+          "h": 2
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "w": 1,
+          "h": 3
+        }
+      ],
+      "mergedFrom": [
+        "b_stairs",
+        "b_store"
+      ],
+      "labelTile": [
+        5.5,
+        6.4
+      ]
+    },
+    {
+      "id": "b_bath",
+      "name": "Bath",
+      "level": "basement",
+      "type": "bath",
+      "rect": {
+        "x": 6,
+        "y": 6,
+        "w": 2,
+        "h": 2
+      },
+      "sizeMeters": [
+        3.0,
+        3.0
+      ],
+      "areaTiles": 4,
+      "areaM2": 9.0,
+      "sourceDimensions": "8'1\" x 8'2\""
+    },
+    {
+      "id": "b_bed3",
+      "name": "Bedroom 3",
+      "level": "basement",
+      "type": "bedroom",
+      "rect": {
+        "x": 5,
+        "y": 8,
+        "w": 3,
+        "h": 2
+      },
+      "sizeMeters": [
+        4.5,
+        3.0
+      ],
+      "areaTiles": 6,
+      "areaM2": 13.5,
+      "sourceDimensions": "15'5\" x 11'1\""
+    },
+    {
+      "id": "b_storage",
+      "name": "Storage",
+      "level": "basement",
+      "type": "storage",
+      "rect": {
+        "x": 1,
+        "y": 9,
+        "w": 4,
+        "h": 7
+      },
+      "sizeMeters": [
+        6.0,
+        10.5
+      ],
+      "areaTiles": 25,
+      "areaM2": 56.25,
+      "rects": [
+        {
+          "x": 1,
+          "y": 9,
+          "w": 4,
+          "h": 4
+        },
+        {
+          "x": 1,
+          "y": 13,
+          "w": 3,
+          "h": 3
+        }
+      ],
+      "sourceDimensions": "20'10\" x 33'3\"",
+      "labelTile": [
+        2.6,
+        12.0
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "id": "first_wall_001",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full",
+      "opening": "f_w_living_rear1"
+    },
+    {
+      "id": "first_wall_002",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 1,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_003",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full",
+      "opening": "f_w_living_rear2"
+    },
+    {
+      "id": "first_wall_004",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 4,
+      "width": 2,
+      "type": "railing",
+      "between": [
+        "outside",
+        "f_deck"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_005",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_deck",
+        "f_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_006",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 5,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_deck",
+        "f_bed1"
+      ],
+      "cover": "full",
+      "opening": "f_w_bed1_rear1"
+    },
+    {
+      "id": "first_wall_007",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 6,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_008",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 7,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bed1"
+      ],
+      "cover": "full",
+      "opening": "f_w_bed1_rear2"
+    },
+    {
+      "id": "first_wall_010",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 0,
+      "width": 4,
+      "type": "open",
+      "between": [
+        "f_living",
+        "f_kitchen"
+      ],
+      "cover": "none",
+      "opening": "f_living_kitchen"
+    },
+    {
+      "id": "first_wall_012",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed1",
+        "f_ens"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_013",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 6,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed1",
+        "f_ens"
+      ],
+      "cover": "full",
+      "opening": "f_ens_door"
+    },
+    {
+      "id": "first_wall_014",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 7,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed1",
+        "f_ens"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_015",
+      "level": "first",
+      "axis": "x",
+      "at": 6,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed1",
+        "f_foyer"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_016",
+      "level": "first",
+      "axis": "x",
+      "at": 7,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_ens",
+        "f_foyer"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_017",
+      "level": "first",
+      "axis": "x",
+      "at": 7,
+      "start": 6,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "f_ens",
+        "f_office"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_018",
+      "level": "first",
+      "axis": "x",
+      "at": 8,
+      "start": 0,
+      "width": 3,
+      "type": "interior",
+      "between": [
+        "f_kitchen",
+        "f_bed3"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_019",
+      "level": "first",
+      "axis": "x",
+      "at": 8,
+      "start": 3,
+      "width": 1,
+      "type": "open",
+      "between": [
+        "f_kitchen",
+        "f_foyer"
+      ],
+      "cover": "none",
+      "opening": "f_kitchen_foyer"
+    },
+    {
+      "id": "first_wall_022",
+      "level": "first",
+      "axis": "x",
+      "at": 9,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_garage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_023",
+      "level": "first",
+      "axis": "x",
+      "at": 9,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_garage"
+      ],
+      "cover": "full",
+      "opening": "garage_man_door"
+    },
+    {
+      "id": "first_wall_024",
+      "level": "first",
+      "axis": "x",
+      "at": 9,
+      "start": 6,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "f_office",
+        "f_garage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_025",
+      "level": "first",
+      "axis": "x",
+      "at": 10,
+      "start": 0,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "f_bed3",
+        "f_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_026",
+      "level": "first",
+      "axis": "x",
+      "at": 10,
+      "start": 2,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed3",
+        "f_foyer"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_027",
+      "level": "first",
+      "axis": "x",
+      "at": 12,
+      "start": 0,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "f_bath",
+        "f_bed2"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_028",
+      "level": "first",
+      "axis": "x",
+      "at": 12,
+      "start": 2,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_bed2"
+      ],
+      "cover": "full",
+      "opening": "f_bed2_door"
+    },
+    {
+      "id": "first_wall_029",
+      "level": "first",
+      "axis": "x",
+      "at": 12,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_foyer",
+        "f_verandah"
+      ],
+      "cover": "full",
+      "opening": "front_door"
+    },
+    {
+      "id": "first_wall_030",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_bed2",
+        "f_verandah"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_031",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_bed2",
+        "f_verandah"
+      ],
+      "cover": "full",
+      "opening": "f_w_bed2_front"
+    },
+    {
+      "id": "first_wall_032",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_bed2",
+        "f_verandah"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_033",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 4,
+      "width": 4,
+      "type": "exterior",
+      "between": [
+        "f_garage",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "garage_overhead"
+    },
+    {
+      "id": "first_wall_034",
+      "level": "first",
+      "axis": "x",
+      "at": 15,
+      "start": 0,
+      "width": 2,
+      "type": "railing",
+      "between": [
+        "f_verandah",
+        "outside"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_035",
+      "level": "first",
+      "axis": "x",
+      "at": 16,
+      "start": 2,
+      "width": 2,
+      "type": "railing",
+      "between": [
+        "f_verandah",
+        "outside"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_036",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full",
+      "opening": "f_w_living_left1"
+    },
+    {
+      "id": "first_wall_037",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 1,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_038",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 3,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_living"
+      ],
+      "cover": "full",
+      "opening": "f_w_living_left2"
+    },
+    {
+      "id": "first_wall_039",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 5,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_kitchen"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_040",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 8,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bed3"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_041",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 9,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bed3"
+      ],
+      "cover": "full",
+      "opening": "f_w_bed3_left"
+    },
+    {
+      "id": "first_wall_042",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 10,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_043",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 11,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bath"
+      ],
+      "cover": "full",
+      "opening": "f_w_bath_left"
+    },
+    {
+      "id": "first_wall_044",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 12,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "f_bed2"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_045",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 14,
+      "width": 1,
+      "type": "railing",
+      "between": [
+        "outside",
+        "f_verandah"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_046",
+      "level": "first",
+      "axis": "y",
+      "at": 2,
+      "start": 10,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bath",
+        "f_foyer"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_047",
+      "level": "first",
+      "axis": "y",
+      "at": 2,
+      "start": 11,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bath",
+        "f_foyer"
+      ],
+      "cover": "full",
+      "opening": "f_bath_door"
+    },
+    {
+      "id": "first_wall_048",
+      "level": "first",
+      "axis": "y",
+      "at": 2,
+      "start": 15,
+      "width": 1,
+      "type": "railing",
+      "between": [
+        "outside",
+        "f_verandah"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_049",
+      "level": "first",
+      "axis": "y",
+      "at": 3,
+      "start": 8,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed3",
+        "f_foyer"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_050",
+      "level": "first",
+      "axis": "y",
+      "at": 3,
+      "start": 9,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed3",
+        "f_foyer"
+      ],
+      "cover": "full",
+      "opening": "f_bed3_door"
+    },
+    {
+      "id": "first_wall_051",
+      "level": "first",
+      "axis": "y",
+      "at": 3,
+      "start": 12,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "f_bed2",
+        "f_verandah"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_052",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 0,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_living",
+        "f_deck"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_053",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_living",
+        "f_deck"
+      ],
+      "cover": "full",
+      "opening": "deck_door"
+    },
+    {
+      "id": "first_wall_054",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 2,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "f_living",
+        "f_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_055",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_living",
+        "f_bed1"
+      ],
+      "cover": "full",
+      "opening": "f_suite_entry"
+    },
+    {
+      "id": "first_wall_056",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_kitchen",
+        "f_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_057",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 6,
+      "width": 2,
+      "type": "stair_rail",
+      "between": [
+        "f_kitchen",
+        "f_foyer"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_059",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 9,
+      "width": 3,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_garage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_060",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 12,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "f_verandah",
+        "f_garage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_061",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 14,
+      "width": 2,
+      "type": "railing",
+      "between": [
+        "f_verandah",
+        "outside"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_065",
+      "level": "first",
+      "axis": "y",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_bed1",
+        "f_ens"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_066",
+      "level": "first",
+      "axis": "y",
+      "at": 5,
+      "start": 6,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_ens"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_068",
+      "level": "first",
+      "axis": "y",
+      "at": 6,
+      "start": 0,
+      "width": 2,
+      "type": "railing",
+      "between": [
+        "f_deck",
+        "outside"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "first_wall_069",
+      "level": "first",
+      "axis": "y",
+      "at": 6,
+      "start": 7,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_office"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_070",
+      "level": "first",
+      "axis": "y",
+      "at": 6,
+      "start": 8,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "f_foyer",
+        "f_office"
+      ],
+      "cover": "full",
+      "opening": "f_office_door"
+    },
+    {
+      "id": "first_wall_071",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 2,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "f_bed1",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_072",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_bed1",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "f_w_bed1_right"
+    },
+    {
+      "id": "first_wall_073",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 5,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_ens",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_074",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 6,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_ens",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "f_w_ens_right"
+    },
+    {
+      "id": "first_wall_075",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 7,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_office",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "first_wall_076",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 8,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "f_office",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "f_w_office_right"
+    },
+    {
+      "id": "first_wall_077",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 9,
+      "width": 5,
+      "type": "exterior",
+      "between": [
+        "f_garage",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_078",
+      "level": "basement",
+      "axis": "x",
+      "at": 1,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_079",
+      "level": "basement",
+      "axis": "x",
+      "at": 1,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full",
+      "opening": "b_w_bed1_rear"
+    },
+    {
+      "id": "basement_wall_080",
+      "level": "basement",
+      "axis": "x",
+      "at": 1,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_081",
+      "level": "basement",
+      "axis": "x",
+      "at": 3,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_082",
+      "level": "basement",
+      "axis": "x",
+      "at": 3,
+      "start": 5,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed2"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_083",
+      "level": "basement",
+      "axis": "x",
+      "at": 4,
+      "start": 1,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "b_bed1",
+        "b_family"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_084",
+      "level": "basement",
+      "axis": "x",
+      "at": 4,
+      "start": 3,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_bed1",
+        "b_family"
+      ],
+      "cover": "full",
+      "opening": "b_bed1_door"
+    },
+    {
+      "id": "basement_wall_085",
+      "level": "basement",
+      "axis": "x",
+      "at": 5,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_bed1",
+        "b_family"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_086",
+      "level": "basement",
+      "axis": "x",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_bed2",
+        "b_hall"
+      ],
+      "cover": "full",
+      "opening": "b_bed2_door"
+    },
+    {
+      "id": "basement_wall_089",
+      "level": "basement",
+      "axis": "x",
+      "at": 6,
+      "start": 4,
+      "width": 1,
+      "type": "open",
+      "between": [
+        "b_family",
+        "b_hall"
+      ],
+      "cover": "none",
+      "opening": "b_stair_top"
+    },
+    {
+      "id": "basement_wall_090",
+      "level": "basement",
+      "axis": "x",
+      "at": 6,
+      "start": 6,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "b_bed2",
+        "b_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_092",
+      "level": "basement",
+      "axis": "x",
+      "at": 8,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_bed3"
+      ],
+      "cover": "full",
+      "opening": "b_bed3_door"
+    },
+    {
+      "id": "basement_wall_093",
+      "level": "basement",
+      "axis": "x",
+      "at": 8,
+      "start": 6,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "b_bath",
+        "b_bed3"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_094",
+      "level": "basement",
+      "axis": "x",
+      "at": 9,
+      "start": 1,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_family",
+        "b_storage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_095",
+      "level": "basement",
+      "axis": "x",
+      "at": 9,
+      "start": 2,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "b_family",
+        "b_storage"
+      ],
+      "cover": "full",
+      "opening": "b_storage_door"
+    },
+    {
+      "id": "basement_wall_096",
+      "level": "basement",
+      "axis": "x",
+      "at": 9,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_storage"
+      ],
+      "cover": "full",
+      "opening": "b_store_door"
+    },
+    {
+      "id": "basement_wall_097",
+      "level": "basement",
+      "axis": "x",
+      "at": 10,
+      "start": 5,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "b_bed3",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_098",
+      "level": "basement",
+      "axis": "x",
+      "at": 13,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "b_storage",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_099",
+      "level": "basement",
+      "axis": "x",
+      "at": 16,
+      "start": 1,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "b_storage",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_100",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 1,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_101",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 2,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full",
+      "opening": "b_w_bed1_left"
+    },
+    {
+      "id": "basement_wall_102",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_103",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 4,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_family"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_104",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 6,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_family"
+      ],
+      "cover": "full",
+      "opening": "b_w_family_left"
+    },
+    {
+      "id": "basement_wall_105",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 7,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_family"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_106",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 9,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_storage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_107",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 11,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_storage"
+      ],
+      "cover": "full",
+      "opening": "b_w_storage_left"
+    },
+    {
+      "id": "basement_wall_108",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 12,
+      "width": 4,
+      "type": "exterior",
+      "between": [
+        "outside",
+        "b_storage"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_109",
+      "level": "basement",
+      "axis": "y",
+      "at": 4,
+      "start": 1,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "b_bed1",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_111",
+      "level": "basement",
+      "axis": "y",
+      "at": 4,
+      "start": 4,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_family",
+        "b_bed1"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_112",
+      "level": "basement",
+      "axis": "y",
+      "at": 4,
+      "start": 6,
+      "width": 2,
+      "type": "stair_rail",
+      "between": [
+        "b_family",
+        "b_hall"
+      ],
+      "cover": "half"
+    },
+    {
+      "id": "basement_wall_113",
+      "level": "basement",
+      "axis": "y",
+      "at": 4,
+      "start": 8,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_family",
+        "b_hall"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_114",
+      "level": "basement",
+      "axis": "y",
+      "at": 4,
+      "start": 13,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "b_storage",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_115",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 3,
+      "width": 2,
+      "type": "interior",
+      "between": [
+        "b_bed1",
+        "b_bed2"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_116",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "type": "open",
+      "between": [
+        "b_family",
+        "b_hall"
+      ],
+      "cover": "none",
+      "opening": "b_family_hall"
+    },
+    {
+      "id": "basement_wall_118",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 8,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_bed3"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_119",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 9,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_storage",
+        "b_bed3"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_120",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 10,
+      "width": 3,
+      "type": "exterior",
+      "between": [
+        "b_storage",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_121",
+      "level": "basement",
+      "axis": "y",
+      "at": 6,
+      "start": 5,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_bed2"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_122",
+      "level": "basement",
+      "axis": "y",
+      "at": 6,
+      "start": 6,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_bath"
+      ],
+      "cover": "full",
+      "opening": "b_bath_door"
+    },
+    {
+      "id": "basement_wall_123",
+      "level": "basement",
+      "axis": "y",
+      "at": 6,
+      "start": 7,
+      "width": 1,
+      "type": "interior",
+      "between": [
+        "b_hall",
+        "b_bath"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_124",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 3,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "b_bed2",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_125",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 4,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "b_bed2",
+        "outside"
+      ],
+      "cover": "full",
+      "opening": "b_w_bed2_right"
+    },
+    {
+      "id": "basement_wall_126",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 5,
+      "width": 1,
+      "type": "exterior",
+      "between": [
+        "b_bed2",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_127",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 6,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "b_bath",
+        "outside"
+      ],
+      "cover": "full"
+    },
+    {
+      "id": "basement_wall_128",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 8,
+      "width": 2,
+      "type": "exterior",
+      "between": [
+        "b_bed3",
+        "outside"
+      ],
+      "cover": "full"
+    }
+  ],
+  "doors": [
+    {
+      "id": "front_door",
+      "level": "first",
+      "axis": "x",
+      "at": 12,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "f_foyer",
+        "f_verandah"
+      ],
+      "source": "floorplan; exterior photos 01, 02",
+      "type": "front",
+      "name": "Front door",
+      "state": "closed"
+    },
+    {
+      "id": "garage_overhead",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 4,
+      "width": 4,
+      "connects": [
+        "f_garage",
+        "outside"
+      ],
+      "source": "floorplan; exterior photos 01, 02",
+      "type": "overhead",
+      "name": "Garage overhead door (single double-width door)",
+      "insetMeters": 0.5,
+      "state": "closed"
+    },
+    {
+      "id": "garage_man_door",
+      "level": "first",
+      "axis": "x",
+      "at": 9,
+      "start": 5,
+      "width": 1,
+      "connects": [
+        "f_foyer",
+        "f_garage"
+      ],
+      "source": "floorplan",
+      "type": "steps",
+      "name": "Garage to central hall",
+      "state": "closed"
+    },
+    {
+      "id": "deck_door",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 1,
+      "width": 1,
+      "connects": [
+        "f_living",
+        "f_deck"
+      ],
+      "source": "floorplan",
+      "type": "sliding",
+      "name": "Living room to deck",
+      "state": "open"
+    },
+    {
+      "id": "f_suite_entry",
+      "level": "first",
+      "axis": "y",
+      "at": 4,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "f_living",
+        "f_bed1"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "name": "Living room to primary suite",
+      "state": "open"
+    },
+    {
+      "id": "f_ens_door",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 6,
+      "width": 1,
+      "connects": [
+        "f_bed1",
+        "f_ens"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "f_office_door",
+      "level": "first",
+      "axis": "y",
+      "at": 6,
+      "start": 8,
+      "width": 1,
+      "connects": [
+        "f_foyer",
+        "f_office"
+      ],
+      "source": "floorplan",
+      "type": "double",
+      "state": "open"
+    },
+    {
+      "id": "f_bed3_door",
+      "level": "first",
+      "axis": "y",
+      "at": 3,
+      "start": 9,
+      "width": 1,
+      "connects": [
+        "f_bed3",
+        "f_foyer"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "f_bath_door",
+      "level": "first",
+      "axis": "y",
+      "at": 2,
+      "start": 11,
+      "width": 1,
+      "connects": [
+        "f_bath",
+        "f_foyer"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "f_bed2_door",
+      "level": "first",
+      "axis": "x",
+      "at": 12,
+      "start": 2,
+      "width": 1,
+      "connects": [
+        "f_foyer",
+        "f_bed2"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "b_bed1_door",
+      "level": "basement",
+      "axis": "x",
+      "at": 4,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "b_bed1",
+        "b_family"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "b_bed2_door",
+      "level": "basement",
+      "axis": "x",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "connects": [
+        "b_bed2",
+        "b_hall"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "b_bath_door",
+      "level": "basement",
+      "axis": "y",
+      "at": 6,
+      "start": 6,
+      "width": 1,
+      "connects": [
+        "b_hall",
+        "b_bath"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "b_bed3_door",
+      "level": "basement",
+      "axis": "x",
+      "at": 8,
+      "start": 5,
+      "width": 1,
+      "connects": [
+        "b_hall",
+        "b_bed3"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    },
+    {
+      "id": "b_storage_door",
+      "level": "basement",
+      "axis": "x",
+      "at": 9,
+      "start": 2,
+      "width": 2,
+      "connects": [
+        "b_family",
+        "b_storage"
+      ],
+      "source": "floorplan",
+      "type": "double",
+      "state": "open"
+    },
+    {
+      "id": "b_store_door",
+      "level": "basement",
+      "axis": "x",
+      "at": 9,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "b_hall",
+        "b_storage"
+      ],
+      "source": "floorplan",
+      "type": "hinged",
+      "state": "open"
+    }
+  ],
+  "windows": [
+    {
+      "id": "f_w_living_rear1",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_living"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_living_rear2",
+      "level": "first",
+      "axis": "x",
+      "at": 0,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_living"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_living_left1",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 0,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_living"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_living_left2",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 3,
+      "width": 2,
+      "connects": [
+        "outside",
+        "f_living"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bed1_rear1",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 5,
+      "width": 1,
+      "connects": [
+        "f_deck",
+        "f_bed1"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bed1_rear2",
+      "level": "first",
+      "axis": "x",
+      "at": 2,
+      "start": 7,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_bed1"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bed1_right",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "f_bed1",
+        "outside"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_ens_right",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 6,
+      "width": 1,
+      "connects": [
+        "f_ens",
+        "outside"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_office_right",
+      "level": "first",
+      "axis": "y",
+      "at": 8,
+      "start": 8,
+      "width": 1,
+      "connects": [
+        "f_office",
+        "outside"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bed3_left",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 9,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_bed3"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bath_left",
+      "level": "first",
+      "axis": "y",
+      "at": 0,
+      "start": 11,
+      "width": 1,
+      "connects": [
+        "outside",
+        "f_bath"
+      ],
+      "source": "floorplan"
+    },
+    {
+      "id": "f_w_bed2_front",
+      "level": "first",
+      "axis": "x",
+      "at": 14,
+      "start": 1,
+      "width": 1,
+      "connects": [
+        "f_bed2",
+        "f_verandah"
+      ],
+      "source": "floorplan; exterior photos 01, 02"
+    },
+    {
+      "id": "b_w_bed1_rear",
+      "level": "basement",
+      "axis": "x",
+      "at": 1,
+      "start": 2,
+      "width": 1,
+      "connects": [
+        "outside",
+        "b_bed1"
+      ],
+      "source": "floorplan",
+      "type": "egress"
+    },
+    {
+      "id": "b_w_bed1_left",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 2,
+      "width": 1,
+      "connects": [
+        "outside",
+        "b_bed1"
+      ],
+      "source": "floorplan",
+      "type": "egress"
+    },
+    {
+      "id": "b_w_bed2_right",
+      "level": "basement",
+      "axis": "y",
+      "at": 8,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "b_bed2",
+        "outside"
+      ],
+      "source": "floorplan",
+      "type": "egress"
+    },
+    {
+      "id": "b_w_family_left",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 6,
+      "width": 1,
+      "connects": [
+        "outside",
+        "b_family"
+      ],
+      "source": "floorplan",
+      "type": "egress"
+    },
+    {
+      "id": "b_w_storage_left",
+      "level": "basement",
+      "axis": "y",
+      "at": 1,
+      "start": 11,
+      "width": 1,
+      "connects": [
+        "outside",
+        "b_storage"
+      ],
+      "source": "floorplan",
+      "type": "egress"
+    }
+  ],
+  "openings": [
+    {
+      "id": "f_living_kitchen",
+      "level": "first",
+      "axis": "x",
+      "at": 5,
+      "start": 0,
+      "width": 4,
+      "connects": [
+        "f_living",
+        "f_kitchen"
+      ],
+      "source": "floorplan",
+      "type": "open"
+    },
+    {
+      "id": "f_kitchen_foyer",
+      "level": "first",
+      "axis": "x",
+      "at": 8,
+      "start": 3,
+      "width": 1,
+      "connects": [
+        "f_kitchen",
+        "f_foyer"
+      ],
+      "source": "floorplan",
+      "type": "open"
+    },
+    {
+      "id": "b_family_hall",
+      "level": "basement",
+      "axis": "y",
+      "at": 5,
+      "start": 5,
+      "width": 1,
+      "connects": [
+        "b_family",
+        "b_hall"
+      ],
+      "source": "floorplan",
+      "type": "open"
+    },
+    {
+      "id": "b_stair_top",
+      "level": "basement",
+      "axis": "x",
+      "at": 6,
+      "start": 4,
+      "width": 1,
+      "connects": [
+        "b_family",
+        "b_hall"
+      ],
+      "source": "floorplan",
+      "type": "open"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "main_stairs",
+      "type": "interior",
+      "rect": {
+        "x": 4,
+        "y": 6,
+        "w": 1,
+        "h": 2
+      },
+      "levels": [
+        "basement",
+        "first"
+      ],
+      "fromLevel": "basement",
+      "toLevel": "first",
+      "rooms": [
+        "b_hall",
+        "f_foyer"
+      ],
+      "ascent": "toward bottom of plan (+y)",
+      "bottom": {
+        "level": "basement",
+        "tile": [
+          4,
+          5
+        ]
+      },
+      "top": {
+        "level": "first",
+        "tile": [
+          4,
+          8
+        ]
+      },
+      "note": "Both plans show the same straight stair. Basement entry is at the rear end of the stair; first-floor exit is at the front end. Direction and alignment between levels are inferred; floor-to-floor height of 3.0 m is assumed. Stairwell cells are merged into the hall/foyer but the stairs and railing remain."
+    }
+  ],
+  "exteriorSteps": [
+    {
+      "id": "front_steps",
+      "level": "first",
+      "room": "f_verandah",
+      "axis": "x",
+      "at": 16,
+      "start": 2,
+      "width": 2
+    },
+    {
+      "id": "deck_steps",
+      "level": "first",
+      "room": "f_deck",
+      "axis": "y",
+      "at": 6,
+      "start": 0,
+      "width": 2
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fireplace",
+      "level": "first",
+      "room": "f_living",
+      "axis": "x",
+      "at": 0,
+      "start": 1,
+      "width": 2
+    }
+  ],
+  "camera": {
+    "tactical": {
+      "pos": [
+        -18,
+        28,
+        27
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "soldier": {
+    "pos": [
+      -0.75,
+      0,
+      5.25
+    ],
+    "rotY": 0
+  },
+  "shells": [],
+  "props": [],
+  "source": {
+    "address": "21486 E Stanford Ave, Aurora, CO 80015",
+    "floorPlanPhoto": 50,
+    "exteriorPhotos": [
+      1,
+      2
+    ],
+    "previousLayout": "assets/interiors/aurora_ranch.9024b4c0.json"
+  },
+  "notes": [
+    "Orientation follows the Zillow plan: rear of house at top, front at bottom. The previous partial layout placed the kitchen above (north of) the living room; the actual kitchen is below the living room.",
+    "Existing partial shells and props are omitted because their coordinates and room sizes differ; this checkpoint contains no 3D assets.",
+    "Small bedroom closets and the foyer linen closet are absorbed into their adjoining rooms. Basement is narrower and offset to align the interior stairs.",
+    "Verandah dimensions describe its bounding box, not its occupied area.",
+    "Checkpoint 2b: rooms of 1-2 tiles merged into adjacent rooms. Interior doors default open. Garage overhead door and garage man door stay closed."
+  ],
+  "doorRules": {
+    "interiorDefault": "open",
+    "alwaysClosed": [
+      "garage_overhead",
+      "garage_man_door"
+    ],
+    "frontDoor": "closed"
+  },
+  "stairCells": {
+    "first": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "basement": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ]
+  }
+}
