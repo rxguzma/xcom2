@@ -59,17 +59,17 @@
   },
   "interiors": {
     "app": {
-      "path": "interiors-app.a3df1501.js",
-      "bytes": 14915,
-      "sha256": "a3df15011bbcd37f53c7e3e021d019299029f42100619e66d2fedd1ffb3f8416"
+      "path": "interiors-app.62bbdec6.js",
+      "bytes": 14929,
+      "sha256": "62bbdec61b5819fb9bb979ba21cea2598af82fa43af01f41f73e9505384a7fe6"
     },
     "scenes": [
       {
         "id": "aurora_kitchen",
         "name": "Aurora Ranch · Kitchen",
-        "path": "assets/interiors/aurora_kitchen.8a4d076e.glb",
-        "bytes": 5463336,
-        "sha256": "8a4d076ee952a259751367ed44ffac872d015b5dfc791c174e3cb01013940403",
+        "path": "assets/interiors/aurora_kitchen.21cd4dbe.glb",
+        "bytes": 4790400,
+        "sha256": "21cd4dbee08bd390870a9c5a93472f62a45c4a01162ae19fe7b59e4d6d7049a1",
         "tiles": [
           4,
           4
