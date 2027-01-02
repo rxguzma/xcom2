@@ -1212,5 +1212,10 @@
         "wits"
       ]
     }
+  },
+  "starting_gear": {
+    "status": "APPROVED 2027-01-01",
+    "items": [],
+    "note": "All gear is found during play, including for founders."
   }
 }

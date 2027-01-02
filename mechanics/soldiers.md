@@ -220,6 +220,10 @@
 - [Ironsworn System Reference Document](https://tedtschopp.github.io/Ironsworn-SRD/Ironsworn%20SRD.html) — five stats, starting range and starting spread; assets, experience and advancement.
 
 
+## Starting gear
+
+- **Starting gear (approved 2027-01-01):** survivors, including founders, start with no gear; all gear is found during play. Starting assets stay at 0, with 1 free asset earned in early missions.
+
 ## Sex differences (approved 2027-01-01)
 
 - **Men:** +1 HP and +1 Mobility on top of the rookie baseline. Once per mission, re-roll the action die (d6) on an **Iron** or **Edge** action roll.
@@ -249,6 +253,7 @@
 18. Converted to Ironsworn action rolls per combat decision (2027-01-01)
 19. A bite means certain death on the existing fatal timeline. Remove the Iron bite roll. When a survivor misses the Edge defense roll against a walker, roll d100 on the walker Pay the Price table; the Bitten range increases by 10 for each adjacent walker beyond the first. A weak hit on defense takes half damage and never causes a bite.
 20. Men get +1 HP, +1 Mobility and a once-per-mission d6 re-roll on Iron or Edge; women get +5 Will and a once-per-mission d6 re-roll on Heart or Wits.
+21. Survivors, including founders, start with no gear and 0 assets; gear is found during play and 1 free asset is earned in early missions.
 
 ## Approved details (2027-01-01)
 
