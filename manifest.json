@@ -562,11 +562,11 @@
     },
     "scenes": [
       {
-        "id": "boulder_16th_unit5_cp2",
-        "name": "Boulder \u00b7 961 16th St #5 (Empty)",
-        "path": "assets/interiors/boulder_16th.e1ae1dbe.json",
-        "bytes": 3482,
-        "sha256": "e1ae1dbebdf8629b89a9ca70cfd208e16cbd40f4c58ecbbdc73d1b60db4d0973",
+        "id": "boulder_16th_unit5_cp3",
+        "name": "Boulder #5 \u00b7 Furnished",
+        "path": "assets/interiors/boulder_16th.3565f85a.json",
+        "bytes": 11715,
+        "sha256": "3565f85ab532c72f8113f44b0a1a73f332bb8d266ca23bb4348f36a3cc2b69e1",
         "tiles": [
           5,
           4
